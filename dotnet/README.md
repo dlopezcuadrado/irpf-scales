@@ -53,7 +53,7 @@ Irpf.GrossTax(23_900m, 2_800m, 2025, Region.Aragon, new Allowance(5_550m, 5_550m
 Published to GitHub Packages, which needs a token even to install a
 public package - see [Installing](https://github.com/dlopezcuadrado/irpf-scales#installing).
 
-Covered: 2025; the general base for Aragón, the savings base for every common-regime region. Targets .NET 8 and later; no dependencies.
+Covered: 2025, every common-regime region. Targets .NET 8 and later; no dependencies.
 
 This applies the published scales to a base you already know. It doesn't
 work out the base, the allowance or the deductions, and it isn't tax

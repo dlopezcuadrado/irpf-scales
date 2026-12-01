@@ -27,8 +27,8 @@ already know.
 
 ## Covered
 
-Tax year 2025: the general base for Aragón, the savings base for every
-common-regime region. More years and regions are tracked in
+Tax year 2025, all 15 common-regime regions (every autonomous community
+but País Vasco and Navarra, which have their own IRPF). More years and regions are tracked in
 [the issues](https://github.com/dlopezcuadrado/irpf-scales/issues).
 
 ## TypeScript

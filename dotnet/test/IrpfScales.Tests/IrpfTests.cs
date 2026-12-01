@@ -51,10 +51,9 @@ public sealed class IrpfTests
     }
 
     [Fact]
-    public void RefusesARegionWithNoScaleThatYearNamingTheOnesThereAre()
+    public void RefusesAValueThatIsntARegion()
     {
-        var error = Assert.Throws<ScaleNotFoundException>(() => Irpf.TaxDue(30_000m, 2025, Region.Madrid));
-        Assert.Matches("MD.*AR", error.Message);
+        Assert.Throws<ArgumentOutOfRangeException>(() => Irpf.TaxDue(30_000m, 2025, (Region)99));
     }
 
     [Fact]
@@ -67,7 +66,8 @@ public sealed class IrpfTests
     public void ListsTheYearsAndEachYearsRegions()
     {
         Assert.Equal([2025], Irpf.Years());
-        Assert.Equal([new CoveredRegion(Region.Aragon, "Aragón")], Irpf.Regions(2025));
+        Assert.Equal(Enum.GetValues<Region>(), Irpf.Regions(2025).Select(covered => covered.Region));
+        Assert.Contains(new CoveredRegion(Region.Aragon, "Aragón"), Irpf.Regions(2025));
     }
 
     [Fact]

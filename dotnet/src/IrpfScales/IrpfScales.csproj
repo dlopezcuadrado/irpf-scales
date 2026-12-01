@@ -8,7 +8,7 @@
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <IsPackable>true</IsPackable>
     <PackageId>IrpfScales</PackageId>
-    <Version>0.4.0</Version>
+    <Version>0.5.0</Version>
     <Authors>David López Cuadrado</Authors>
     <Description>Spanish IRPF general-base scales (state and regional): the marginal rate and the tax due on a taxable base, from the official tables.</Description>
     <PackageTags>irpf;spain;income-tax;tax-brackets;marginal-rate;renta</PackageTags>

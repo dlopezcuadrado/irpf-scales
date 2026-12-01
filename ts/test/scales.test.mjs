@@ -119,11 +119,8 @@ describe("grossTax", () => {
     assert.throws(() => grossTax({ ...query, allowance: { state: -1, regional: 5_550 } }), RangeError);
   });
 
-  it("refuses a region with no scale that year", () => {
-    assert.throws(
-      () => grossTax({ ...query, region: Region.Madrid, allowance: { state: 5_550, regional: 5_550 } }),
-      ScaleNotFoundError,
-    );
+  it("refuses a code no region has", () => {
+    assert.throws(() => grossTax({ ...query, region: "XX", allowance: { state: 5_550, regional: 5_550 } }), ScaleNotFoundError);
   });
 });
 
@@ -136,10 +133,10 @@ describe("what isn't covered", () => {
     });
   });
 
-  it("refuses a region with no scale that year, naming the ones there are", () => {
-    assert.throws(() => taxDue({ base: 30_000, year: 2025, region: Region.Madrid }), (error) => {
+  it("refuses a code no region has, naming the ones there are", () => {
+    assert.throws(() => taxDue({ base: 30_000, year: 2025, region: "XX" }), (error) => {
       assert.ok(error instanceof ScaleNotFoundError);
-      assert.match(error.message, /MD.*AR/);
+      assert.match(error.message, /XX.*AN, AR/);
       return true;
     });
   });
@@ -154,7 +151,11 @@ describe("what isn't covered", () => {
 describe("what is covered", () => {
   it("lists the years and each year's regions", () => {
     assert.deepEqual(years(), [2025]);
-    assert.deepEqual(regions(2025), [{ region: Region.Aragon, name: "Aragón" }]);
+    assert.deepEqual(
+      regions(2025).map(({ region }) => region),
+      Object.values(Region),
+    );
+    assert.deepEqual(regions(2025)[1], { region: Region.Aragon, name: "Aragón" });
   });
 
   it("has a region for each code the scale files may use", () => {
