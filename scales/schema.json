@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/dlopezcuadrado/irpf-scales/scales/schema.json",
+  "title": "IRPF general-base scales for one tax year",
+  "type": "object",
+  "required": ["year", "state", "regions"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "year": { "type": "integer", "minimum": 2015 },
+    "state": { "$ref": "#/$defs/scale" },
+    "regions": {
+      "type": "object",
+      "propertyNames": { "pattern": "^[A-Z]{2}$" },
+      "additionalProperties": {
+        "type": "object",
+        "allOf": [{ "$ref": "#/$defs/scale" }],
+        "required": ["name"],
+        "properties": { "name": { "type": "string", "minLength": 1 } },
+        "unevaluatedProperties": false
+      }
+    }
+  },
+  "$defs": {
+    "scale": {
+      "type": "object",
+      "required": ["source", "law", "brackets"],
+      "properties": {
+        "source": { "type": "string", "format": "uri", "pattern": "^https://" },
+        "law": { "type": "string", "minLength": 1 },
+        "brackets": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["from", "quota", "ratePct"],
+            "additionalProperties": false,
+            "properties": {
+              "from": { "type": "number", "minimum": 0, "description": "Lower bound of the bracket, in euros of general taxable base" },
+              "quota": { "type": "number", "minimum": 0, "description": "Tax due at `from`, as the official table prints it" },
+              "ratePct": { "type": "number", "exclusiveMinimum": 0, "maximum": 100, "description": "Rate on the base above `from`, in percent" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

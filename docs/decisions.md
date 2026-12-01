@@ -35,3 +35,12 @@ needs it.
 
 Every scale is copied from the official text and links it. A wrong rate
 here would quietly skew every figure built on it in both apps.
+
+## 5. Read from the AEAT's yearly manual, with the law it cites
+
+The scales for a year are copied from the AEAT's *Manual práctico de
+Renta* for that year (state: *gravamen estatal*; each region: its
+*gravamen autonómico* page), which prints each scale in force with its
+cumulative quotas and the provision it comes from. `source` links that
+page and `law` names the provision. The quotas let the check catch a
+mistyped bracket.

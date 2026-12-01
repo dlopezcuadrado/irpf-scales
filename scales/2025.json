@@ -1,0 +1,34 @@
+{
+  "$schema": "./schema.json",
+  "year": 2025,
+  "state": {
+    "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-estatal.html",
+    "law": "Ley 35/2006, del IRPF, art. 63.1.1º",
+    "brackets": [
+      { "from": 0, "quota": 0, "ratePct": 9.5 },
+      { "from": 12450, "quota": 1182.75, "ratePct": 12 },
+      { "from": 20200, "quota": 2112.75, "ratePct": 15 },
+      { "from": 35200, "quota": 4362.75, "ratePct": 18.5 },
+      { "from": 60000, "quota": 8950.75, "ratePct": 22.5 },
+      { "from": 300000, "quota": 62950.75, "ratePct": 24.5 }
+    ]
+  },
+  "regions": {
+    "AR": {
+      "name": "Aragón",
+      "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-autonoma-aragon.html",
+      "law": "Decreto Legislativo 1/2005, de 26 de septiembre, texto refundido de tributos cedidos de Aragón, art. 110-1",
+      "brackets": [
+        { "from": 0, "quota": 0, "ratePct": 9.5 },
+        { "from": 13072.5, "quota": 1241.89, "ratePct": 12 },
+        { "from": 21210, "quota": 2218.39, "ratePct": 15 },
+        { "from": 36960, "quota": 4580.89, "ratePct": 18.5 },
+        { "from": 52500, "quota": 7455.79, "ratePct": 20.5 },
+        { "from": 60000, "quota": 8993.29, "ratePct": 23 },
+        { "from": 80000, "quota": 13593.29, "ratePct": 24 },
+        { "from": 90000, "quota": 15993.29, "ratePct": 25 },
+        { "from": 130000, "quota": 25993.29, "ratePct": 25.5 }
+      ]
+    }
+  }
+}

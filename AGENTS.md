@@ -15,16 +15,26 @@ Settled decisions and why: [`docs/decisions.md`](docs/decisions.md).
   every scale was read from. Checked against `scales/schema.json`.
 - `cases/<year>.json` - test cases: a general base, the region, and the
   expected marginal rate and tax. Both packages must pass every case.
+- `scripts/check.mjs` - `npm run check`, what CI runs: each scale file
+  against the schema, each printed quota against the brackets before it
+  (so a mistyped figure shows), and each case against the scales. Run it
+  before calling anything done.
 - `ts/` - the npm package `irpf-scales`.
 - `dotnet/` - the NuGet package `IrpfScales`, with the JSON embedded.
 
 ## Conventions
 
-- A scale is only ever copied from the official text (BOE for the state,
-  each region's official bulletin), never from a calculator or a blog, and
-  its `source` links that text.
+- A scale is only ever copied from an official source - the AEAT's
+  *Manual práctico de Renta* for that year, or the law itself - never from
+  a calculator or a blog. `source` links the page it was read from and
+  `law` names the provision (see `docs/decisions.md` §5).
 - Amounts are euros as decimal numbers; rates are percentages (`9.5`, not
-  `0.095`).
+  `0.095`). Each bracket keeps the quota the official table prints at its
+  lower bound, so the check can compare it with the brackets.
+- Tax on a base is the quota of its bracket plus the rate on the rest,
+  rounded half up to the cent, state and regional each on their own; the
+  total is their sum. The marginal rate at a base is the one on the next
+  euro, so a base exactly on an edge is in the bracket that starts there.
 - Each bracket edge gets a case on each side of it.
 - Adding a tax year is one change: its scale file, its cases, and a version
   bump in both packages.
