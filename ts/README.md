@@ -31,7 +31,8 @@ grossTax({
 ```
 
 - `year` is the tax year: 2025 is the Renta filed in 2026.
-- `region` is a `Region`, one per common-regime autonomous community; its
+- `region` is a `Region`, one per common-regime autonomous community plus
+  Ceuta and Melilla; its
   value is the ISO 3166-2:ES code (`Region.Aragon` is `"AR"`).
   `regions(year)` lists the ones with a scale that year.
 - The marginal rate is the one on the next euro, so a base exactly on an
@@ -59,7 +60,8 @@ grossTax({
 Published to GitHub Packages, which needs a token even to install a
 public package - see [Installing](https://github.com/dlopezcuadrado/irpf-scales#installing).
 
-Covered: tax years 2023 to 2025, every common-regime region. No runtime dependencies; ESM; Node 18 or later.
+Covered: tax years 2023 to 2025, every common-regime region and Ceuta and
+Melilla (their scale, not the 60% deduction on income earned there). No runtime dependencies; ESM; Node 18 or later.
 
 This applies the published scales to a base you already know. It doesn't
 work out the base, the allowance or the deductions, and it isn't tax

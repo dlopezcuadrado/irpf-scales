@@ -25,7 +25,8 @@ Irpf.GrossTax(23_900m, 2_800m, 2025, Region.Aragon, new Allowance(5_550m, 5_550m
 ```
 
 - The year is the tax year: 2025 is the Renta filed in 2026.
-- The region is a `Region`, one per common-regime autonomous community.
+- The region is a `Region`, one per common-regime autonomous community plus
+  Ceuta and Melilla.
   `region.Code()` gives its ISO 3166-2:ES code and `RegionCodes.TryParse`
   reads one back. `Irpf.Regions(year)` lists the ones with a scale that year.
 - The marginal rate is the one on the next euro, so a base exactly on an
@@ -53,7 +54,8 @@ Irpf.GrossTax(23_900m, 2_800m, 2025, Region.Aragon, new Allowance(5_550m, 5_550m
 Published to GitHub Packages, which needs a token even to install a
 public package - see [Installing](https://github.com/dlopezcuadrado/irpf-scales#installing).
 
-Covered: tax years 2023 to 2025, every common-regime region. Targets .NET 8 and later; no dependencies.
+Covered: tax years 2023 to 2025, every common-regime region and Ceuta and
+Melilla (their scale, not the 60% deduction on income earned there). Targets .NET 8 and later; no dependencies.
 
 This applies the published scales to a base you already know. It doesn't
 work out the base, the allowance or the deductions, and it isn't tax

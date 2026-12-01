@@ -28,7 +28,10 @@ already know.
 ## Covered
 
 Tax years 2023 to 2025, all 15 common-regime regions (every autonomous
-community but País Vasco and Navarra, which have their own IRPF).
+community but País Vasco and Navarra, which have their own IRPF), and
+Ceuta and Melilla. Residents there pay the scale of Ley 35/2006 art. 65
+as their regional part; the 60% deduction on income earned there
+(art. 68.4) is a deduction, and like the others it isn't applied.
 
 For 2023, Extremadura's scale is the one set by Decreto-ley 4/2023, which
 applies to everyone but taxpayers who died before 15 September 2023: they

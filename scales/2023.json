@@ -224,6 +224,30 @@
         { "from": 150000, "quota": 33450, "ratePct": 28.5 },
         { "from": 200000, "quota": 47700, "ratePct": 29.5 }
       ]
+    },
+    "CE": {
+      "name": "Ceuta",
+      "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/especialidad-escala-autonomica-contribuyentes.html",
+      "law": "Ley 35/2006, del IRPF, art. 65, por su disposición adicional trigésima segunda",
+      "brackets": [
+        { "from": 0, "quota": 0, "ratePct": 9.5 },
+        { "from": 12450, "quota": 1182.75, "ratePct": 12 },
+        { "from": 20200, "quota": 2112.75, "ratePct": 15 },
+        { "from": 35200, "quota": 4362.75, "ratePct": 18.5 },
+        { "from": 60000, "quota": 8950.75, "ratePct": 22.5 }
+      ]
+    },
+    "ML": {
+      "name": "Melilla",
+      "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/especialidad-escala-autonomica-contribuyentes.html",
+      "law": "Ley 35/2006, del IRPF, art. 65, por su disposición adicional trigésima segunda",
+      "brackets": [
+        { "from": 0, "quota": 0, "ratePct": 9.5 },
+        { "from": 12450, "quota": 1182.75, "ratePct": 12 },
+        { "from": 20200, "quota": 2112.75, "ratePct": 15 },
+        { "from": 35200, "quota": 4362.75, "ratePct": 18.5 },
+        { "from": 60000, "quota": 8950.75, "ratePct": 22.5 }
+      ]
     }
   },
   "savings": {

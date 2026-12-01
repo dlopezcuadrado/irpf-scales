@@ -1,6 +1,6 @@
 namespace IrpfScales;
 
-/// <summary>A common-regime autonomous community.</summary>
+/// <summary>Where a resident pays the regional part: a common-regime autonomous community, or Ceuta or Melilla.</summary>
 public enum Region
 {
     /// <summary>Andalucía.</summary>
@@ -33,6 +33,10 @@ public enum Region
     Murcia,
     /// <summary>Comunitat Valenciana.</summary>
     ComunitatValenciana,
+    /// <summary>Ceuta.</summary>
+    Ceuta,
+    /// <summary>Melilla.</summary>
+    Melilla,
 }
 
 /// <summary>Each region's ISO 3166-2:ES code, as the scale files key it.</summary>
@@ -55,6 +59,8 @@ public static class RegionCodes
         [Region.Madrid] = "MD",
         [Region.Murcia] = "MC",
         [Region.ComunitatValenciana] = "VC",
+        [Region.Ceuta] = "CE",
+        [Region.Melilla] = "ML",
     };
 
     private static readonly IReadOnlyDictionary<string, Region> ByCode =

@@ -22,8 +22,8 @@
     "regions": {
       "type": "object",
       "propertyNames": {
-        "description": "ISO 3166-2:ES code of a common-regime autonomous community",
-        "enum": ["AN", "AR", "AS", "IB", "CN", "CB", "CL", "CM", "CT", "EX", "GA", "RI", "MD", "MC", "VC"]
+        "description": "ISO 3166-2:ES code of a common-regime autonomous community, or of Ceuta or Melilla",
+        "enum": ["AN", "AR", "AS", "IB", "CN", "CB", "CL", "CM", "CT", "EX", "GA", "RI", "MD", "MC", "VC", "CE", "ML"]
       },
       "additionalProperties": {
         "type": "object",

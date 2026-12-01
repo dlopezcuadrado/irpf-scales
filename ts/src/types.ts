@@ -1,4 +1,4 @@
-/** A common-regime autonomous community; each value is its ISO 3166-2:ES code. */
+/** Where a resident pays the regional part: a common-regime autonomous community, or Ceuta or Melilla. Each value is its ISO 3166-2:ES code. */
 export enum Region {
   Andalucia = "AN",
   Aragon = "AR",
@@ -15,6 +15,8 @@ export enum Region {
   Madrid = "MD",
   Murcia = "MC",
   ComunitatValenciana = "VC",
+  Ceuta = "CE",
+  Melilla = "ML",
 }
 
 export interface Bracket {
