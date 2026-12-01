@@ -42,6 +42,8 @@ export interface YearScales {
   readonly year: number;
   readonly state: Scale;
   readonly regions: Readonly<Partial<Record<Region, RegionalScale>>>;
+  /** The savings-base scales; the regional one is set by the state law, the same for every region. */
+  readonly savings: { readonly state: Scale; readonly regional: Scale };
 }
 
 export interface Query {
@@ -50,6 +52,13 @@ export interface Query {
   /** Tax year, e.g. 2025 for the Renta filed in 2026. */
   readonly year: number;
   readonly region: Region;
+}
+
+export interface SavingsQuery {
+  /** Savings taxable base (*base liquidable del ahorro*), in euros. */
+  readonly base: number;
+  /** Tax year, e.g. 2025 for the Renta filed in 2026. */
+  readonly year: number;
 }
 
 export interface MarginalRate {

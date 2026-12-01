@@ -81,6 +81,31 @@ public sealed class IrpfTests
     }
 
     [Fact]
+    public void GivesTheSavingsRateAndTheStretchItHoldsOver()
+    {
+        Assert.Equal(
+            new MarginalRate(23m, 11.5m, 11.5m, new BracketRange(50_000m, 200_000m), 10_000m),
+            Irpf.SavingsMarginalRate(60_000m, 2025));
+        Assert.Equal(new BracketRange(300_000m, null), Irpf.SavingsMarginalRate(2_000_000m, 2025).Bracket);
+    }
+
+    [Fact]
+    public void RefusesASavingsBaseForAYearWithNoScalesOrBelowZero()
+    {
+        Assert.Throws<ScaleNotFoundException>(() => Irpf.SavingsTaxDue(1_000m, 2019));
+        Assert.Throws<ArgumentOutOfRangeException>(() => Irpf.SavingsTaxDue(-1m, 2025));
+    }
+
+    [Fact]
+    public void GivesThePublishedSavingsScalesWithTheirSources()
+    {
+        var (state, regional) = Irpf.SavingsScales(2025);
+        Assert.Contains("art. 66", state.Law);
+        Assert.Contains("art. 76", regional.Law);
+        Assert.Equal(new Bracket(300_000m, 35_940m, 15m), regional.Brackets[^1]);
+    }
+
+    [Fact]
     public void GivesThePublishedScalesWithTheirSources()
     {
         var (state, regional) = Irpf.Scales(2025, Region.Aragon);

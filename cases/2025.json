@@ -394,5 +394,189 @@
         "total": 482294.04
       }
     }
+  ],
+  "savings": [
+    {
+      "base": 0,
+      "marginal": {
+        "ratePct": 19,
+        "statePct": 9.5,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 0,
+        "regional": 0,
+        "total": 0
+      }
+    },
+    {
+      "base": 0.05,
+      "marginal": {
+        "ratePct": 19,
+        "statePct": 9.5,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 0,
+        "regional": 0,
+        "total": 0
+      }
+    },
+    {
+      "base": 0.06,
+      "marginal": {
+        "ratePct": 19,
+        "statePct": 9.5,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 0.01,
+        "regional": 0.01,
+        "total": 0.02
+      }
+    },
+    {
+      "base": 1,
+      "marginal": {
+        "ratePct": 19,
+        "statePct": 9.5,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 0.1,
+        "regional": 0.1,
+        "total": 0.2
+      }
+    },
+    {
+      "base": 5999,
+      "marginal": {
+        "ratePct": 19,
+        "statePct": 9.5,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 569.91,
+        "regional": 569.91,
+        "total": 1139.82
+      }
+    },
+    {
+      "base": 6000,
+      "marginal": {
+        "ratePct": 21,
+        "statePct": 10.5,
+        "regionalPct": 10.5
+      },
+      "tax": {
+        "state": 570,
+        "regional": 570,
+        "total": 1140
+      }
+    },
+    {
+      "base": 20000,
+      "marginal": {
+        "ratePct": 21,
+        "statePct": 10.5,
+        "regionalPct": 10.5
+      },
+      "tax": {
+        "state": 2040,
+        "regional": 2040,
+        "total": 4080
+      }
+    },
+    {
+      "base": 49999,
+      "marginal": {
+        "ratePct": 21,
+        "statePct": 10.5,
+        "regionalPct": 10.5
+      },
+      "tax": {
+        "state": 5189.9,
+        "regional": 5189.9,
+        "total": 10379.8
+      }
+    },
+    {
+      "base": 50000,
+      "marginal": {
+        "ratePct": 23,
+        "statePct": 11.5,
+        "regionalPct": 11.5
+      },
+      "tax": {
+        "state": 5190,
+        "regional": 5190,
+        "total": 10380
+      }
+    },
+    {
+      "base": 199999,
+      "marginal": {
+        "ratePct": 23,
+        "statePct": 11.5,
+        "regionalPct": 11.5
+      },
+      "tax": {
+        "state": 22439.89,
+        "regional": 22439.89,
+        "total": 44879.78
+      }
+    },
+    {
+      "base": 200000,
+      "marginal": {
+        "ratePct": 27,
+        "statePct": 13.5,
+        "regionalPct": 13.5
+      },
+      "tax": {
+        "state": 22440,
+        "regional": 22440,
+        "total": 44880
+      }
+    },
+    {
+      "base": 299999,
+      "marginal": {
+        "ratePct": 27,
+        "statePct": 13.5,
+        "regionalPct": 13.5
+      },
+      "tax": {
+        "state": 35939.87,
+        "regional": 35939.87,
+        "total": 71879.74
+      }
+    },
+    {
+      "base": 300000,
+      "marginal": {
+        "ratePct": 30,
+        "statePct": 15,
+        "regionalPct": 15
+      },
+      "tax": {
+        "state": 35940,
+        "regional": 35940,
+        "total": 71880
+      }
+    },
+    {
+      "base": 1000000,
+      "marginal": {
+        "ratePct": 30,
+        "statePct": 15,
+        "regionalPct": 15
+      },
+      "tax": {
+        "state": 140940,
+        "regional": 140940,
+        "total": 281880
+      }
+    }
   ]
 }

@@ -1,20 +1,39 @@
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { describe, it } from "node:test";
-import { marginalRate, Region, regions, ScaleNotFoundError, scales, taxDue, years } from "../dist/index.js";
+import {
+  marginalRate,
+  Region,
+  regions,
+  savingsMarginalRate,
+  savingsScales,
+  savingsTaxDue,
+  ScaleNotFoundError,
+  scales,
+  taxDue,
+  years,
+} from "../dist/index.js";
 
 const casesDir = new URL("../../cases/", import.meta.url);
 const caseFiles = readdirSync(casesDir).filter((name) => /^\d{4}\.json$/.test(name));
 
 describe("the shared cases", () => {
   for (const file of caseFiles) {
-    const { year, cases } = JSON.parse(readFileSync(new URL(file, casesDir), "utf8"));
+    const { year, cases, savings } = JSON.parse(readFileSync(new URL(file, casesDir), "utf8"));
     for (const c of cases) {
       it(`${year} ${c.region} at ${c.base} €`, () => {
         const query = { base: c.base, year, region: c.region };
         const { ratePct, statePct, regionalPct } = marginalRate(query);
         assert.deepEqual({ ratePct, statePct, regionalPct }, c.marginal);
         assert.deepEqual(taxDue(query), c.tax);
+      });
+    }
+    for (const c of savings) {
+      it(`${year} savings at ${c.base} €`, () => {
+        const query = { base: c.base, year };
+        const { ratePct, statePct, regionalPct } = savingsMarginalRate(query);
+        assert.deepEqual({ ratePct, statePct, regionalPct }, c.marginal);
+        assert.deepEqual(savingsTaxDue(query), c.tax);
       });
     }
   }
@@ -55,6 +74,34 @@ describe("taxDue", () => {
   it("takes cents of base", () => {
     assert.deepEqual(taxDue({ base: 0.05, year: 2025, region: Region.Aragon }), { state: 0, regional: 0, total: 0 });
     assert.deepEqual(taxDue({ base: 0.06, year: 2025, region: Region.Aragon }), { state: 0.01, regional: 0.01, total: 0.02 });
+  });
+});
+
+describe("the savings base", () => {
+  it("gives the stretch of base the combined rate holds over, and how far into it the base is", () => {
+    assert.deepEqual(savingsMarginalRate({ base: 60_000, year: 2025 }), {
+      ratePct: 23,
+      statePct: 11.5,
+      regionalPct: 11.5,
+      bracket: { from: 50_000, to: 200_000 },
+      aboveBracketFloor: 10_000,
+    });
+  });
+
+  it("leaves the top bracket open", () => {
+    assert.deepEqual(savingsMarginalRate({ base: 2_000_000, year: 2025 }).bracket, { from: 300_000, to: null });
+  });
+
+  it("refuses a year with no scales and a base below 0", () => {
+    assert.throws(() => savingsTaxDue({ base: 1_000, year: 2019 }), ScaleNotFoundError);
+    assert.throws(() => savingsTaxDue({ base: -1, year: 2025 }), RangeError);
+  });
+
+  it("gives the published scales with their sources", () => {
+    const { state, regional } = savingsScales(2025);
+    assert.match(state.law, /art\. 66/);
+    assert.match(regional.law, /art\. 76/);
+    assert.match(regional.source, /gravamen-base-liquidable-ahorro/);
   });
 });
 

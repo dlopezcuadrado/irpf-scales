@@ -27,6 +27,18 @@ function apply(brackets, base) {
   return { ratePct: bracket.ratePct, tax: tax / 100 };
 }
 
+function checkCase(where, c, stateScale, regionalScale) {
+  const state = apply(stateScale.brackets, c.base);
+  const regional = apply(regionalScale.brackets, c.base);
+  const got = {
+    marginal: { ratePct: state.ratePct + regional.ratePct, statePct: state.ratePct, regionalPct: regional.ratePct },
+    tax: { state: state.tax, regional: regional.tax, total: (cents(state.tax) + cents(regional.tax)) / 100 },
+  };
+  if (JSON.stringify(got) !== JSON.stringify({ marginal: c.marginal, tax: c.tax })) {
+    fail(where, `expected ${JSON.stringify({ marginal: c.marginal, tax: c.tax })}, the scales give ${JSON.stringify(got)}`);
+  }
+}
+
 const years = readdirSync(new URL("../scales/", import.meta.url))
   .filter((name) => /^\d{4}\.json$/.test(name))
   .map((name) => name.slice(0, 4));
@@ -44,8 +56,10 @@ for (const year of years) {
   if (String(scale.year) !== year) fail(`scales/${year}.json`, `says year ${scale.year}`);
   checkScale(`${year} state`, scale.state);
   for (const [code, region] of Object.entries(scale.regions)) checkScale(`${year} ${code}`, region);
+  checkScale(`${year} savings state`, scale.savings.state);
+  checkScale(`${year} savings regional`, scale.savings.regional);
 
-  const { cases } = read(`cases/${year}.json`);
+  const { cases, savings } = read(`cases/${year}.json`);
   for (const c of cases) {
     const where = `cases/${year}.json base ${c.base} ${c.region}`;
     const region = scale.regions[c.region];
@@ -53,17 +67,10 @@ for (const year of years) {
       fail(where, "no scale for that region");
       continue;
     }
-    const state = apply(scale.state.brackets, c.base);
-    const regional = apply(region.brackets, c.base);
-    const got = {
-      marginal: { ratePct: state.ratePct + regional.ratePct, statePct: state.ratePct, regionalPct: regional.ratePct },
-      tax: { state: state.tax, regional: regional.tax, total: (cents(state.tax) + cents(regional.tax)) / 100 },
-    };
-    if (JSON.stringify(got) !== JSON.stringify({ marginal: c.marginal, tax: c.tax })) {
-      fail(where, `expected ${JSON.stringify({ marginal: c.marginal, tax: c.tax })}, the scales give ${JSON.stringify(got)}`);
-    }
+    checkCase(where, c, scale.state, region);
   }
-  console.log(`${year}: ${1 + Object.keys(scale.regions).length} scales, ${cases.length} cases`);
+  for (const c of savings) checkCase(`cases/${year}.json savings base ${c.base}`, c, scale.savings.state, scale.savings.regional);
+  console.log(`${year}: ${3 + Object.keys(scale.regions).length} scales, ${cases.length + savings.length} cases`);
 }
 
 if (failures.length) {

@@ -32,13 +32,42 @@ public static class Irpf
         return new ScalePair(forYear.State, regional);
     }
 
+    /// <summary>The state and regional savings-base scales for a year, as published.</summary>
+    public static SavingsScalePair SavingsScales(int year) => ForYear(year).Savings;
+
     /// <summary>The combined state + regional rate on the next euro of a general taxable base.</summary>
     public static MarginalRate MarginalRate(decimal generalBase, int year, Region region)
     {
         var (state, regional) = Scales(year, region);
-        CheckBase(generalBase);
-        var (stateBracket, stateNext) = BracketAt(state.Brackets, generalBase);
-        var (regionalBracket, regionalNext) = BracketAt(regional.Brackets, generalBase);
+        return MarginalRateOn(state, regional, generalBase);
+    }
+
+    /// <summary>The tax on a general taxable base: each part rounded half up to the cent, the total their sum.</summary>
+    public static TaxDue TaxDue(decimal generalBase, int year, Region region)
+    {
+        var (state, regional) = Scales(year, region);
+        return TaxDueOn(state, regional, generalBase);
+    }
+
+    /// <summary>The combined state + regional rate on the next euro of a savings taxable base.</summary>
+    public static MarginalRate SavingsMarginalRate(decimal savingsBase, int year)
+    {
+        var (state, regional) = SavingsScales(year);
+        return MarginalRateOn(state, regional, savingsBase);
+    }
+
+    /// <summary>The tax on a savings taxable base: each part rounded half up to the cent, the total their sum.</summary>
+    public static TaxDue SavingsTaxDue(decimal savingsBase, int year)
+    {
+        var (state, regional) = SavingsScales(year);
+        return TaxDueOn(state, regional, savingsBase);
+    }
+
+    private static MarginalRate MarginalRateOn(Scale state, Scale regional, decimal taxableBase)
+    {
+        CheckBase(taxableBase);
+        var (stateBracket, stateNext) = BracketAt(state.Brackets, taxableBase);
+        var (regionalBracket, regionalNext) = BracketAt(regional.Brackets, taxableBase);
         var from = Math.Max(stateBracket.From, regionalBracket.From);
         var nextEdges = new[] { stateNext?.From, regionalNext?.From }.OfType<decimal>().ToList();
         return new MarginalRate(
@@ -46,16 +75,14 @@ public static class Irpf
             stateBracket.RatePct,
             regionalBracket.RatePct,
             new BracketRange(from, nextEdges.Count > 0 ? nextEdges.Min() : null),
-            generalBase - from);
+            taxableBase - from);
     }
 
-    /// <summary>The tax on a general taxable base: each part rounded half up to the cent, the total their sum.</summary>
-    public static TaxDue TaxDue(decimal generalBase, int year, Region region)
+    private static TaxDue TaxDueOn(Scale state, Scale regional, decimal taxableBase)
     {
-        var (state, regional) = Scales(year, region);
-        CheckBase(generalBase);
-        var stateTax = Tax(state.Brackets, generalBase);
-        var regionalTax = Tax(regional.Brackets, generalBase);
+        CheckBase(taxableBase);
+        var stateTax = Tax(state.Brackets, taxableBase);
+        var regionalTax = Tax(regional.Brackets, taxableBase);
         return new TaxDue(stateTax, regionalTax, stateTax + regionalTax);
     }
 
@@ -64,25 +91,25 @@ public static class Irpf
         ?? throw new ScaleNotFoundException(
             $"No scales for {year}; there are for {string.Join(", ", All.Select(scales => scales.Year))}");
 
-    private static void CheckBase(decimal generalBase)
+    private static void CheckBase(decimal taxableBase)
     {
-        if (generalBase < 0)
+        if (taxableBase < 0)
         {
-            throw new ArgumentOutOfRangeException(nameof(generalBase), generalBase, "The base must be a number of euros from 0 up");
+            throw new ArgumentOutOfRangeException(nameof(taxableBase), taxableBase, "The base must be a number of euros from 0 up");
         }
     }
 
-    private static (Bracket Bracket, Bracket? Next) BracketAt(IReadOnlyList<Bracket> brackets, decimal generalBase)
+    private static (Bracket Bracket, Bracket? Next) BracketAt(IReadOnlyList<Bracket> brackets, decimal taxableBase)
     {
         var index = brackets.Count - 1;
-        while (brackets[index].From > generalBase) index--;
+        while (brackets[index].From > taxableBase) index--;
         return (brackets[index], index + 1 < brackets.Count ? brackets[index + 1] : null);
     }
 
-    private static decimal Tax(IReadOnlyList<Bracket> brackets, decimal generalBase)
+    private static decimal Tax(IReadOnlyList<Bracket> brackets, decimal taxableBase)
     {
-        var (bracket, _) = BracketAt(brackets, generalBase);
-        var rest = Math.Round(generalBase - bracket.From, 2, MidpointRounding.AwayFromZero);
+        var (bracket, _) = BracketAt(brackets, taxableBase);
+        var rest = Math.Round(taxableBase - bracket.From, 2, MidpointRounding.AwayFromZero);
         return bracket.Quota + Math.Round(rest * bracket.RatePct / 100m, 2, MidpointRounding.AwayFromZero);
     }
 
@@ -101,5 +128,5 @@ public static class Irpf
             .ToList();
     }
 
-    private sealed record YearScales(int Year, Scale State, IReadOnlyDictionary<string, RegionalScale> Regions);
+    private sealed record YearScales(int Year, Scale State, IReadOnlyDictionary<string, RegionalScale> Regions, SavingsScalePair Savings);
 }

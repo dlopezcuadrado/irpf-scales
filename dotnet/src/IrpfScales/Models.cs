@@ -16,6 +16,9 @@ public sealed record RegionalScale(string Name, string Source, string Law, IRead
 /// <summary>The state scale and one region's, for one tax year.</summary>
 public sealed record ScalePair(Scale State, RegionalScale Regional);
 
+/// <summary>The state and regional savings-base scales for one tax year; the regional one is set by the state law, the same for every region.</summary>
+public sealed record SavingsScalePair(Scale State, Scale Regional);
+
 /// <summary>A region with a scale for a year.</summary>
 public sealed record CoveredRegion(Region Region, string Name);
 

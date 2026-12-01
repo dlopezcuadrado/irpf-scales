@@ -3,12 +3,22 @@
   "$id": "https://github.com/dlopezcuadrado/irpf-scales/scales/schema.json",
   "title": "IRPF general-base scales for one tax year",
   "type": "object",
-  "required": ["year", "state", "regions"],
+  "required": ["year", "state", "regions", "savings"],
   "additionalProperties": false,
   "properties": {
     "$schema": { "type": "string" },
     "year": { "type": "integer", "minimum": 2015 },
     "state": { "$ref": "#/$defs/scale" },
+    "savings": {
+      "description": "The savings-base scales: the state's, and the regional one the state law sets for every common-regime region",
+      "type": "object",
+      "required": ["state", "regional"],
+      "additionalProperties": false,
+      "properties": {
+        "state": { "type": "object", "$ref": "#/$defs/scale", "unevaluatedProperties": false },
+        "regional": { "type": "object", "$ref": "#/$defs/scale", "unevaluatedProperties": false }
+      }
+    },
     "regions": {
       "type": "object",
       "propertyNames": {

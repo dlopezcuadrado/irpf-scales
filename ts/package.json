@@ -1,6 +1,6 @@
 {
   "name": "@dlopezcuadrado/irpf-scales",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Spanish IRPF general-base scales (state and regional): the marginal rate and the tax due on a taxable base, from the official tables",
   "keywords": [
     "irpf",

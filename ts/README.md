@@ -1,8 +1,9 @@
 # @dlopezcuadrado/irpf-scales
 
-The Spanish IRPF scales for the general base, state and regional, copied
-from the AEAT's yearly *Manual práctico de Renta*: the marginal rate and
-the tax due on a general taxable base (*base liquidable general*).
+The Spanish IRPF scales, state and regional, copied from the AEAT's
+yearly *Manual práctico de Renta*: the marginal rate and the tax due on a
+general taxable base (*base liquidable general*) and on a savings taxable
+base (*base liquidable del ahorro*).
 
 ```ts
 import { marginalRate, Region, taxDue } from "@dlopezcuadrado/irpf-scales";
@@ -13,6 +14,9 @@ marginalRate({ base: 45_000, year: 2025, region: Region.Aragon });
 
 taxDue({ base: 45_000, year: 2025, region: Region.Aragon });
 // { state: 6175.75, regional: 6068.29, total: 12244.04 }
+
+savingsTaxDue({ base: 60_000, year: 2025 });
+// { state: 6340, regional: 6340, total: 12680 }
 ```
 
 - `year` is the tax year: 2025 is the Renta filed in 2026.
@@ -28,11 +32,15 @@ taxDue({ base: 45_000, year: 2025, region: Region.Aragon });
   ones there are. A base below 0 or not a number throws `RangeError`.
 - `scales(year, region)` gives the published tables, with the page and
   the law each comes from.
+- The savings base (dividends, interest, gains from selling assets) has
+  its own scale: `savingsMarginalRate` and `savingsTaxDue` take a base and
+  a year, no region, since its regional half is the same everywhere.
+  `savingsScales(year)` gives its tables.
 
 Published to GitHub Packages, which needs a token even to install a
 public package - see [Installing](https://github.com/dlopezcuadrado/irpf-scales#installing).
 
-Covered: 2025, Aragón. No runtime dependencies; ESM; Node 18 or later.
+Covered: 2025; the general base for Aragón, the savings base for every common-regime region. No runtime dependencies; ESM; Node 18 or later.
 
 This applies the published scales to a base you already know. It doesn't
 work out the base, the deductions or the allowances, and it isn't tax

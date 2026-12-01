@@ -30,5 +30,29 @@
         { "from": 130000, "quota": 25993.29, "ratePct": 25.5 }
       ]
     }
+  },
+  "savings": {
+    "state": {
+      "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-ahorro/gravamen-estatal.html",
+      "law": "Ley 35/2006, del IRPF, art. 66.1",
+      "brackets": [
+        { "from": 0, "quota": 0, "ratePct": 9.5 },
+        { "from": 6000, "quota": 570, "ratePct": 10.5 },
+        { "from": 50000, "quota": 5190, "ratePct": 11.5 },
+        { "from": 200000, "quota": 22440, "ratePct": 13.5 },
+        { "from": 300000, "quota": 35940, "ratePct": 15 }
+      ]
+    },
+    "regional": {
+      "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-ahorro/gravamen-autonomico.html",
+      "law": "Ley 35/2006, del IRPF, art. 76",
+      "brackets": [
+        { "from": 0, "quota": 0, "ratePct": 9.5 },
+        { "from": 6000, "quota": 570, "ratePct": 10.5 },
+        { "from": 50000, "quota": 5190, "ratePct": 11.5 },
+        { "from": 200000, "quota": 22440, "ratePct": 13.5 },
+        { "from": 300000, "quota": 35940, "ratePct": 15 }
+      ]
+    }
   }
 }

@@ -10,11 +10,12 @@ Settled decisions and why: [`docs/decisions.md`](docs/decisions.md).
 
 ## Layout
 
-- `scales/<year>.json` - one file per tax year: the state scale and each
-  region's, each bracket's lower bound and rate, and the official source
+- `scales/<year>.json` - one file per tax year: the general-base scales
+  (the state's and each region's) and the savings-base scales (state and
+  regional, the same for every region), each bracket's lower bound and rate, and the official source
   every scale was read from. Checked against `scales/schema.json`.
-- `cases/<year>.json` - test cases: a general base, the region, and the
-  expected marginal rate and tax. Both packages must pass every case.
+- `cases/<year>.json` - test cases: a general base and the region, or a
+  savings base, and the expected marginal rate and tax. Both packages must pass every case.
 - `scripts/check.mjs` - `npm run check`, what CI runs: each scale file
   against the schema, each printed quota against the brackets before it
   (so a mistyped figure shows), and each case against the scales. Run it

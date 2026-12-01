@@ -1,7 +1,8 @@
 # irpf-scales
 
-The Spanish personal income tax (IRPF) scales for the general base - the
-state's and each region's - one JSON file per tax year, read by two small
+The Spanish personal income tax (IRPF) scales - for the general base, the
+state's and each region's, and for the savings base - one JSON file per
+tax year, read by two small
 packages:
 
 - **npm** `@dlopezcuadrado/irpf-scales` (TypeScript)
@@ -12,7 +13,8 @@ asks for a token even to install a public package, so see
 [Installing](#installing).
 
 Both answer the same two questions for a general taxable base (*base
-liquidable general*), a tax year and a region: the marginal rate (state
+liquidable general*), a tax year and a region, or for a savings taxable
+base (*base liquidable del ahorro*) and a tax year: the marginal rate (state
 part + regional part) and the tax due on that base, with the bracket it
 falls in.
 
@@ -23,7 +25,8 @@ Not tax advice: it applies the published scales to a base you already know.
 
 ## Covered
 
-Tax year 2025, Aragón. More years and regions are tracked in
+Tax year 2025: the general base for Aragón, the savings base for every
+common-regime region. More years and regions are tracked in
 [the issues](https://github.com/dlopezcuadrado/irpf-scales/issues).
 
 ## TypeScript

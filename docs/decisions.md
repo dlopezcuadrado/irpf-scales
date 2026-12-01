@@ -34,12 +34,15 @@ organisation's). npmjs.com and NuGet.org, with trusted publishing, would
 install with no token at all; moving there later only changes where the
 publish job pushes and where the apps install from.
 
-## 3. The general base only, to start
+## 3. The general base and the savings base, each on its own
 
-What the apps need is the marginal rate on the general base: deductible
-mortgage interest on a rental and pension contributions both lower that
-base. The savings base has its own scale and can be added when an app
-needs it.
+What the apps first needed was the marginal rate on the general base:
+deductible mortgage interest on a rental and pension contributions both
+lower that base. The savings base (dividends, interest, gains from
+selling assets) has its own scale, kept beside it in each year's file.
+Its regional half is set by the state law (Ley 35/2006, art. 76), the
+same for every common-regime region, so it is stored once per year and
+the savings functions take no region.
 
 ## 4. Official sources only
 
