@@ -95,6 +95,11 @@ describe("the savings base", () => {
     });
   });
 
+  it("tops out at 28% before 2025 and at 30% from it", () => {
+    assert.equal(savingsMarginalRate({ base: 400_000, year: 2024 }).ratePct, 28);
+    assert.equal(savingsMarginalRate({ base: 400_000, year: 2025 }).ratePct, 30);
+  });
+
   it("leaves the top bracket open", () => {
     assert.deepEqual(savingsMarginalRate({ base: 2_000_000, year: 2025 }).bracket, { from: 300_000, to: null });
   });
@@ -150,7 +155,7 @@ describe("what isn't covered", () => {
 
 describe("what is covered", () => {
   it("lists the years and each year's regions", () => {
-    assert.deepEqual(years(), [2025]);
+    assert.deepEqual(years(), [2023, 2024, 2025]);
     assert.deepEqual(
       regions(2025).map(({ region }) => region),
       Object.values(Region),

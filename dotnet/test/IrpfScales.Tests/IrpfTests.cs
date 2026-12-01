@@ -65,7 +65,7 @@ public sealed class IrpfTests
     [Fact]
     public void ListsTheYearsAndEachYearsRegions()
     {
-        Assert.Equal([2025], Irpf.Years());
+        Assert.Equal([2023, 2024, 2025], Irpf.Years());
         Assert.Equal(Enum.GetValues<Region>(), Irpf.Regions(2025).Select(covered => covered.Region));
         Assert.Contains(new CoveredRegion(Region.Aragon, "Aragón"), Irpf.Regions(2025));
     }
@@ -87,6 +87,15 @@ public sealed class IrpfTests
             new MarginalRate(23m, 11.5m, 11.5m, new BracketRange(50_000m, 200_000m), 10_000m),
             Irpf.SavingsMarginalRate(60_000m, 2025));
         Assert.Equal(new BracketRange(300_000m, null), Irpf.SavingsMarginalRate(2_000_000m, 2025).Bracket);
+    }
+
+    [Theory]
+    [InlineData(2023, 28)]
+    [InlineData(2024, 28)]
+    [InlineData(2025, 30)]
+    public void TopsTheSavingsRateOutAt28BeforeTwentyTwentyFiveAnd30FromIt(int year, decimal topRate)
+    {
+        Assert.Equal(topRate, Irpf.SavingsMarginalRate(400_000m, year).RatePct);
     }
 
     [Fact]

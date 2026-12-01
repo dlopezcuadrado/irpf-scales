@@ -1,0 +1,4750 @@
+{
+  "year": 2024,
+  "rounding": "Each part rounded half up to the cent; total is their sum.",
+  "cases": [
+    {
+      "base": 0,
+      "region": "AN",
+      "marginal": {
+        "ratePct": 19,
+        "statePct": 9.5,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 0,
+        "regional": 0,
+        "total": 0
+      }
+    },
+    {
+      "base": 1,
+      "region": "AN",
+      "marginal": {
+        "ratePct": 19,
+        "statePct": 9.5,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 0.1,
+        "regional": 0.1,
+        "total": 0.2
+      }
+    },
+    {
+      "base": 12449,
+      "region": "AN",
+      "marginal": {
+        "ratePct": 19,
+        "statePct": 9.5,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 1182.66,
+        "regional": 1182.66,
+        "total": 2365.32
+      }
+    },
+    {
+      "base": 12450,
+      "region": "AN",
+      "marginal": {
+        "ratePct": 21.5,
+        "statePct": 12,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 1182.75,
+        "regional": 1182.75,
+        "total": 2365.5
+      }
+    },
+    {
+      "base": 12999,
+      "region": "AN",
+      "marginal": {
+        "ratePct": 21.5,
+        "statePct": 12,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 1248.63,
+        "regional": 1234.91,
+        "total": 2483.54
+      }
+    },
+    {
+      "base": 13000,
+      "region": "AN",
+      "marginal": {
+        "ratePct": 24,
+        "statePct": 12,
+        "regionalPct": 12
+      },
+      "tax": {
+        "state": 1248.75,
+        "regional": 1235,
+        "total": 2483.75
+      }
+    },
+    {
+      "base": 20199,
+      "region": "AN",
+      "marginal": {
+        "ratePct": 24,
+        "statePct": 12,
+        "regionalPct": 12
+      },
+      "tax": {
+        "state": 2112.63,
+        "regional": 2098.88,
+        "total": 4211.51
+      }
+    },
+    {
+      "base": 20200,
+      "region": "AN",
+      "marginal": {
+        "ratePct": 27,
+        "statePct": 15,
+        "regionalPct": 12
+      },
+      "tax": {
+        "state": 2112.75,
+        "regional": 2099,
+        "total": 4211.75
+      }
+    },
+    {
+      "base": 21099,
+      "region": "AN",
+      "marginal": {
+        "ratePct": 27,
+        "statePct": 15,
+        "regionalPct": 12
+      },
+      "tax": {
+        "state": 2247.6,
+        "regional": 2206.88,
+        "total": 4454.48
+      }
+    },
+    {
+      "base": 21100,
+      "region": "AN",
+      "marginal": {
+        "ratePct": 30,
+        "statePct": 15,
+        "regionalPct": 15
+      },
+      "tax": {
+        "state": 2247.75,
+        "regional": 2207,
+        "total": 4454.75
+      }
+    },
+    {
+      "base": 35199,
+      "region": "AN",
+      "marginal": {
+        "ratePct": 30,
+        "statePct": 15,
+        "regionalPct": 15
+      },
+      "tax": {
+        "state": 4362.6,
+        "regional": 4321.85,
+        "total": 8684.45
+      }
+    },
+    {
+      "base": 35200,
+      "region": "AN",
+      "marginal": {
+        "ratePct": 37,
+        "statePct": 18.5,
+        "regionalPct": 18.5
+      },
+      "tax": {
+        "state": 4362.75,
+        "regional": 4322,
+        "total": 8684.75
+      }
+    },
+    {
+      "base": 59999,
+      "region": "AN",
+      "marginal": {
+        "ratePct": 37,
+        "statePct": 18.5,
+        "regionalPct": 18.5
+      },
+      "tax": {
+        "state": 8950.57,
+        "regional": 8909.82,
+        "total": 17860.39
+      }
+    },
+    {
+      "base": 60000,
+      "region": "AN",
+      "marginal": {
+        "ratePct": 45,
+        "statePct": 22.5,
+        "regionalPct": 22.5
+      },
+      "tax": {
+        "state": 8950.75,
+        "regional": 8910,
+        "total": 17860.75
+      }
+    },
+    {
+      "base": 299999,
+      "region": "AN",
+      "marginal": {
+        "ratePct": 45,
+        "statePct": 22.5,
+        "regionalPct": 22.5
+      },
+      "tax": {
+        "state": 62950.53,
+        "regional": 62909.78,
+        "total": 125860.31
+      }
+    },
+    {
+      "base": 300000,
+      "region": "AN",
+      "marginal": {
+        "ratePct": 47,
+        "statePct": 24.5,
+        "regionalPct": 22.5
+      },
+      "tax": {
+        "state": 62950.75,
+        "regional": 62910,
+        "total": 125860.75
+      }
+    },
+    {
+      "base": 1000000,
+      "region": "AN",
+      "marginal": {
+        "ratePct": 47,
+        "statePct": 24.5,
+        "regionalPct": 22.5
+      },
+      "tax": {
+        "state": 234450.75,
+        "regional": 220410,
+        "total": 454860.75
+      }
+    },
+    {
+      "base": 0,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 19,
+        "statePct": 9.5,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 0,
+        "regional": 0,
+        "total": 0
+      }
+    },
+    {
+      "base": 1,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 19,
+        "statePct": 9.5,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 0.1,
+        "regional": 0.1,
+        "total": 0.2
+      }
+    },
+    {
+      "base": 12449,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 19,
+        "statePct": 9.5,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 1182.66,
+        "regional": 1182.66,
+        "total": 2365.32
+      }
+    },
+    {
+      "base": 12450,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 21.5,
+        "statePct": 12,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 1182.75,
+        "regional": 1182.75,
+        "total": 2365.5
+      }
+    },
+    {
+      "base": 13071.5,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 21.5,
+        "statePct": 12,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 1257.33,
+        "regional": 1241.79,
+        "total": 2499.12
+      }
+    },
+    {
+      "base": 13072.5,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 24,
+        "statePct": 12,
+        "regionalPct": 12
+      },
+      "tax": {
+        "state": 1257.45,
+        "regional": 1241.89,
+        "total": 2499.34
+      }
+    },
+    {
+      "base": 20199,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 24,
+        "statePct": 12,
+        "regionalPct": 12
+      },
+      "tax": {
+        "state": 2112.63,
+        "regional": 2097.07,
+        "total": 4209.7
+      }
+    },
+    {
+      "base": 20200,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 27,
+        "statePct": 15,
+        "regionalPct": 12
+      },
+      "tax": {
+        "state": 2112.75,
+        "regional": 2097.19,
+        "total": 4209.94
+      }
+    },
+    {
+      "base": 21209,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 27,
+        "statePct": 15,
+        "regionalPct": 12
+      },
+      "tax": {
+        "state": 2264.1,
+        "regional": 2218.27,
+        "total": 4482.37
+      }
+    },
+    {
+      "base": 21210,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 30,
+        "statePct": 15,
+        "regionalPct": 15
+      },
+      "tax": {
+        "state": 2264.25,
+        "regional": 2218.39,
+        "total": 4482.64
+      }
+    },
+    {
+      "base": 35199,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 30,
+        "statePct": 15,
+        "regionalPct": 15
+      },
+      "tax": {
+        "state": 4362.6,
+        "regional": 4316.74,
+        "total": 8679.34
+      }
+    },
+    {
+      "base": 35200,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 33.5,
+        "statePct": 18.5,
+        "regionalPct": 15
+      },
+      "tax": {
+        "state": 4362.75,
+        "regional": 4316.89,
+        "total": 8679.64
+      }
+    },
+    {
+      "base": 36959,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 33.5,
+        "statePct": 18.5,
+        "regionalPct": 15
+      },
+      "tax": {
+        "state": 4688.17,
+        "regional": 4580.74,
+        "total": 9268.91
+      }
+    },
+    {
+      "base": 36960,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 37,
+        "statePct": 18.5,
+        "regionalPct": 18.5
+      },
+      "tax": {
+        "state": 4688.35,
+        "regional": 4580.89,
+        "total": 9269.24
+      }
+    },
+    {
+      "base": 52499,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 37,
+        "statePct": 18.5,
+        "regionalPct": 18.5
+      },
+      "tax": {
+        "state": 7563.07,
+        "regional": 7455.61,
+        "total": 15018.68
+      }
+    },
+    {
+      "base": 52500,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 39,
+        "statePct": 18.5,
+        "regionalPct": 20.5
+      },
+      "tax": {
+        "state": 7563.25,
+        "regional": 7455.79,
+        "total": 15019.04
+      }
+    },
+    {
+      "base": 59999,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 39,
+        "statePct": 18.5,
+        "regionalPct": 20.5
+      },
+      "tax": {
+        "state": 8950.57,
+        "regional": 8993.09,
+        "total": 17943.66
+      }
+    },
+    {
+      "base": 60000,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 45.5,
+        "statePct": 22.5,
+        "regionalPct": 23
+      },
+      "tax": {
+        "state": 8950.75,
+        "regional": 8993.29,
+        "total": 17944.04
+      }
+    },
+    {
+      "base": 79999,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 45.5,
+        "statePct": 22.5,
+        "regionalPct": 23
+      },
+      "tax": {
+        "state": 13450.53,
+        "regional": 13593.06,
+        "total": 27043.59
+      }
+    },
+    {
+      "base": 80000,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 46.5,
+        "statePct": 22.5,
+        "regionalPct": 24
+      },
+      "tax": {
+        "state": 13450.75,
+        "regional": 13593.29,
+        "total": 27044.04
+      }
+    },
+    {
+      "base": 89999,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 46.5,
+        "statePct": 22.5,
+        "regionalPct": 24
+      },
+      "tax": {
+        "state": 15700.53,
+        "regional": 15993.05,
+        "total": 31693.58
+      }
+    },
+    {
+      "base": 90000,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 47.5,
+        "statePct": 22.5,
+        "regionalPct": 25
+      },
+      "tax": {
+        "state": 15700.75,
+        "regional": 15993.29,
+        "total": 31694.04
+      }
+    },
+    {
+      "base": 129999,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 47.5,
+        "statePct": 22.5,
+        "regionalPct": 25
+      },
+      "tax": {
+        "state": 24700.53,
+        "regional": 25993.04,
+        "total": 50693.57
+      }
+    },
+    {
+      "base": 130000,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 48,
+        "statePct": 22.5,
+        "regionalPct": 25.5
+      },
+      "tax": {
+        "state": 24700.75,
+        "regional": 25993.29,
+        "total": 50694.04
+      }
+    },
+    {
+      "base": 299999,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 48,
+        "statePct": 22.5,
+        "regionalPct": 25.5
+      },
+      "tax": {
+        "state": 62950.53,
+        "regional": 69343.04,
+        "total": 132293.57
+      }
+    },
+    {
+      "base": 300000,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 50,
+        "statePct": 24.5,
+        "regionalPct": 25.5
+      },
+      "tax": {
+        "state": 62950.75,
+        "regional": 69343.29,
+        "total": 132294.04
+      }
+    },
+    {
+      "base": 1000000,
+      "region": "AR",
+      "marginal": {
+        "ratePct": 50,
+        "statePct": 24.5,
+        "regionalPct": 25.5
+      },
+      "tax": {
+        "state": 234450.75,
+        "regional": 247843.29,
+        "total": 482294.04
+      }
+    },
+    {
+      "base": 0,
+      "region": "AS",
+      "marginal": {
+        "ratePct": 19.5,
+        "statePct": 9.5,
+        "regionalPct": 10
+      },
+      "tax": {
+        "state": 0,
+        "regional": 0,
+        "total": 0
+      }
+    },
+    {
+      "base": 1,
+      "region": "AS",
+      "marginal": {
+        "ratePct": 19.5,
+        "statePct": 9.5,
+        "regionalPct": 10
+      },
+      "tax": {
+        "state": 0.1,
+        "regional": 0.1,
+        "total": 0.2
+      }
+    },
+    {
+      "base": 12449,
+      "region": "AS",
+      "marginal": {
+        "ratePct": 19.5,
+        "statePct": 9.5,
+        "regionalPct": 10
+      },
+      "tax": {
+        "state": 1182.66,
+        "regional": 1244.9,
+        "total": 2427.56
+      }
+    },
+    {
+      "base": 12450,
+      "region": "AS",
+      "marginal": {
+        "ratePct": 24,
+        "statePct": 12,
+        "regionalPct": 12
+      },
+      "tax": {
+        "state": 1182.75,
+        "regional": 1245,
+        "total": 2427.75
+      }
+    },
+    {
+      "base": 17706.2,
+      "region": "AS",
+      "marginal": {
+        "ratePct": 24,
+        "statePct": 12,
+        "regionalPct": 12
+      },
+      "tax": {
+        "state": 1813.49,
+        "regional": 1875.74,
+        "total": 3689.23
+      }
+    },
+    {
+      "base": 17707.2,
+      "region": "AS",
+      "marginal": {
+        "ratePct": 26,
+        "statePct": 12,
+        "regionalPct": 14
+      },
+      "tax": {
+        "state": 1813.61,
+        "regional": 1875.86,
+        "total": 3689.47
+      }
+    },
+    {
+      "base": 20199,
+      "region": "AS",
+      "marginal": {
+        "ratePct": 26,
+        "statePct": 12,
+        "regionalPct": 14
+      },
+      "tax": {
+        "state": 2112.63,
+        "regional": 2224.71,
+        "total": 4337.34
+      }
+    },
+    {
+      "base": 20200,
+      "region": "AS",
+      "marginal": {
+        "ratePct": 29,
+        "statePct": 15,
+        "regionalPct": 14
+      },
+      "tax": {
+        "state": 2112.75,
+        "regional": 2224.85,
+        "total": 4337.6
+      }
+    },
+    {
+      "base": 33006.2,
+      "region": "AS",
+      "marginal": {
+        "ratePct": 29,
+        "statePct": 15,
+        "regionalPct": 14
+      },
+      "tax": {
+        "state": 4033.68,
+        "regional": 4017.72,
+        "total": 8051.4
+      }
+    },
+    {
+      "base": 33007.2,
+      "region": "AS",
+      "marginal": {
+        "ratePct": 33.5,
+        "statePct": 15,
+        "regionalPct": 18.5
+      },
+      "tax": {
+        "state": 4033.83,
+        "regional": 4017.86,
+        "total": 8051.69
+      }
+    },
+    {
+      "base": 35199,
+      "region": "AS",
+      "marginal": {
+        "ratePct": 33.5,
+        "statePct": 15,
+        "regionalPct": 18.5
+      },
+      "tax": {
+        "state": 4362.6,
+        "regional": 4423.34,
+        "total": 8785.94
+      }
+    },
+    {
+      "base": 35200,
+      "region": "AS",
+      "marginal": {
+        "ratePct": 37,
+        "statePct": 18.5,
+        "regionalPct": 18.5
+      },
+      "tax": {
+        "state": 4362.75,
+        "regional": 4423.53,
+        "total": 8786.28
+      }
+    },
+    {
+      "base": 53406.2,
+      "region": "AS",
+      "marginal": {
+        "ratePct": 37,
+        "statePct": 18.5,
+        "regionalPct": 18.5
+      },
+      "tax": {
+        "state": 7730.9,
+        "regional": 7791.68,
+        "total": 15522.58
+      }
+    },
+    {
+      "base": 53407.2,
+      "region": "AS",
+      "marginal": {
+        "ratePct": 40,
+        "statePct": 18.5,
+        "regionalPct": 21.5
+      },
+      "tax": {
+        "state": 7731.08,
+        "regional": 7791.86,
+        "total": 15522.94
+      }
+    },
+    {
+      "base": 59999,
+      "region": "AS",
+      "marginal": {
+        "ratePct": 40,
+        "statePct": 18.5,
+        "regionalPct": 21.5
+      },
+      "tax": {
+        "state": 8950.57,
+        "regional": 9209.1,
+        "total": 18159.67
+      }
+    },
+    {
+      "base": 60000,
+      "region": "AS",
+      "marginal": {
+        "ratePct": 44,
+        "statePct": 22.5,
+        "regionalPct": 21.5
+      },
+      "tax": {
+        "state": 8950.75,
+        "regional": 9209.31,
+        "total": 18160.06
+      }
+    },
+    {
+      "base": 69999,
+      "region": "AS",
+      "marginal": {
+        "ratePct": 44,
+        "statePct": 22.5,
+        "regionalPct": 21.5
+      },
+      "tax": {
+        "state": 11200.53,
+        "regional": 11359.1,
+        "total": 22559.63
+      }
+    },
+    {
+      "base": 70000,
+      "region": "AS",
+      "marginal": {
+        "ratePct": 45,
+        "statePct": 22.5,
+        "regionalPct": 22.5
+      },
+      "tax": {
+        "state": 11200.75,
+        "regional": 11359.32,
+        "total": 22560.07
+      }
+    },
+    {
+      "base": 89999,
+      "region": "AS",
+      "marginal": {
+        "ratePct": 45,
+        "statePct": 22.5,
+        "regionalPct": 22.5
+      },
+      "tax": {
+        "state": 15700.53,
+        "regional": 15859.1,
+        "total": 31559.63
+      }
+    },
+    {
+      "base": 90000,
+      "region": "AS",
+      "marginal": {
+        "ratePct": 47.5,
+        "statePct": 22.5,
+        "regionalPct": 25
+      },
+      "tax": {
+        "state": 15700.75,
+        "regional": 15859.32,
+        "total": 31560.07
+      }
+    },
+    {
+      "base": 174999,
+      "region": "AS",
+      "marginal": {
+        "ratePct": 47.5,
+        "statePct": 22.5,
+        "regionalPct": 25
+      },
+      "tax": {
+        "state": 34825.53,
+        "regional": 37109.07,
+        "total": 71934.6
+      }
+    },
+    {
+      "base": 175000,
+      "region": "AS",
+      "marginal": {
+        "ratePct": 48,
+        "statePct": 22.5,
+        "regionalPct": 25.5
+      },
+      "tax": {
+        "state": 34825.75,
+        "regional": 37109.32,
+        "total": 71935.07
+      }
+    },
+    {
+      "base": 299999,
+      "region": "AS",
+      "marginal": {
+        "ratePct": 48,
+        "statePct": 22.5,
+        "regionalPct": 25.5
+      },
+      "tax": {
+        "state": 62950.53,
+        "regional": 68984.07,
+        "total": 131934.6
+      }
+    },
+    {
+      "base": 300000,
+      "region": "AS",
+      "marginal": {
+        "ratePct": 50,
+        "statePct": 24.5,
+        "regionalPct": 25.5
+      },
+      "tax": {
+        "state": 62950.75,
+        "regional": 68984.32,
+        "total": 131935.07
+      }
+    },
+    {
+      "base": 1000000,
+      "region": "AS",
+      "marginal": {
+        "ratePct": 50,
+        "statePct": 24.5,
+        "regionalPct": 25.5
+      },
+      "tax": {
+        "state": 234450.75,
+        "regional": 247484.32,
+        "total": 481935.07
+      }
+    },
+    {
+      "base": 0,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 18.5,
+        "statePct": 9.5,
+        "regionalPct": 9
+      },
+      "tax": {
+        "state": 0,
+        "regional": 0,
+        "total": 0
+      }
+    },
+    {
+      "base": 1,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 18.5,
+        "statePct": 9.5,
+        "regionalPct": 9
+      },
+      "tax": {
+        "state": 0.1,
+        "regional": 0.09,
+        "total": 0.19
+      }
+    },
+    {
+      "base": 9999,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 18.5,
+        "statePct": 9.5,
+        "regionalPct": 9
+      },
+      "tax": {
+        "state": 949.91,
+        "regional": 899.91,
+        "total": 1849.82
+      }
+    },
+    {
+      "base": 10000,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 20.75,
+        "statePct": 9.5,
+        "regionalPct": 11.25
+      },
+      "tax": {
+        "state": 950,
+        "regional": 900,
+        "total": 1850
+      }
+    },
+    {
+      "base": 12449,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 20.75,
+        "statePct": 9.5,
+        "regionalPct": 11.25
+      },
+      "tax": {
+        "state": 1182.66,
+        "regional": 1175.51,
+        "total": 2358.17
+      }
+    },
+    {
+      "base": 12450,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 23.25,
+        "statePct": 12,
+        "regionalPct": 11.25
+      },
+      "tax": {
+        "state": 1182.75,
+        "regional": 1175.63,
+        "total": 2358.38
+      }
+    },
+    {
+      "base": 17999,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 23.25,
+        "statePct": 12,
+        "regionalPct": 11.25
+      },
+      "tax": {
+        "state": 1848.63,
+        "regional": 1799.89,
+        "total": 3648.52
+      }
+    },
+    {
+      "base": 18000,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 26.25,
+        "statePct": 12,
+        "regionalPct": 14.25
+      },
+      "tax": {
+        "state": 1848.75,
+        "regional": 1800,
+        "total": 3648.75
+      }
+    },
+    {
+      "base": 20199,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 26.25,
+        "statePct": 12,
+        "regionalPct": 14.25
+      },
+      "tax": {
+        "state": 2112.63,
+        "regional": 2113.36,
+        "total": 4225.99
+      }
+    },
+    {
+      "base": 20200,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 29.25,
+        "statePct": 15,
+        "regionalPct": 14.25
+      },
+      "tax": {
+        "state": 2112.75,
+        "regional": 2113.5,
+        "total": 4226.25
+      }
+    },
+    {
+      "base": 29999,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 29.25,
+        "statePct": 15,
+        "regionalPct": 14.25
+      },
+      "tax": {
+        "state": 3582.6,
+        "regional": 3509.86,
+        "total": 7092.46
+      }
+    },
+    {
+      "base": 30000,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 32.5,
+        "statePct": 15,
+        "regionalPct": 17.5
+      },
+      "tax": {
+        "state": 3582.75,
+        "regional": 3510,
+        "total": 7092.75
+      }
+    },
+    {
+      "base": 35199,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 32.5,
+        "statePct": 15,
+        "regionalPct": 17.5
+      },
+      "tax": {
+        "state": 4362.6,
+        "regional": 4419.83,
+        "total": 8782.43
+      }
+    },
+    {
+      "base": 35200,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 36,
+        "statePct": 18.5,
+        "regionalPct": 17.5
+      },
+      "tax": {
+        "state": 4362.75,
+        "regional": 4420,
+        "total": 8782.75
+      }
+    },
+    {
+      "base": 47999,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 36,
+        "statePct": 18.5,
+        "regionalPct": 17.5
+      },
+      "tax": {
+        "state": 6730.57,
+        "regional": 6659.83,
+        "total": 13390.4
+      }
+    },
+    {
+      "base": 48000,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 37.5,
+        "statePct": 18.5,
+        "regionalPct": 19
+      },
+      "tax": {
+        "state": 6730.75,
+        "regional": 6660,
+        "total": 13390.75
+      }
+    },
+    {
+      "base": 59999,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 37.5,
+        "statePct": 18.5,
+        "regionalPct": 19
+      },
+      "tax": {
+        "state": 8950.57,
+        "regional": 8939.81,
+        "total": 17890.38
+      }
+    },
+    {
+      "base": 60000,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 41.5,
+        "statePct": 22.5,
+        "regionalPct": 19
+      },
+      "tax": {
+        "state": 8950.75,
+        "regional": 8940,
+        "total": 17890.75
+      }
+    },
+    {
+      "base": 69999,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 41.5,
+        "statePct": 22.5,
+        "regionalPct": 19
+      },
+      "tax": {
+        "state": 11200.53,
+        "regional": 10839.81,
+        "total": 22040.34
+      }
+    },
+    {
+      "base": 70000,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 44.25,
+        "statePct": 22.5,
+        "regionalPct": 21.75
+      },
+      "tax": {
+        "state": 11200.75,
+        "regional": 10840,
+        "total": 22040.75
+      }
+    },
+    {
+      "base": 89999,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 44.25,
+        "statePct": 22.5,
+        "regionalPct": 21.75
+      },
+      "tax": {
+        "state": 15700.53,
+        "regional": 15189.78,
+        "total": 30890.31
+      }
+    },
+    {
+      "base": 90000,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 45.25,
+        "statePct": 22.5,
+        "regionalPct": 22.75
+      },
+      "tax": {
+        "state": 15700.75,
+        "regional": 15190,
+        "total": 30890.75
+      }
+    },
+    {
+      "base": 119999,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 45.25,
+        "statePct": 22.5,
+        "regionalPct": 22.75
+      },
+      "tax": {
+        "state": 22450.53,
+        "regional": 22014.77,
+        "total": 44465.3
+      }
+    },
+    {
+      "base": 120000,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 46.25,
+        "statePct": 22.5,
+        "regionalPct": 23.75
+      },
+      "tax": {
+        "state": 22450.75,
+        "regional": 22015,
+        "total": 44465.75
+      }
+    },
+    {
+      "base": 174999,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 46.25,
+        "statePct": 22.5,
+        "regionalPct": 23.75
+      },
+      "tax": {
+        "state": 34825.53,
+        "regional": 35077.26,
+        "total": 69902.79
+      }
+    },
+    {
+      "base": 175000,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 47.25,
+        "statePct": 22.5,
+        "regionalPct": 24.75
+      },
+      "tax": {
+        "state": 34825.75,
+        "regional": 35077.5,
+        "total": 69903.25
+      }
+    },
+    {
+      "base": 299999,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 47.25,
+        "statePct": 22.5,
+        "regionalPct": 24.75
+      },
+      "tax": {
+        "state": 62950.53,
+        "regional": 66014.75,
+        "total": 128965.28
+      }
+    },
+    {
+      "base": 300000,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 49.25,
+        "statePct": 24.5,
+        "regionalPct": 24.75
+      },
+      "tax": {
+        "state": 62950.75,
+        "regional": 66015,
+        "total": 128965.75
+      }
+    },
+    {
+      "base": 1000000,
+      "region": "IB",
+      "marginal": {
+        "ratePct": 49.25,
+        "statePct": 24.5,
+        "regionalPct": 24.75
+      },
+      "tax": {
+        "state": 234450.75,
+        "regional": 239265,
+        "total": 473715.75
+      }
+    },
+    {
+      "base": 0,
+      "region": "CN",
+      "marginal": {
+        "ratePct": 18.5,
+        "statePct": 9.5,
+        "regionalPct": 9
+      },
+      "tax": {
+        "state": 0,
+        "regional": 0,
+        "total": 0
+      }
+    },
+    {
+      "base": 1,
+      "region": "CN",
+      "marginal": {
+        "ratePct": 18.5,
+        "statePct": 9.5,
+        "regionalPct": 9
+      },
+      "tax": {
+        "state": 0.1,
+        "regional": 0.09,
+        "total": 0.19
+      }
+    },
+    {
+      "base": 12449,
+      "region": "CN",
+      "marginal": {
+        "ratePct": 18.5,
+        "statePct": 9.5,
+        "regionalPct": 9
+      },
+      "tax": {
+        "state": 1182.66,
+        "regional": 1120.41,
+        "total": 2303.07
+      }
+    },
+    {
+      "base": 12450,
+      "region": "CN",
+      "marginal": {
+        "ratePct": 21,
+        "statePct": 12,
+        "regionalPct": 9
+      },
+      "tax": {
+        "state": 1182.75,
+        "regional": 1120.5,
+        "total": 2303.25
+      }
+    },
+    {
+      "base": 13464,
+      "region": "CN",
+      "marginal": {
+        "ratePct": 21,
+        "statePct": 12,
+        "regionalPct": 9
+      },
+      "tax": {
+        "state": 1304.43,
+        "regional": 1211.76,
+        "total": 2516.19
+      }
+    },
+    {
+      "base": 13465,
+      "region": "CN",
+      "marginal": {
+        "ratePct": 23.5,
+        "statePct": 12,
+        "regionalPct": 11.5
+      },
+      "tax": {
+        "state": 1304.55,
+        "regional": 1211.85,
+        "total": 2516.4
+      }
+    },
+    {
+      "base": 19021,
+      "region": "CN",
+      "marginal": {
+        "ratePct": 23.5,
+        "statePct": 12,
+        "regionalPct": 11.5
+      },
+      "tax": {
+        "state": 1971.27,
+        "regional": 1850.79,
+        "total": 3822.06
+      }
+    },
+    {
+      "base": 19022,
+      "region": "CN",
+      "marginal": {
+        "ratePct": 26,
+        "statePct": 12,
+        "regionalPct": 14
+      },
+      "tax": {
+        "state": 1971.39,
+        "regional": 1850.91,
+        "total": 3822.3
+      }
+    },
+    {
+      "base": 20199,
+      "region": "CN",
+      "marginal": {
+        "ratePct": 26,
+        "statePct": 12,
+        "regionalPct": 14
+      },
+      "tax": {
+        "state": 2112.63,
+        "regional": 2015.69,
+        "total": 4128.32
+      }
+    },
+    {
+      "base": 20200,
+      "region": "CN",
+      "marginal": {
+        "ratePct": 29,
+        "statePct": 15,
+        "regionalPct": 14
+      },
+      "tax": {
+        "state": 2112.75,
+        "regional": 2015.83,
+        "total": 4128.58
+      }
+    },
+    {
+      "base": 35184,
+      "region": "CN",
+      "marginal": {
+        "ratePct": 29,
+        "statePct": 15,
+        "regionalPct": 14
+      },
+      "tax": {
+        "state": 4360.35,
+        "regional": 4113.59,
+        "total": 8473.94
+      }
+    },
+    {
+      "base": 35185,
+      "region": "CN",
+      "marginal": {
+        "ratePct": 33.5,
+        "statePct": 15,
+        "regionalPct": 18.5
+      },
+      "tax": {
+        "state": 4360.5,
+        "regional": 4113.73,
+        "total": 8474.23
+      }
+    },
+    {
+      "base": 35199,
+      "region": "CN",
+      "marginal": {
+        "ratePct": 33.5,
+        "statePct": 15,
+        "regionalPct": 18.5
+      },
+      "tax": {
+        "state": 4362.6,
+        "regional": 4116.32,
+        "total": 8478.92
+      }
+    },
+    {
+      "base": 35200,
+      "region": "CN",
+      "marginal": {
+        "ratePct": 37,
+        "statePct": 18.5,
+        "regionalPct": 18.5
+      },
+      "tax": {
+        "state": 4362.75,
+        "regional": 4116.51,
+        "total": 8479.26
+      }
+    },
+    {
+      "base": 56381,
+      "region": "CN",
+      "marginal": {
+        "ratePct": 37,
+        "statePct": 18.5,
+        "regionalPct": 18.5
+      },
+      "tax": {
+        "state": 8281.24,
+        "regional": 8034.99,
+        "total": 16316.23
+      }
+    },
+    {
+      "base": 56382,
+      "region": "CN",
+      "marginal": {
+        "ratePct": 42,
+        "statePct": 18.5,
+        "regionalPct": 23.5
+      },
+      "tax": {
+        "state": 8281.42,
+        "regional": 8035.17,
+        "total": 16316.59
+      }
+    },
+    {
+      "base": 59999,
+      "region": "CN",
+      "marginal": {
+        "ratePct": 42,
+        "statePct": 18.5,
+        "regionalPct": 23.5
+      },
+      "tax": {
+        "state": 8950.57,
+        "regional": 8885.17,
+        "total": 17835.74
+      }
+    },
+    {
+      "base": 60000,
+      "region": "CN",
+      "marginal": {
+        "ratePct": 46,
+        "statePct": 22.5,
+        "regionalPct": 23.5
+      },
+      "tax": {
+        "state": 8950.75,
+        "regional": 8885.4,
+        "total": 17836.15
+      }
+    },
+    {
+      "base": 91349,
+      "region": "CN",
+      "marginal": {
+        "ratePct": 46,
+        "statePct": 22.5,
+        "regionalPct": 23.5
+      },
+      "tax": {
+        "state": 16004.28,
+        "regional": 16252.42,
+        "total": 32256.7
+      }
+    },
+    {
+      "base": 91350,
+      "region": "CN",
+      "marginal": {
+        "ratePct": 47.5,
+        "statePct": 22.5,
+        "regionalPct": 25
+      },
+      "tax": {
+        "state": 16004.5,
+        "regional": 16252.65,
+        "total": 32257.15
+      }
+    },
+    {
+      "base": 121199,
+      "region": "CN",
+      "marginal": {
+        "ratePct": 47.5,
+        "statePct": 22.5,
+        "regionalPct": 25
+      },
+      "tax": {
+        "state": 22720.53,
+        "regional": 23714.9,
+        "total": 46435.43
+      }
+    },
+    {
+      "base": 121200,
+      "region": "CN",
+      "marginal": {
+        "ratePct": 48.5,
+        "statePct": 22.5,
+        "regionalPct": 26
+      },
+      "tax": {
+        "state": 22720.75,
+        "regional": 23715.15,
+        "total": 46435.9
+      }
+    },
+    {
+      "base": 299999,
+      "region": "CN",
+      "marginal": {
+        "ratePct": 48.5,
+        "statePct": 22.5,
+        "regionalPct": 26
+      },
+      "tax": {
+        "state": 62950.53,
+        "regional": 70202.89,
+        "total": 133153.42
+      }
+    },
+    {
+      "base": 300000,
+      "region": "CN",
+      "marginal": {
+        "ratePct": 50.5,
+        "statePct": 24.5,
+        "regionalPct": 26
+      },
+      "tax": {
+        "state": 62950.75,
+        "regional": 70203.15,
+        "total": 133153.9
+      }
+    },
+    {
+      "base": 1000000,
+      "region": "CN",
+      "marginal": {
+        "ratePct": 50.5,
+        "statePct": 24.5,
+        "regionalPct": 26
+      },
+      "tax": {
+        "state": 234450.75,
+        "regional": 252203.15,
+        "total": 486653.9
+      }
+    },
+    {
+      "base": 0,
+      "region": "CB",
+      "marginal": {
+        "ratePct": 18,
+        "statePct": 9.5,
+        "regionalPct": 8.5
+      },
+      "tax": {
+        "state": 0,
+        "regional": 0,
+        "total": 0
+      }
+    },
+    {
+      "base": 1,
+      "region": "CB",
+      "marginal": {
+        "ratePct": 18,
+        "statePct": 9.5,
+        "regionalPct": 8.5
+      },
+      "tax": {
+        "state": 0.1,
+        "regional": 0.09,
+        "total": 0.19
+      }
+    },
+    {
+      "base": 12449,
+      "region": "CB",
+      "marginal": {
+        "ratePct": 18,
+        "statePct": 9.5,
+        "regionalPct": 8.5
+      },
+      "tax": {
+        "state": 1182.66,
+        "regional": 1058.17,
+        "total": 2240.83
+      }
+    },
+    {
+      "base": 12450,
+      "region": "CB",
+      "marginal": {
+        "ratePct": 20.5,
+        "statePct": 12,
+        "regionalPct": 8.5
+      },
+      "tax": {
+        "state": 1182.75,
+        "regional": 1058.25,
+        "total": 2241
+      }
+    },
+    {
+      "base": 12999,
+      "region": "CB",
+      "marginal": {
+        "ratePct": 20.5,
+        "statePct": 12,
+        "regionalPct": 8.5
+      },
+      "tax": {
+        "state": 1248.63,
+        "regional": 1104.92,
+        "total": 2353.55
+      }
+    },
+    {
+      "base": 13000,
+      "region": "CB",
+      "marginal": {
+        "ratePct": 23,
+        "statePct": 12,
+        "regionalPct": 11
+      },
+      "tax": {
+        "state": 1248.75,
+        "regional": 1105,
+        "total": 2353.75
+      }
+    },
+    {
+      "base": 20199,
+      "region": "CB",
+      "marginal": {
+        "ratePct": 23,
+        "statePct": 12,
+        "regionalPct": 11
+      },
+      "tax": {
+        "state": 2112.63,
+        "regional": 1896.89,
+        "total": 4009.52
+      }
+    },
+    {
+      "base": 20200,
+      "region": "CB",
+      "marginal": {
+        "ratePct": 26,
+        "statePct": 15,
+        "regionalPct": 11
+      },
+      "tax": {
+        "state": 2112.75,
+        "regional": 1897,
+        "total": 4009.75
+      }
+    },
+    {
+      "base": 20999,
+      "region": "CB",
+      "marginal": {
+        "ratePct": 26,
+        "statePct": 15,
+        "regionalPct": 11
+      },
+      "tax": {
+        "state": 2232.6,
+        "regional": 1984.89,
+        "total": 4217.49
+      }
+    },
+    {
+      "base": 21000,
+      "region": "CB",
+      "marginal": {
+        "ratePct": 29.5,
+        "statePct": 15,
+        "regionalPct": 14.5
+      },
+      "tax": {
+        "state": 2232.75,
+        "regional": 1985,
+        "total": 4217.75
+      }
+    },
+    {
+      "base": 35199,
+      "region": "CB",
+      "marginal": {
+        "ratePct": 29.5,
+        "statePct": 15,
+        "regionalPct": 14.5
+      },
+      "tax": {
+        "state": 4362.6,
+        "regional": 4043.86,
+        "total": 8406.46
+      }
+    },
+    {
+      "base": 35200,
+      "region": "CB",
+      "marginal": {
+        "ratePct": 36.5,
+        "statePct": 18.5,
+        "regionalPct": 18
+      },
+      "tax": {
+        "state": 4362.75,
+        "regional": 4044,
+        "total": 8406.75
+      }
+    },
+    {
+      "base": 59999,
+      "region": "CB",
+      "marginal": {
+        "ratePct": 36.5,
+        "statePct": 18.5,
+        "regionalPct": 18
+      },
+      "tax": {
+        "state": 8950.57,
+        "regional": 8507.82,
+        "total": 17458.39
+      }
+    },
+    {
+      "base": 60000,
+      "region": "CB",
+      "marginal": {
+        "ratePct": 45,
+        "statePct": 22.5,
+        "regionalPct": 22.5
+      },
+      "tax": {
+        "state": 8950.75,
+        "regional": 8508,
+        "total": 17458.75
+      }
+    },
+    {
+      "base": 89999,
+      "region": "CB",
+      "marginal": {
+        "ratePct": 45,
+        "statePct": 22.5,
+        "regionalPct": 22.5
+      },
+      "tax": {
+        "state": 15700.53,
+        "regional": 15257.78,
+        "total": 30958.31
+      }
+    },
+    {
+      "base": 90000,
+      "region": "CB",
+      "marginal": {
+        "ratePct": 47,
+        "statePct": 22.5,
+        "regionalPct": 24.5
+      },
+      "tax": {
+        "state": 15700.75,
+        "regional": 15258,
+        "total": 30958.75
+      }
+    },
+    {
+      "base": 299999,
+      "region": "CB",
+      "marginal": {
+        "ratePct": 47,
+        "statePct": 22.5,
+        "regionalPct": 24.5
+      },
+      "tax": {
+        "state": 62950.53,
+        "regional": 66707.76,
+        "total": 129658.29
+      }
+    },
+    {
+      "base": 300000,
+      "region": "CB",
+      "marginal": {
+        "ratePct": 49,
+        "statePct": 24.5,
+        "regionalPct": 24.5
+      },
+      "tax": {
+        "state": 62950.75,
+        "regional": 66708,
+        "total": 129658.75
+      }
+    },
+    {
+      "base": 1000000,
+      "region": "CB",
+      "marginal": {
+        "ratePct": 49,
+        "statePct": 24.5,
+        "regionalPct": 24.5
+      },
+      "tax": {
+        "state": 234450.75,
+        "regional": 238208,
+        "total": 472658.75
+      }
+    },
+    {
+      "base": 0,
+      "region": "CL",
+      "marginal": {
+        "ratePct": 18.5,
+        "statePct": 9.5,
+        "regionalPct": 9
+      },
+      "tax": {
+        "state": 0,
+        "regional": 0,
+        "total": 0
+      }
+    },
+    {
+      "base": 1,
+      "region": "CL",
+      "marginal": {
+        "ratePct": 18.5,
+        "statePct": 9.5,
+        "regionalPct": 9
+      },
+      "tax": {
+        "state": 0.1,
+        "regional": 0.09,
+        "total": 0.19
+      }
+    },
+    {
+      "base": 12449,
+      "region": "CL",
+      "marginal": {
+        "ratePct": 18.5,
+        "statePct": 9.5,
+        "regionalPct": 9
+      },
+      "tax": {
+        "state": 1182.66,
+        "regional": 1120.41,
+        "total": 2303.07
+      }
+    },
+    {
+      "base": 12450,
+      "region": "CL",
+      "marginal": {
+        "ratePct": 24,
+        "statePct": 12,
+        "regionalPct": 12
+      },
+      "tax": {
+        "state": 1182.75,
+        "regional": 1120.5,
+        "total": 2303.25
+      }
+    },
+    {
+      "base": 20199,
+      "region": "CL",
+      "marginal": {
+        "ratePct": 24,
+        "statePct": 12,
+        "regionalPct": 12
+      },
+      "tax": {
+        "state": 2112.63,
+        "regional": 2050.38,
+        "total": 4163.01
+      }
+    },
+    {
+      "base": 20200,
+      "region": "CL",
+      "marginal": {
+        "ratePct": 29,
+        "statePct": 15,
+        "regionalPct": 14
+      },
+      "tax": {
+        "state": 2112.75,
+        "regional": 2050.5,
+        "total": 4163.25
+      }
+    },
+    {
+      "base": 35199,
+      "region": "CL",
+      "marginal": {
+        "ratePct": 29,
+        "statePct": 15,
+        "regionalPct": 14
+      },
+      "tax": {
+        "state": 4362.6,
+        "regional": 4150.36,
+        "total": 8512.96
+      }
+    },
+    {
+      "base": 35200,
+      "region": "CL",
+      "marginal": {
+        "ratePct": 37,
+        "statePct": 18.5,
+        "regionalPct": 18.5
+      },
+      "tax": {
+        "state": 4362.75,
+        "regional": 4150.5,
+        "total": 8513.25
+      }
+    },
+    {
+      "base": 53406.2,
+      "region": "CL",
+      "marginal": {
+        "ratePct": 37,
+        "statePct": 18.5,
+        "regionalPct": 18.5
+      },
+      "tax": {
+        "state": 7730.9,
+        "regional": 7518.65,
+        "total": 15249.55
+      }
+    },
+    {
+      "base": 53407.2,
+      "region": "CL",
+      "marginal": {
+        "ratePct": 40,
+        "statePct": 18.5,
+        "regionalPct": 21.5
+      },
+      "tax": {
+        "state": 7731.08,
+        "regional": 7518.83,
+        "total": 15249.91
+      }
+    },
+    {
+      "base": 59999,
+      "region": "CL",
+      "marginal": {
+        "ratePct": 40,
+        "statePct": 18.5,
+        "regionalPct": 21.5
+      },
+      "tax": {
+        "state": 8950.57,
+        "regional": 8936.07,
+        "total": 17886.64
+      }
+    },
+    {
+      "base": 60000,
+      "region": "CL",
+      "marginal": {
+        "ratePct": 44,
+        "statePct": 22.5,
+        "regionalPct": 21.5
+      },
+      "tax": {
+        "state": 8950.75,
+        "regional": 8936.28,
+        "total": 17887.03
+      }
+    },
+    {
+      "base": 299999,
+      "region": "CL",
+      "marginal": {
+        "ratePct": 44,
+        "statePct": 22.5,
+        "regionalPct": 21.5
+      },
+      "tax": {
+        "state": 62950.53,
+        "regional": 60536.07,
+        "total": 123486.6
+      }
+    },
+    {
+      "base": 300000,
+      "region": "CL",
+      "marginal": {
+        "ratePct": 46,
+        "statePct": 24.5,
+        "regionalPct": 21.5
+      },
+      "tax": {
+        "state": 62950.75,
+        "regional": 60536.28,
+        "total": 123487.03
+      }
+    },
+    {
+      "base": 1000000,
+      "region": "CL",
+      "marginal": {
+        "ratePct": 46,
+        "statePct": 24.5,
+        "regionalPct": 21.5
+      },
+      "tax": {
+        "state": 234450.75,
+        "regional": 211036.28,
+        "total": 445487.03
+      }
+    },
+    {
+      "base": 0,
+      "region": "CM",
+      "marginal": {
+        "ratePct": 19,
+        "statePct": 9.5,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 0,
+        "regional": 0,
+        "total": 0
+      }
+    },
+    {
+      "base": 1,
+      "region": "CM",
+      "marginal": {
+        "ratePct": 19,
+        "statePct": 9.5,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 0.1,
+        "regional": 0.1,
+        "total": 0.2
+      }
+    },
+    {
+      "base": 12449,
+      "region": "CM",
+      "marginal": {
+        "ratePct": 19,
+        "statePct": 9.5,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 1182.66,
+        "regional": 1182.66,
+        "total": 2365.32
+      }
+    },
+    {
+      "base": 12450,
+      "region": "CM",
+      "marginal": {
+        "ratePct": 24,
+        "statePct": 12,
+        "regionalPct": 12
+      },
+      "tax": {
+        "state": 1182.75,
+        "regional": 1182.75,
+        "total": 2365.5
+      }
+    },
+    {
+      "base": 20199,
+      "region": "CM",
+      "marginal": {
+        "ratePct": 24,
+        "statePct": 12,
+        "regionalPct": 12
+      },
+      "tax": {
+        "state": 2112.63,
+        "regional": 2112.63,
+        "total": 4225.26
+      }
+    },
+    {
+      "base": 20200,
+      "region": "CM",
+      "marginal": {
+        "ratePct": 30,
+        "statePct": 15,
+        "regionalPct": 15
+      },
+      "tax": {
+        "state": 2112.75,
+        "regional": 2112.75,
+        "total": 4225.5
+      }
+    },
+    {
+      "base": 35199,
+      "region": "CM",
+      "marginal": {
+        "ratePct": 30,
+        "statePct": 15,
+        "regionalPct": 15
+      },
+      "tax": {
+        "state": 4362.6,
+        "regional": 4362.6,
+        "total": 8725.2
+      }
+    },
+    {
+      "base": 35200,
+      "region": "CM",
+      "marginal": {
+        "ratePct": 37,
+        "statePct": 18.5,
+        "regionalPct": 18.5
+      },
+      "tax": {
+        "state": 4362.75,
+        "regional": 4362.75,
+        "total": 8725.5
+      }
+    },
+    {
+      "base": 59999,
+      "region": "CM",
+      "marginal": {
+        "ratePct": 37,
+        "statePct": 18.5,
+        "regionalPct": 18.5
+      },
+      "tax": {
+        "state": 8950.57,
+        "regional": 8950.57,
+        "total": 17901.14
+      }
+    },
+    {
+      "base": 60000,
+      "region": "CM",
+      "marginal": {
+        "ratePct": 45,
+        "statePct": 22.5,
+        "regionalPct": 22.5
+      },
+      "tax": {
+        "state": 8950.75,
+        "regional": 8950.75,
+        "total": 17901.5
+      }
+    },
+    {
+      "base": 299999,
+      "region": "CM",
+      "marginal": {
+        "ratePct": 45,
+        "statePct": 22.5,
+        "regionalPct": 22.5
+      },
+      "tax": {
+        "state": 62950.53,
+        "regional": 62950.53,
+        "total": 125901.06
+      }
+    },
+    {
+      "base": 300000,
+      "region": "CM",
+      "marginal": {
+        "ratePct": 47,
+        "statePct": 24.5,
+        "regionalPct": 22.5
+      },
+      "tax": {
+        "state": 62950.75,
+        "regional": 62950.75,
+        "total": 125901.5
+      }
+    },
+    {
+      "base": 1000000,
+      "region": "CM",
+      "marginal": {
+        "ratePct": 47,
+        "statePct": 24.5,
+        "regionalPct": 22.5
+      },
+      "tax": {
+        "state": 234450.75,
+        "regional": 220450.75,
+        "total": 454901.5
+      }
+    },
+    {
+      "base": 0,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 20,
+        "statePct": 9.5,
+        "regionalPct": 10.5
+      },
+      "tax": {
+        "state": 0,
+        "regional": 0,
+        "total": 0
+      }
+    },
+    {
+      "base": 1,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 20,
+        "statePct": 9.5,
+        "regionalPct": 10.5
+      },
+      "tax": {
+        "state": 0.1,
+        "regional": 0.11,
+        "total": 0.21
+      }
+    },
+    {
+      "base": 12449,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 20,
+        "statePct": 9.5,
+        "regionalPct": 10.5
+      },
+      "tax": {
+        "state": 1182.66,
+        "regional": 1307.15,
+        "total": 2489.81
+      }
+    },
+    {
+      "base": 12450,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 24,
+        "statePct": 12,
+        "regionalPct": 12
+      },
+      "tax": {
+        "state": 1182.75,
+        "regional": 1307.25,
+        "total": 2490
+      }
+    },
+    {
+      "base": 17706.2,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 24,
+        "statePct": 12,
+        "regionalPct": 12
+      },
+      "tax": {
+        "state": 1813.49,
+        "regional": 1937.99,
+        "total": 3751.48
+      }
+    },
+    {
+      "base": 17707.2,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 26,
+        "statePct": 12,
+        "regionalPct": 14
+      },
+      "tax": {
+        "state": 1813.61,
+        "regional": 1938.11,
+        "total": 3751.72
+      }
+    },
+    {
+      "base": 20199,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 26,
+        "statePct": 12,
+        "regionalPct": 14
+      },
+      "tax": {
+        "state": 2112.63,
+        "regional": 2286.96,
+        "total": 4399.59
+      }
+    },
+    {
+      "base": 20200,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 29,
+        "statePct": 15,
+        "regionalPct": 14
+      },
+      "tax": {
+        "state": 2112.75,
+        "regional": 2287.1,
+        "total": 4399.85
+      }
+    },
+    {
+      "base": 20999,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 29,
+        "statePct": 15,
+        "regionalPct": 14
+      },
+      "tax": {
+        "state": 2232.6,
+        "regional": 2398.96,
+        "total": 4631.56
+      }
+    },
+    {
+      "base": 21000,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 30,
+        "statePct": 15,
+        "regionalPct": 15
+      },
+      "tax": {
+        "state": 2232.75,
+        "regional": 2399.1,
+        "total": 4631.85
+      }
+    },
+    {
+      "base": 33006.2,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 30,
+        "statePct": 15,
+        "regionalPct": 15
+      },
+      "tax": {
+        "state": 4033.68,
+        "regional": 4200.03,
+        "total": 8233.71
+      }
+    },
+    {
+      "base": 33007.2,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 33.8,
+        "statePct": 15,
+        "regionalPct": 18.8
+      },
+      "tax": {
+        "state": 4033.83,
+        "regional": 4200.18,
+        "total": 8234.01
+      }
+    },
+    {
+      "base": 35199,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 33.8,
+        "statePct": 15,
+        "regionalPct": 18.8
+      },
+      "tax": {
+        "state": 4362.6,
+        "regional": 4612.24,
+        "total": 8974.84
+      }
+    },
+    {
+      "base": 35200,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 37.3,
+        "statePct": 18.5,
+        "regionalPct": 18.8
+      },
+      "tax": {
+        "state": 4362.75,
+        "regional": 4612.43,
+        "total": 8975.18
+      }
+    },
+    {
+      "base": 53406.2,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 37.3,
+        "statePct": 18.5,
+        "regionalPct": 18.8
+      },
+      "tax": {
+        "state": 7730.9,
+        "regional": 8035.19,
+        "total": 15766.09
+      }
+    },
+    {
+      "base": 53407.2,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 40,
+        "statePct": 18.5,
+        "regionalPct": 21.5
+      },
+      "tax": {
+        "state": 7731.08,
+        "regional": 8035.38,
+        "total": 15766.46
+      }
+    },
+    {
+      "base": 59999,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 40,
+        "statePct": 18.5,
+        "regionalPct": 21.5
+      },
+      "tax": {
+        "state": 8950.57,
+        "regional": 9452.62,
+        "total": 18403.19
+      }
+    },
+    {
+      "base": 60000,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 44,
+        "statePct": 22.5,
+        "regionalPct": 21.5
+      },
+      "tax": {
+        "state": 8950.75,
+        "regional": 9452.83,
+        "total": 18403.58
+      }
+    },
+    {
+      "base": 89999,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 44,
+        "statePct": 22.5,
+        "regionalPct": 21.5
+      },
+      "tax": {
+        "state": 15700.53,
+        "regional": 15902.62,
+        "total": 31603.15
+      }
+    },
+    {
+      "base": 90000,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 46,
+        "statePct": 22.5,
+        "regionalPct": 23.5
+      },
+      "tax": {
+        "state": 15700.75,
+        "regional": 15902.83,
+        "total": 31603.58
+      }
+    },
+    {
+      "base": 119999,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 46,
+        "statePct": 22.5,
+        "regionalPct": 23.5
+      },
+      "tax": {
+        "state": 22450.53,
+        "regional": 22952.6,
+        "total": 45403.13
+      }
+    },
+    {
+      "base": 120000,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 47,
+        "statePct": 22.5,
+        "regionalPct": 24.5
+      },
+      "tax": {
+        "state": 22450.75,
+        "regional": 22952.83,
+        "total": 45403.58
+      }
+    },
+    {
+      "base": 174999,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 47,
+        "statePct": 22.5,
+        "regionalPct": 24.5
+      },
+      "tax": {
+        "state": 34825.53,
+        "regional": 36427.59,
+        "total": 71253.12
+      }
+    },
+    {
+      "base": 175000,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 48,
+        "statePct": 22.5,
+        "regionalPct": 25.5
+      },
+      "tax": {
+        "state": 34825.75,
+        "regional": 36427.83,
+        "total": 71253.58
+      }
+    },
+    {
+      "base": 299999,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 48,
+        "statePct": 22.5,
+        "regionalPct": 25.5
+      },
+      "tax": {
+        "state": 62950.53,
+        "regional": 68302.58,
+        "total": 131253.11
+      }
+    },
+    {
+      "base": 300000,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 50,
+        "statePct": 24.5,
+        "regionalPct": 25.5
+      },
+      "tax": {
+        "state": 62950.75,
+        "regional": 68302.83,
+        "total": 131253.58
+      }
+    },
+    {
+      "base": 1000000,
+      "region": "CT",
+      "marginal": {
+        "ratePct": 50,
+        "statePct": 24.5,
+        "regionalPct": 25.5
+      },
+      "tax": {
+        "state": 234450.75,
+        "regional": 246802.83,
+        "total": 481253.58
+      }
+    },
+    {
+      "base": 0,
+      "region": "EX",
+      "marginal": {
+        "ratePct": 17.5,
+        "statePct": 9.5,
+        "regionalPct": 8
+      },
+      "tax": {
+        "state": 0,
+        "regional": 0,
+        "total": 0
+      }
+    },
+    {
+      "base": 1,
+      "region": "EX",
+      "marginal": {
+        "ratePct": 17.5,
+        "statePct": 9.5,
+        "regionalPct": 8
+      },
+      "tax": {
+        "state": 0.1,
+        "regional": 0.08,
+        "total": 0.18
+      }
+    },
+    {
+      "base": 12449,
+      "region": "EX",
+      "marginal": {
+        "ratePct": 17.5,
+        "statePct": 9.5,
+        "regionalPct": 8
+      },
+      "tax": {
+        "state": 1182.66,
+        "regional": 995.92,
+        "total": 2178.58
+      }
+    },
+    {
+      "base": 12450,
+      "region": "EX",
+      "marginal": {
+        "ratePct": 22,
+        "statePct": 12,
+        "regionalPct": 10
+      },
+      "tax": {
+        "state": 1182.75,
+        "regional": 996,
+        "total": 2178.75
+      }
+    },
+    {
+      "base": 20199,
+      "region": "EX",
+      "marginal": {
+        "ratePct": 22,
+        "statePct": 12,
+        "regionalPct": 10
+      },
+      "tax": {
+        "state": 2112.63,
+        "regional": 1770.9,
+        "total": 3883.53
+      }
+    },
+    {
+      "base": 20200,
+      "region": "EX",
+      "marginal": {
+        "ratePct": 31,
+        "statePct": 15,
+        "regionalPct": 16
+      },
+      "tax": {
+        "state": 2112.75,
+        "regional": 1771,
+        "total": 3883.75
+      }
+    },
+    {
+      "base": 24199,
+      "region": "EX",
+      "marginal": {
+        "ratePct": 31,
+        "statePct": 15,
+        "regionalPct": 16
+      },
+      "tax": {
+        "state": 2712.6,
+        "regional": 2410.84,
+        "total": 5123.44
+      }
+    },
+    {
+      "base": 24200,
+      "region": "EX",
+      "marginal": {
+        "ratePct": 32.5,
+        "statePct": 15,
+        "regionalPct": 17.5
+      },
+      "tax": {
+        "state": 2712.75,
+        "regional": 2411,
+        "total": 5123.75
+      }
+    },
+    {
+      "base": 35199,
+      "region": "EX",
+      "marginal": {
+        "ratePct": 32.5,
+        "statePct": 15,
+        "regionalPct": 17.5
+      },
+      "tax": {
+        "state": 4362.6,
+        "regional": 4335.83,
+        "total": 8698.43
+      }
+    },
+    {
+      "base": 35200,
+      "region": "EX",
+      "marginal": {
+        "ratePct": 39.5,
+        "statePct": 18.5,
+        "regionalPct": 21
+      },
+      "tax": {
+        "state": 4362.75,
+        "regional": 4336,
+        "total": 8698.75
+      }
+    },
+    {
+      "base": 59999,
+      "region": "EX",
+      "marginal": {
+        "ratePct": 39.5,
+        "statePct": 18.5,
+        "regionalPct": 21
+      },
+      "tax": {
+        "state": 8950.57,
+        "regional": 9543.79,
+        "total": 18494.36
+      }
+    },
+    {
+      "base": 60000,
+      "region": "EX",
+      "marginal": {
+        "ratePct": 46,
+        "statePct": 22.5,
+        "regionalPct": 23.5
+      },
+      "tax": {
+        "state": 8950.75,
+        "regional": 9544,
+        "total": 18494.75
+      }
+    },
+    {
+      "base": 80199,
+      "region": "EX",
+      "marginal": {
+        "ratePct": 46,
+        "statePct": 22.5,
+        "regionalPct": 23.5
+      },
+      "tax": {
+        "state": 13495.53,
+        "regional": 14290.77,
+        "total": 27786.3
+      }
+    },
+    {
+      "base": 80200,
+      "region": "EX",
+      "marginal": {
+        "ratePct": 46.5,
+        "statePct": 22.5,
+        "regionalPct": 24
+      },
+      "tax": {
+        "state": 13495.75,
+        "regional": 14291,
+        "total": 27786.75
+      }
+    },
+    {
+      "base": 99199,
+      "region": "EX",
+      "marginal": {
+        "ratePct": 46.5,
+        "statePct": 22.5,
+        "regionalPct": 24
+      },
+      "tax": {
+        "state": 17770.53,
+        "regional": 18850.76,
+        "total": 36621.29
+      }
+    },
+    {
+      "base": 99200,
+      "region": "EX",
+      "marginal": {
+        "ratePct": 47,
+        "statePct": 22.5,
+        "regionalPct": 24.5
+      },
+      "tax": {
+        "state": 17770.75,
+        "regional": 18851,
+        "total": 36621.75
+      }
+    },
+    {
+      "base": 120199,
+      "region": "EX",
+      "marginal": {
+        "ratePct": 47,
+        "statePct": 22.5,
+        "regionalPct": 24.5
+      },
+      "tax": {
+        "state": 22495.53,
+        "regional": 23995.76,
+        "total": 46491.29
+      }
+    },
+    {
+      "base": 120200,
+      "region": "EX",
+      "marginal": {
+        "ratePct": 47.5,
+        "statePct": 22.5,
+        "regionalPct": 25
+      },
+      "tax": {
+        "state": 22495.75,
+        "regional": 23996,
+        "total": 46491.75
+      }
+    },
+    {
+      "base": 299999,
+      "region": "EX",
+      "marginal": {
+        "ratePct": 47.5,
+        "statePct": 22.5,
+        "regionalPct": 25
+      },
+      "tax": {
+        "state": 62950.53,
+        "regional": 68945.75,
+        "total": 131896.28
+      }
+    },
+    {
+      "base": 300000,
+      "region": "EX",
+      "marginal": {
+        "ratePct": 49.5,
+        "statePct": 24.5,
+        "regionalPct": 25
+      },
+      "tax": {
+        "state": 62950.75,
+        "regional": 68946,
+        "total": 131896.75
+      }
+    },
+    {
+      "base": 1000000,
+      "region": "EX",
+      "marginal": {
+        "ratePct": 49.5,
+        "statePct": 24.5,
+        "regionalPct": 25
+      },
+      "tax": {
+        "state": 234450.75,
+        "regional": 243946,
+        "total": 478396.75
+      }
+    },
+    {
+      "base": 0,
+      "region": "GA",
+      "marginal": {
+        "ratePct": 18.5,
+        "statePct": 9.5,
+        "regionalPct": 9
+      },
+      "tax": {
+        "state": 0,
+        "regional": 0,
+        "total": 0
+      }
+    },
+    {
+      "base": 1,
+      "region": "GA",
+      "marginal": {
+        "ratePct": 18.5,
+        "statePct": 9.5,
+        "regionalPct": 9
+      },
+      "tax": {
+        "state": 0.1,
+        "regional": 0.09,
+        "total": 0.19
+      }
+    },
+    {
+      "base": 12449,
+      "region": "GA",
+      "marginal": {
+        "ratePct": 18.5,
+        "statePct": 9.5,
+        "regionalPct": 9
+      },
+      "tax": {
+        "state": 1182.66,
+        "regional": 1120.41,
+        "total": 2303.07
+      }
+    },
+    {
+      "base": 12450,
+      "region": "GA",
+      "marginal": {
+        "ratePct": 21,
+        "statePct": 12,
+        "regionalPct": 9
+      },
+      "tax": {
+        "state": 1182.75,
+        "regional": 1120.5,
+        "total": 2303.25
+      }
+    },
+    {
+      "base": 12984.35,
+      "region": "GA",
+      "marginal": {
+        "ratePct": 21,
+        "statePct": 12,
+        "regionalPct": 9
+      },
+      "tax": {
+        "state": 1246.87,
+        "regional": 1168.59,
+        "total": 2415.46
+      }
+    },
+    {
+      "base": 12985.35,
+      "region": "GA",
+      "marginal": {
+        "ratePct": 23.65,
+        "statePct": 12,
+        "regionalPct": 11.65
+      },
+      "tax": {
+        "state": 1246.99,
+        "regional": 1168.68,
+        "total": 2415.67
+      }
+    },
+    {
+      "base": 20199,
+      "region": "GA",
+      "marginal": {
+        "ratePct": 23.65,
+        "statePct": 12,
+        "regionalPct": 11.65
+      },
+      "tax": {
+        "state": 2112.63,
+        "regional": 2009.07,
+        "total": 4121.7
+      }
+    },
+    {
+      "base": 20200,
+      "region": "GA",
+      "marginal": {
+        "ratePct": 26.65,
+        "statePct": 15,
+        "regionalPct": 11.65
+      },
+      "tax": {
+        "state": 2112.75,
+        "regional": 2009.19,
+        "total": 4121.94
+      }
+    },
+    {
+      "base": 21067.6,
+      "region": "GA",
+      "marginal": {
+        "ratePct": 26.65,
+        "statePct": 15,
+        "regionalPct": 11.65
+      },
+      "tax": {
+        "state": 2242.89,
+        "regional": 2110.26,
+        "total": 4353.15
+      }
+    },
+    {
+      "base": 21068.6,
+      "region": "GA",
+      "marginal": {
+        "ratePct": 29.9,
+        "statePct": 15,
+        "regionalPct": 14.9
+      },
+      "tax": {
+        "state": 2243.04,
+        "regional": 2110.38,
+        "total": 4353.42
+      }
+    },
+    {
+      "base": 35199,
+      "region": "GA",
+      "marginal": {
+        "ratePct": 29.9,
+        "statePct": 15,
+        "regionalPct": 14.9
+      },
+      "tax": {
+        "state": 4362.6,
+        "regional": 4215.81,
+        "total": 8578.41
+      }
+    },
+    {
+      "base": 35200,
+      "region": "GA",
+      "marginal": {
+        "ratePct": 36.9,
+        "statePct": 18.5,
+        "regionalPct": 18.4
+      },
+      "tax": {
+        "state": 4362.75,
+        "regional": 4215.96,
+        "total": 8578.71
+      }
+    },
+    {
+      "base": 59999,
+      "region": "GA",
+      "marginal": {
+        "ratePct": 36.9,
+        "statePct": 18.5,
+        "regionalPct": 18.4
+      },
+      "tax": {
+        "state": 8950.57,
+        "regional": 8778.98,
+        "total": 17729.55
+      }
+    },
+    {
+      "base": 60000,
+      "region": "GA",
+      "marginal": {
+        "ratePct": 45,
+        "statePct": 22.5,
+        "regionalPct": 22.5
+      },
+      "tax": {
+        "state": 8950.75,
+        "regional": 8779.16,
+        "total": 17729.91
+      }
+    },
+    {
+      "base": 299999,
+      "region": "GA",
+      "marginal": {
+        "ratePct": 45,
+        "statePct": 22.5,
+        "regionalPct": 22.5
+      },
+      "tax": {
+        "state": 62950.53,
+        "regional": 62778.94,
+        "total": 125729.47
+      }
+    },
+    {
+      "base": 300000,
+      "region": "GA",
+      "marginal": {
+        "ratePct": 47,
+        "statePct": 24.5,
+        "regionalPct": 22.5
+      },
+      "tax": {
+        "state": 62950.75,
+        "regional": 62779.16,
+        "total": 125729.91
+      }
+    },
+    {
+      "base": 1000000,
+      "region": "GA",
+      "marginal": {
+        "ratePct": 47,
+        "statePct": 24.5,
+        "regionalPct": 22.5
+      },
+      "tax": {
+        "state": 234450.75,
+        "regional": 220279.16,
+        "total": 454729.91
+      }
+    },
+    {
+      "base": 0,
+      "region": "RI",
+      "marginal": {
+        "ratePct": 17.5,
+        "statePct": 9.5,
+        "regionalPct": 8
+      },
+      "tax": {
+        "state": 0,
+        "regional": 0,
+        "total": 0
+      }
+    },
+    {
+      "base": 1,
+      "region": "RI",
+      "marginal": {
+        "ratePct": 17.5,
+        "statePct": 9.5,
+        "regionalPct": 8
+      },
+      "tax": {
+        "state": 0.1,
+        "regional": 0.08,
+        "total": 0.18
+      }
+    },
+    {
+      "base": 12449,
+      "region": "RI",
+      "marginal": {
+        "ratePct": 17.5,
+        "statePct": 9.5,
+        "regionalPct": 8
+      },
+      "tax": {
+        "state": 1182.66,
+        "regional": 995.92,
+        "total": 2178.58
+      }
+    },
+    {
+      "base": 12450,
+      "region": "RI",
+      "marginal": {
+        "ratePct": 22.6,
+        "statePct": 12,
+        "regionalPct": 10.6
+      },
+      "tax": {
+        "state": 1182.75,
+        "regional": 996,
+        "total": 2178.75
+      }
+    },
+    {
+      "base": 20199,
+      "region": "RI",
+      "marginal": {
+        "ratePct": 22.6,
+        "statePct": 12,
+        "regionalPct": 10.6
+      },
+      "tax": {
+        "state": 2112.63,
+        "regional": 1817.39,
+        "total": 3930.02
+      }
+    },
+    {
+      "base": 20200,
+      "region": "RI",
+      "marginal": {
+        "ratePct": 28.6,
+        "statePct": 15,
+        "regionalPct": 13.6
+      },
+      "tax": {
+        "state": 2112.75,
+        "regional": 1817.5,
+        "total": 3930.25
+      }
+    },
+    {
+      "base": 35199,
+      "region": "RI",
+      "marginal": {
+        "ratePct": 28.6,
+        "statePct": 15,
+        "regionalPct": 13.6
+      },
+      "tax": {
+        "state": 4362.6,
+        "regional": 3857.36,
+        "total": 8219.96
+      }
+    },
+    {
+      "base": 35200,
+      "region": "RI",
+      "marginal": {
+        "ratePct": 36.3,
+        "statePct": 18.5,
+        "regionalPct": 17.8
+      },
+      "tax": {
+        "state": 4362.75,
+        "regional": 3857.5,
+        "total": 8220.25
+      }
+    },
+    {
+      "base": 39999,
+      "region": "RI",
+      "marginal": {
+        "ratePct": 36.3,
+        "statePct": 18.5,
+        "regionalPct": 17.8
+      },
+      "tax": {
+        "state": 5250.57,
+        "regional": 4711.72,
+        "total": 9962.29
+      }
+    },
+    {
+      "base": 40000,
+      "region": "RI",
+      "marginal": {
+        "ratePct": 36.8,
+        "statePct": 18.5,
+        "regionalPct": 18.3
+      },
+      "tax": {
+        "state": 5250.75,
+        "regional": 4711.9,
+        "total": 9962.65
+      }
+    },
+    {
+      "base": 49999,
+      "region": "RI",
+      "marginal": {
+        "ratePct": 36.8,
+        "statePct": 18.5,
+        "regionalPct": 18.3
+      },
+      "tax": {
+        "state": 7100.57,
+        "regional": 6541.72,
+        "total": 13642.29
+      }
+    },
+    {
+      "base": 50000,
+      "region": "RI",
+      "marginal": {
+        "ratePct": 37.5,
+        "statePct": 18.5,
+        "regionalPct": 19
+      },
+      "tax": {
+        "state": 7100.75,
+        "regional": 6541.9,
+        "total": 13642.65
+      }
+    },
+    {
+      "base": 59999,
+      "region": "RI",
+      "marginal": {
+        "ratePct": 37.5,
+        "statePct": 18.5,
+        "regionalPct": 19
+      },
+      "tax": {
+        "state": 8950.57,
+        "regional": 8441.71,
+        "total": 17392.28
+      }
+    },
+    {
+      "base": 60000,
+      "region": "RI",
+      "marginal": {
+        "ratePct": 47,
+        "statePct": 22.5,
+        "regionalPct": 24.5
+      },
+      "tax": {
+        "state": 8950.75,
+        "regional": 8441.9,
+        "total": 17392.65
+      }
+    },
+    {
+      "base": 119999,
+      "region": "RI",
+      "marginal": {
+        "ratePct": 47,
+        "statePct": 22.5,
+        "regionalPct": 24.5
+      },
+      "tax": {
+        "state": 22450.53,
+        "regional": 23141.66,
+        "total": 45592.19
+      }
+    },
+    {
+      "base": 120000,
+      "region": "RI",
+      "marginal": {
+        "ratePct": 49.5,
+        "statePct": 22.5,
+        "regionalPct": 27
+      },
+      "tax": {
+        "state": 22450.75,
+        "regional": 23141.9,
+        "total": 45592.65
+      }
+    },
+    {
+      "base": 299999,
+      "region": "RI",
+      "marginal": {
+        "ratePct": 49.5,
+        "statePct": 22.5,
+        "regionalPct": 27
+      },
+      "tax": {
+        "state": 62950.53,
+        "regional": 71741.63,
+        "total": 134692.16
+      }
+    },
+    {
+      "base": 300000,
+      "region": "RI",
+      "marginal": {
+        "ratePct": 51.5,
+        "statePct": 24.5,
+        "regionalPct": 27
+      },
+      "tax": {
+        "state": 62950.75,
+        "regional": 71741.9,
+        "total": 134692.65
+      }
+    },
+    {
+      "base": 1000000,
+      "region": "RI",
+      "marginal": {
+        "ratePct": 51.5,
+        "statePct": 24.5,
+        "regionalPct": 27
+      },
+      "tax": {
+        "state": 234450.75,
+        "regional": 260741.9,
+        "total": 495192.65
+      }
+    },
+    {
+      "base": 0,
+      "region": "MD",
+      "marginal": {
+        "ratePct": 18,
+        "statePct": 9.5,
+        "regionalPct": 8.5
+      },
+      "tax": {
+        "state": 0,
+        "regional": 0,
+        "total": 0
+      }
+    },
+    {
+      "base": 1,
+      "region": "MD",
+      "marginal": {
+        "ratePct": 18,
+        "statePct": 9.5,
+        "regionalPct": 8.5
+      },
+      "tax": {
+        "state": 0.1,
+        "regional": 0.09,
+        "total": 0.19
+      }
+    },
+    {
+      "base": 12449,
+      "region": "MD",
+      "marginal": {
+        "ratePct": 18,
+        "statePct": 9.5,
+        "regionalPct": 8.5
+      },
+      "tax": {
+        "state": 1182.66,
+        "regional": 1058.17,
+        "total": 2240.83
+      }
+    },
+    {
+      "base": 12450,
+      "region": "MD",
+      "marginal": {
+        "ratePct": 20.5,
+        "statePct": 12,
+        "regionalPct": 8.5
+      },
+      "tax": {
+        "state": 1182.75,
+        "regional": 1058.25,
+        "total": 2241
+      }
+    },
+    {
+      "base": 13361.22,
+      "region": "MD",
+      "marginal": {
+        "ratePct": 20.5,
+        "statePct": 12,
+        "regionalPct": 8.5
+      },
+      "tax": {
+        "state": 1292.1,
+        "regional": 1135.7,
+        "total": 2427.8
+      }
+    },
+    {
+      "base": 13362.22,
+      "region": "MD",
+      "marginal": {
+        "ratePct": 22.7,
+        "statePct": 12,
+        "regionalPct": 10.7
+      },
+      "tax": {
+        "state": 1292.22,
+        "regional": 1135.79,
+        "total": 2428.01
+      }
+    },
+    {
+      "base": 19003.63,
+      "region": "MD",
+      "marginal": {
+        "ratePct": 22.7,
+        "statePct": 12,
+        "regionalPct": 10.7
+      },
+      "tax": {
+        "state": 1969.19,
+        "regional": 1739.42,
+        "total": 3708.61
+      }
+    },
+    {
+      "base": 19004.63,
+      "region": "MD",
+      "marginal": {
+        "ratePct": 24.8,
+        "statePct": 12,
+        "regionalPct": 12.8
+      },
+      "tax": {
+        "state": 1969.31,
+        "regional": 1739.53,
+        "total": 3708.84
+      }
+    },
+    {
+      "base": 20199,
+      "region": "MD",
+      "marginal": {
+        "ratePct": 24.8,
+        "statePct": 12,
+        "regionalPct": 12.8
+      },
+      "tax": {
+        "state": 2112.63,
+        "regional": 1892.41,
+        "total": 4005.04
+      }
+    },
+    {
+      "base": 20200,
+      "region": "MD",
+      "marginal": {
+        "ratePct": 27.8,
+        "statePct": 15,
+        "regionalPct": 12.8
+      },
+      "tax": {
+        "state": 2112.75,
+        "regional": 1892.54,
+        "total": 4005.29
+      }
+    },
+    {
+      "base": 35199,
+      "region": "MD",
+      "marginal": {
+        "ratePct": 27.8,
+        "statePct": 15,
+        "regionalPct": 12.8
+      },
+      "tax": {
+        "state": 4362.6,
+        "regional": 3812.41,
+        "total": 8175.01
+      }
+    },
+    {
+      "base": 35200,
+      "region": "MD",
+      "marginal": {
+        "ratePct": 31.3,
+        "statePct": 18.5,
+        "regionalPct": 12.8
+      },
+      "tax": {
+        "state": 4362.75,
+        "regional": 3812.54,
+        "total": 8175.29
+      }
+    },
+    {
+      "base": 35424.68,
+      "region": "MD",
+      "marginal": {
+        "ratePct": 31.3,
+        "statePct": 18.5,
+        "regionalPct": 12.8
+      },
+      "tax": {
+        "state": 4404.32,
+        "regional": 3841.3,
+        "total": 8245.62
+      }
+    },
+    {
+      "base": 35425.68,
+      "region": "MD",
+      "marginal": {
+        "ratePct": 35.9,
+        "statePct": 18.5,
+        "regionalPct": 17.4
+      },
+      "tax": {
+        "state": 4404.5,
+        "regional": 3841.42,
+        "total": 8245.92
+      }
+    },
+    {
+      "base": 57319.4,
+      "region": "MD",
+      "marginal": {
+        "ratePct": 35.9,
+        "statePct": 18.5,
+        "regionalPct": 17.4
+      },
+      "tax": {
+        "state": 8454.84,
+        "regional": 7650.93,
+        "total": 16105.77
+      }
+    },
+    {
+      "base": 57320.4,
+      "region": "MD",
+      "marginal": {
+        "ratePct": 39,
+        "statePct": 18.5,
+        "regionalPct": 20.5
+      },
+      "tax": {
+        "state": 8455.02,
+        "regional": 7651.1,
+        "total": 16106.12
+      }
+    },
+    {
+      "base": 59999,
+      "region": "MD",
+      "marginal": {
+        "ratePct": 39,
+        "statePct": 18.5,
+        "regionalPct": 20.5
+      },
+      "tax": {
+        "state": 8950.57,
+        "regional": 8200.21,
+        "total": 17150.78
+      }
+    },
+    {
+      "base": 60000,
+      "region": "MD",
+      "marginal": {
+        "ratePct": 43,
+        "statePct": 22.5,
+        "regionalPct": 20.5
+      },
+      "tax": {
+        "state": 8950.75,
+        "regional": 8200.42,
+        "total": 17151.17
+      }
+    },
+    {
+      "base": 299999,
+      "region": "MD",
+      "marginal": {
+        "ratePct": 43,
+        "statePct": 22.5,
+        "regionalPct": 20.5
+      },
+      "tax": {
+        "state": 62950.53,
+        "regional": 57400.21,
+        "total": 120350.74
+      }
+    },
+    {
+      "base": 300000,
+      "region": "MD",
+      "marginal": {
+        "ratePct": 45,
+        "statePct": 24.5,
+        "regionalPct": 20.5
+      },
+      "tax": {
+        "state": 62950.75,
+        "regional": 57400.42,
+        "total": 120351.17
+      }
+    },
+    {
+      "base": 1000000,
+      "region": "MD",
+      "marginal": {
+        "ratePct": 45,
+        "statePct": 24.5,
+        "regionalPct": 20.5
+      },
+      "tax": {
+        "state": 234450.75,
+        "regional": 200900.42,
+        "total": 435351.17
+      }
+    },
+    {
+      "base": 0,
+      "region": "MC",
+      "marginal": {
+        "ratePct": 19,
+        "statePct": 9.5,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 0,
+        "regional": 0,
+        "total": 0
+      }
+    },
+    {
+      "base": 1,
+      "region": "MC",
+      "marginal": {
+        "ratePct": 19,
+        "statePct": 9.5,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 0.1,
+        "regional": 0.1,
+        "total": 0.2
+      }
+    },
+    {
+      "base": 12449,
+      "region": "MC",
+      "marginal": {
+        "ratePct": 19,
+        "statePct": 9.5,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 1182.66,
+        "regional": 1182.66,
+        "total": 2365.32
+      }
+    },
+    {
+      "base": 12450,
+      "region": "MC",
+      "marginal": {
+        "ratePct": 23.2,
+        "statePct": 12,
+        "regionalPct": 11.2
+      },
+      "tax": {
+        "state": 1182.75,
+        "regional": 1182.75,
+        "total": 2365.5
+      }
+    },
+    {
+      "base": 20199,
+      "region": "MC",
+      "marginal": {
+        "ratePct": 23.2,
+        "statePct": 12,
+        "regionalPct": 11.2
+      },
+      "tax": {
+        "state": 2112.63,
+        "regional": 2050.64,
+        "total": 4163.27
+      }
+    },
+    {
+      "base": 20200,
+      "region": "MC",
+      "marginal": {
+        "ratePct": 28.3,
+        "statePct": 15,
+        "regionalPct": 13.3
+      },
+      "tax": {
+        "state": 2112.75,
+        "regional": 2050.75,
+        "total": 4163.5
+      }
+    },
+    {
+      "base": 33999,
+      "region": "MC",
+      "marginal": {
+        "ratePct": 28.3,
+        "statePct": 15,
+        "regionalPct": 13.3
+      },
+      "tax": {
+        "state": 4182.6,
+        "regional": 3886.02,
+        "total": 8068.62
+      }
+    },
+    {
+      "base": 34000,
+      "region": "MC",
+      "marginal": {
+        "ratePct": 32.9,
+        "statePct": 15,
+        "regionalPct": 17.9
+      },
+      "tax": {
+        "state": 4182.75,
+        "regional": 3886.15,
+        "total": 8068.9
+      }
+    },
+    {
+      "base": 35199,
+      "region": "MC",
+      "marginal": {
+        "ratePct": 32.9,
+        "statePct": 15,
+        "regionalPct": 17.9
+      },
+      "tax": {
+        "state": 4362.6,
+        "regional": 4100.77,
+        "total": 8463.37
+      }
+    },
+    {
+      "base": 35200,
+      "region": "MC",
+      "marginal": {
+        "ratePct": 36.4,
+        "statePct": 18.5,
+        "regionalPct": 17.9
+      },
+      "tax": {
+        "state": 4362.75,
+        "regional": 4100.95,
+        "total": 8463.7
+      }
+    },
+    {
+      "base": 59999,
+      "region": "MC",
+      "marginal": {
+        "ratePct": 36.4,
+        "statePct": 18.5,
+        "regionalPct": 17.9
+      },
+      "tax": {
+        "state": 8950.57,
+        "regional": 8539.97,
+        "total": 17490.54
+      }
+    },
+    {
+      "base": 60000,
+      "region": "MC",
+      "marginal": {
+        "ratePct": 45,
+        "statePct": 22.5,
+        "regionalPct": 22.5
+      },
+      "tax": {
+        "state": 8950.75,
+        "regional": 8540.15,
+        "total": 17490.9
+      }
+    },
+    {
+      "base": 299999,
+      "region": "MC",
+      "marginal": {
+        "ratePct": 45,
+        "statePct": 22.5,
+        "regionalPct": 22.5
+      },
+      "tax": {
+        "state": 62950.53,
+        "regional": 62539.93,
+        "total": 125490.46
+      }
+    },
+    {
+      "base": 300000,
+      "region": "MC",
+      "marginal": {
+        "ratePct": 47,
+        "statePct": 24.5,
+        "regionalPct": 22.5
+      },
+      "tax": {
+        "state": 62950.75,
+        "regional": 62540.15,
+        "total": 125490.9
+      }
+    },
+    {
+      "base": 1000000,
+      "region": "MC",
+      "marginal": {
+        "ratePct": 47,
+        "statePct": 24.5,
+        "regionalPct": 22.5
+      },
+      "tax": {
+        "state": 234450.75,
+        "regional": 220040.15,
+        "total": 454490.9
+      }
+    },
+    {
+      "base": 0,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 18.5,
+        "statePct": 9.5,
+        "regionalPct": 9
+      },
+      "tax": {
+        "state": 0,
+        "regional": 0,
+        "total": 0
+      }
+    },
+    {
+      "base": 1,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 18.5,
+        "statePct": 9.5,
+        "regionalPct": 9
+      },
+      "tax": {
+        "state": 0.1,
+        "regional": 0.09,
+        "total": 0.19
+      }
+    },
+    {
+      "base": 11999,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 18.5,
+        "statePct": 9.5,
+        "regionalPct": 9
+      },
+      "tax": {
+        "state": 1139.91,
+        "regional": 1079.91,
+        "total": 2219.82
+      }
+    },
+    {
+      "base": 12000,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 21.5,
+        "statePct": 9.5,
+        "regionalPct": 12
+      },
+      "tax": {
+        "state": 1140,
+        "regional": 1080,
+        "total": 2220
+      }
+    },
+    {
+      "base": 12449,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 21.5,
+        "statePct": 9.5,
+        "regionalPct": 12
+      },
+      "tax": {
+        "state": 1182.66,
+        "regional": 1133.88,
+        "total": 2316.54
+      }
+    },
+    {
+      "base": 12450,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 24,
+        "statePct": 12,
+        "regionalPct": 12
+      },
+      "tax": {
+        "state": 1182.75,
+        "regional": 1134,
+        "total": 2316.75
+      }
+    },
+    {
+      "base": 20199,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 24,
+        "statePct": 12,
+        "regionalPct": 12
+      },
+      "tax": {
+        "state": 2112.63,
+        "regional": 2063.88,
+        "total": 4176.51
+      }
+    },
+    {
+      "base": 20200,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 27,
+        "statePct": 15,
+        "regionalPct": 12
+      },
+      "tax": {
+        "state": 2112.75,
+        "regional": 2064,
+        "total": 4176.75
+      }
+    },
+    {
+      "base": 21999,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 27,
+        "statePct": 15,
+        "regionalPct": 12
+      },
+      "tax": {
+        "state": 2382.6,
+        "regional": 2279.88,
+        "total": 4662.48
+      }
+    },
+    {
+      "base": 22000,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 30,
+        "statePct": 15,
+        "regionalPct": 15
+      },
+      "tax": {
+        "state": 2382.75,
+        "regional": 2280,
+        "total": 4662.75
+      }
+    },
+    {
+      "base": 31999,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 30,
+        "statePct": 15,
+        "regionalPct": 15
+      },
+      "tax": {
+        "state": 3882.6,
+        "regional": 3779.85,
+        "total": 7662.45
+      }
+    },
+    {
+      "base": 32000,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 32.5,
+        "statePct": 15,
+        "regionalPct": 17.5
+      },
+      "tax": {
+        "state": 3882.75,
+        "regional": 3780,
+        "total": 7662.75
+      }
+    },
+    {
+      "base": 35199,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 32.5,
+        "statePct": 15,
+        "regionalPct": 17.5
+      },
+      "tax": {
+        "state": 4362.6,
+        "regional": 4339.83,
+        "total": 8702.43
+      }
+    },
+    {
+      "base": 35200,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 36,
+        "statePct": 18.5,
+        "regionalPct": 17.5
+      },
+      "tax": {
+        "state": 4362.75,
+        "regional": 4340,
+        "total": 8702.75
+      }
+    },
+    {
+      "base": 41999,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 36,
+        "statePct": 18.5,
+        "regionalPct": 17.5
+      },
+      "tax": {
+        "state": 5620.57,
+        "regional": 5529.83,
+        "total": 11150.4
+      }
+    },
+    {
+      "base": 42000,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 38.5,
+        "statePct": 18.5,
+        "regionalPct": 20
+      },
+      "tax": {
+        "state": 5620.75,
+        "regional": 5530,
+        "total": 11150.75
+      }
+    },
+    {
+      "base": 51999,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 38.5,
+        "statePct": 18.5,
+        "regionalPct": 20
+      },
+      "tax": {
+        "state": 7470.57,
+        "regional": 7529.8,
+        "total": 15000.37
+      }
+    },
+    {
+      "base": 52000,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 41,
+        "statePct": 18.5,
+        "regionalPct": 22.5
+      },
+      "tax": {
+        "state": 7470.75,
+        "regional": 7530,
+        "total": 15000.75
+      }
+    },
+    {
+      "base": 59999,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 41,
+        "statePct": 18.5,
+        "regionalPct": 22.5
+      },
+      "tax": {
+        "state": 8950.57,
+        "regional": 9329.78,
+        "total": 18280.35
+      }
+    },
+    {
+      "base": 60000,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 45,
+        "statePct": 22.5,
+        "regionalPct": 22.5
+      },
+      "tax": {
+        "state": 8950.75,
+        "regional": 9330,
+        "total": 18280.75
+      }
+    },
+    {
+      "base": 61999,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 45,
+        "statePct": 22.5,
+        "regionalPct": 22.5
+      },
+      "tax": {
+        "state": 9400.53,
+        "regional": 9779.78,
+        "total": 19180.31
+      }
+    },
+    {
+      "base": 62000,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 47.5,
+        "statePct": 22.5,
+        "regionalPct": 25
+      },
+      "tax": {
+        "state": 9400.75,
+        "regional": 9780,
+        "total": 19180.75
+      }
+    },
+    {
+      "base": 71999,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 47.5,
+        "statePct": 22.5,
+        "regionalPct": 25
+      },
+      "tax": {
+        "state": 11650.53,
+        "regional": 12279.75,
+        "total": 23930.28
+      }
+    },
+    {
+      "base": 72000,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 49,
+        "statePct": 22.5,
+        "regionalPct": 26.5
+      },
+      "tax": {
+        "state": 11650.75,
+        "regional": 12280,
+        "total": 23930.75
+      }
+    },
+    {
+      "base": 99999,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 49,
+        "statePct": 22.5,
+        "regionalPct": 26.5
+      },
+      "tax": {
+        "state": 17950.53,
+        "regional": 19699.74,
+        "total": 37650.27
+      }
+    },
+    {
+      "base": 100000,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 50,
+        "statePct": 22.5,
+        "regionalPct": 27.5
+      },
+      "tax": {
+        "state": 17950.75,
+        "regional": 19700,
+        "total": 37650.75
+      }
+    },
+    {
+      "base": 149999,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 50,
+        "statePct": 22.5,
+        "regionalPct": 27.5
+      },
+      "tax": {
+        "state": 29200.53,
+        "regional": 33449.73,
+        "total": 62650.26
+      }
+    },
+    {
+      "base": 150000,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 51,
+        "statePct": 22.5,
+        "regionalPct": 28.5
+      },
+      "tax": {
+        "state": 29200.75,
+        "regional": 33450,
+        "total": 62650.75
+      }
+    },
+    {
+      "base": 199999,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 51,
+        "statePct": 22.5,
+        "regionalPct": 28.5
+      },
+      "tax": {
+        "state": 40450.53,
+        "regional": 47699.72,
+        "total": 88150.25
+      }
+    },
+    {
+      "base": 200000,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 52,
+        "statePct": 22.5,
+        "regionalPct": 29.5
+      },
+      "tax": {
+        "state": 40450.75,
+        "regional": 47700,
+        "total": 88150.75
+      }
+    },
+    {
+      "base": 299999,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 52,
+        "statePct": 22.5,
+        "regionalPct": 29.5
+      },
+      "tax": {
+        "state": 62950.53,
+        "regional": 77199.71,
+        "total": 140150.24
+      }
+    },
+    {
+      "base": 300000,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 54,
+        "statePct": 24.5,
+        "regionalPct": 29.5
+      },
+      "tax": {
+        "state": 62950.75,
+        "regional": 77200,
+        "total": 140150.75
+      }
+    },
+    {
+      "base": 1000000,
+      "region": "VC",
+      "marginal": {
+        "ratePct": 54,
+        "statePct": 24.5,
+        "regionalPct": 29.5
+      },
+      "tax": {
+        "state": 234450.75,
+        "regional": 283700,
+        "total": 518150.75
+      }
+    }
+  ],
+  "savings": [
+    {
+      "base": 0,
+      "marginal": {
+        "ratePct": 19,
+        "statePct": 9.5,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 0,
+        "regional": 0,
+        "total": 0
+      }
+    },
+    {
+      "base": 0.05,
+      "marginal": {
+        "ratePct": 19,
+        "statePct": 9.5,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 0,
+        "regional": 0,
+        "total": 0
+      }
+    },
+    {
+      "base": 0.06,
+      "marginal": {
+        "ratePct": 19,
+        "statePct": 9.5,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 0.01,
+        "regional": 0.01,
+        "total": 0.02
+      }
+    },
+    {
+      "base": 1,
+      "marginal": {
+        "ratePct": 19,
+        "statePct": 9.5,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 0.1,
+        "regional": 0.1,
+        "total": 0.2
+      }
+    },
+    {
+      "base": 5999,
+      "marginal": {
+        "ratePct": 19,
+        "statePct": 9.5,
+        "regionalPct": 9.5
+      },
+      "tax": {
+        "state": 569.91,
+        "regional": 569.91,
+        "total": 1139.82
+      }
+    },
+    {
+      "base": 6000,
+      "marginal": {
+        "ratePct": 21,
+        "statePct": 10.5,
+        "regionalPct": 10.5
+      },
+      "tax": {
+        "state": 570,
+        "regional": 570,
+        "total": 1140
+      }
+    },
+    {
+      "base": 49999,
+      "marginal": {
+        "ratePct": 21,
+        "statePct": 10.5,
+        "regionalPct": 10.5
+      },
+      "tax": {
+        "state": 5189.9,
+        "regional": 5189.9,
+        "total": 10379.8
+      }
+    },
+    {
+      "base": 50000,
+      "marginal": {
+        "ratePct": 23,
+        "statePct": 11.5,
+        "regionalPct": 11.5
+      },
+      "tax": {
+        "state": 5190,
+        "regional": 5190,
+        "total": 10380
+      }
+    },
+    {
+      "base": 199999,
+      "marginal": {
+        "ratePct": 23,
+        "statePct": 11.5,
+        "regionalPct": 11.5
+      },
+      "tax": {
+        "state": 22439.89,
+        "regional": 22439.89,
+        "total": 44879.78
+      }
+    },
+    {
+      "base": 200000,
+      "marginal": {
+        "ratePct": 27,
+        "statePct": 13.5,
+        "regionalPct": 13.5
+      },
+      "tax": {
+        "state": 22440,
+        "regional": 22440,
+        "total": 44880
+      }
+    },
+    {
+      "base": 299999,
+      "marginal": {
+        "ratePct": 27,
+        "statePct": 13.5,
+        "regionalPct": 13.5
+      },
+      "tax": {
+        "state": 35939.87,
+        "regional": 35939.87,
+        "total": 71879.74
+      }
+    },
+    {
+      "base": 300000,
+      "marginal": {
+        "ratePct": 28,
+        "statePct": 14,
+        "regionalPct": 14
+      },
+      "tax": {
+        "state": 35940,
+        "regional": 35940,
+        "total": 71880
+      }
+    },
+    {
+      "base": 1000000,
+      "marginal": {
+        "ratePct": 28,
+        "statePct": 14,
+        "regionalPct": 14
+      },
+      "tax": {
+        "state": 133940,
+        "regional": 133940,
+        "total": 267880
+      }
+    }
+  ],
+  "grossTax": [
+    {
+      "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024/c15-calculo-impuesto-determinacion-cuotas-integras/ejemplo-practico-calculo-cuotas-integras-autonomica.html",
+      "generalBase": 23900,
+      "savingsBase": 2800,
+      "region": "AR",
+      "allowance": {
+        "state": 5550,
+        "regional": 5550
+      },
+      "grossTax": {
+        "general": {
+          "state": 2140.5,
+          "regional": 2094.64,
+          "total": 4235.14
+        },
+        "savings": {
+          "state": 266,
+          "regional": 266,
+          "total": 532
+        },
+        "state": 2406.5,
+        "regional": 2360.64,
+        "total": 4767.14
+      }
+    },
+    {
+      "generalBase": 4000,
+      "savingsBase": 400000,
+      "region": "AR",
+      "allowance": {
+        "state": 5550,
+        "regional": 5550
+      },
+      "grossTax": {
+        "general": {
+          "state": 0,
+          "regional": 0,
+          "total": 0
+        },
+        "savings": {
+          "state": 49792.75,
+          "regional": 49792.75,
+          "total": 99585.5
+        },
+        "state": 49792.75,
+        "regional": 49792.75,
+        "total": 99585.5
+      }
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "$schema": "./schema.json",
+  "year": 2024,
+  "state": {
+    "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-estatal.html",
+    "law": "Ley 35/2006, del IRPF, art. 63.1.1º",
+    "brackets": [
+      { "from": 0, "quota": 0, "ratePct": 9.5 },
+      { "from": 12450, "quota": 1182.75, "ratePct": 12 },
+      { "from": 20200, "quota": 2112.75, "ratePct": 15 },
+      { "from": 35200, "quota": 4362.75, "ratePct": 18.5 },
+      { "from": 60000, "quota": 8950.75, "ratePct": 22.5 },
+      { "from": 300000, "quota": 62950.75, "ratePct": 24.5 }
+    ]
+  },
+  "regions": {
+    "AN": {
+      "name": "Andalucía",
+      "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-autonoma-andalucia.html",
+      "law": "Art. 23 Ley 5/2021, de 20 de octubre, de Tributos Cedidos de la Comunidad Autónoma de Andalucía",
+      "brackets": [
+        { "from": 0, "quota": 0, "ratePct": 9.5 },
+        { "from": 13000, "quota": 1235, "ratePct": 12 },
+        { "from": 21100, "quota": 2207, "ratePct": 15 },
+        { "from": 35200, "quota": 4322, "ratePct": 18.5 },
+        { "from": 60000, "quota": 8910, "ratePct": 22.5 }
+      ]
+    },
+    "AR": {
+      "name": "Aragón",
+      "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-autonoma-aragon.html",
+      "law": "Art. 110-1 Texto Refundido de las disposiciones dictadas por la Comunidad Autónoma de Aragón en materia de tributos cedidos, aprobado por Decreto Legislativo 1/2005, de 26 de septiembre",
+      "brackets": [
+        { "from": 0, "quota": 0, "ratePct": 9.5 },
+        { "from": 13072.5, "quota": 1241.89, "ratePct": 12 },
+        { "from": 21210, "quota": 2218.39, "ratePct": 15 },
+        { "from": 36960, "quota": 4580.89, "ratePct": 18.5 },
+        { "from": 52500, "quota": 7455.79, "ratePct": 20.5 },
+        { "from": 60000, "quota": 8993.29, "ratePct": 23 },
+        { "from": 80000, "quota": 13593.29, "ratePct": 24 },
+        { "from": 90000, "quota": 15993.29, "ratePct": 25 },
+        { "from": 130000, "quota": 25993.29, "ratePct": 25.5 }
+      ]
+    },
+    "AS": {
+      "name": "Principado de Asturias",
+      "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-autonoma-principado-asturias.html",
+      "law": "Art. 2 Texto Refundido de las disposiciones legales del Principado de Asturias en materia de tributos cedidos por el Estado, aprobado por Decreto Legislativo 2/2014, de 22 de octubre",
+      "brackets": [
+        { "from": 0, "quota": 0, "ratePct": 10 },
+        { "from": 12450, "quota": 1245, "ratePct": 12 },
+        { "from": 17707.2, "quota": 1875.86, "ratePct": 14 },
+        { "from": 33007.2, "quota": 4017.86, "ratePct": 18.5 },
+        { "from": 53407.2, "quota": 7791.86, "ratePct": 21.5 },
+        { "from": 70000, "quota": 11359.32, "ratePct": 22.5 },
+        { "from": 90000, "quota": 15859.32, "ratePct": 25 },
+        { "from": 175000, "quota": 37109.32, "ratePct": 25.5 }
+      ]
+    },
+    "IB": {
+      "name": "Illes Balears",
+      "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-autonoma-illes-balears.html",
+      "law": "Art. 1 Texto Refundido de las Disposiciones Legales de la Comunidad Autónoma de las Illes Balears en Materia de Tributos Cedidos por el Estado, aprobado por Decreto Legislativo 1/2014, de 6 de junio; modificado para 2024 por la disposición final segunda.1 de la Ley 12/2023, de 29 de diciembre, de Presupuestos Generales de la Comunidad Autónoma de las Illes Balears para el año 2024",
+      "brackets": [
+        { "from": 0, "quota": 0, "ratePct": 9 },
+        { "from": 10000, "quota": 900, "ratePct": 11.25 },
+        { "from": 18000, "quota": 1800, "ratePct": 14.25 },
+        { "from": 30000, "quota": 3510, "ratePct": 17.5 },
+        { "from": 48000, "quota": 6660, "ratePct": 19 },
+        { "from": 70000, "quota": 10840, "ratePct": 21.75 },
+        { "from": 90000, "quota": 15190, "ratePct": 22.75 },
+        { "from": 120000, "quota": 22015, "ratePct": 23.75 },
+        { "from": 175000, "quota": 35077.5, "ratePct": 24.75 }
+      ]
+    },
+    "CN": {
+      "name": "Canarias",
+      "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-autonoma-canarias.html",
+      "law": "Art.18 bis Texto Refundido de las disposiciones legales vigentes dictadas por la Comunidad Autónoma de Canarias en materia de tributos cedidos, aprobado por Decreto legislativo 1/2009, de 21 de abril; modificado con efectos 1 de enero de 2024 por el punto veintitrés de la disposición final décima de la Ley 5/2024, de 26 de diciembre, de Presupuestos de la Comunidad Autónoma de Canarias para el ejercicio 2025",
+      "brackets": [
+        { "from": 0, "quota": 0, "ratePct": 9 },
+        { "from": 13465, "quota": 1211.85, "ratePct": 11.5 },
+        { "from": 19022, "quota": 1850.91, "ratePct": 14 },
+        { "from": 35185, "quota": 4113.73, "ratePct": 18.5 },
+        { "from": 56382, "quota": 8035.17, "ratePct": 23.5 },
+        { "from": 91350, "quota": 16252.65, "ratePct": 25 },
+        { "from": 121200, "quota": 23715.15, "ratePct": 26 }
+      ]
+    },
+    "CB": {
+      "name": "Cantabria",
+      "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-autonoma-cantabria.html",
+      "law": "Art. 1 Texto Refundido de la Ley de Medidas Fiscales en materia de tributos cedidos por el Estado, aprobado por Decreto Legislativo 62/2008, de 19 de junio; modificado para 2024 por el artículo 3.Uno de la Ley 3/2023, de 29 de diciembre, de Medidas Fiscales y Administrativas de Cantabria",
+      "brackets": [
+        { "from": 0, "quota": 0, "ratePct": 8.5 },
+        { "from": 13000, "quota": 1105, "ratePct": 11 },
+        { "from": 21000, "quota": 1985, "ratePct": 14.5 },
+        { "from": 35200, "quota": 4044, "ratePct": 18 },
+        { "from": 60000, "quota": 8508, "ratePct": 22.5 },
+        { "from": 90000, "quota": 15258, "ratePct": 24.5 }
+      ]
+    },
+    "CL": {
+      "name": "Castilla y León",
+      "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-castilla-leon.html",
+      "law": "Art. 1 Texto Refundido de las disposiciones legales de la Comunidad de Castilla y León en materia de tributos propios y cedidos, aprobado por Decreto Legislativo 1/2013, de 12 de septiembre",
+      "brackets": [
+        { "from": 0, "quota": 0, "ratePct": 9 },
+        { "from": 12450, "quota": 1120.5, "ratePct": 12 },
+        { "from": 20200, "quota": 2050.5, "ratePct": 14 },
+        { "from": 35200, "quota": 4150.5, "ratePct": 18.5 },
+        { "from": 53407.2, "quota": 7518.83, "ratePct": 21.5 }
+      ]
+    },
+    "CM": {
+      "name": "Castilla-La Mancha",
+      "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-autonoma-castilla-mancha.html",
+      "law": "Art. 13 bis Ley 8/2013, de 21 de noviembre, de la Comunidad Autónoma de Castilla-La Mancha, de Medidas Tributarias",
+      "brackets": [
+        { "from": 0, "quota": 0, "ratePct": 9.5 },
+        { "from": 12450, "quota": 1182.75, "ratePct": 12 },
+        { "from": 20200, "quota": 2112.75, "ratePct": 15 },
+        { "from": 35200, "quota": 4362.75, "ratePct": 18.5 },
+        { "from": 60000, "quota": 8950.75, "ratePct": 22.5 }
+      ]
+    },
+    "CT": {
+      "name": "Cataluña",
+      "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-autonoma-cataluna.html",
+      "law": "Art. 611-1 Decreto Legislativo 1/2024, de 12 marzo, por el que se aprueba el libro sexto del código tributario de Catalunya, que integra el texto refundido de los preceptos legales vigentes en Catalunya en materia de tributos cedidos",
+      "brackets": [
+        { "from": 0, "quota": 0, "ratePct": 10.5 },
+        { "from": 12450, "quota": 1307.25, "ratePct": 12 },
+        { "from": 17707.2, "quota": 1938.11, "ratePct": 14 },
+        { "from": 21000, "quota": 2399.1, "ratePct": 15 },
+        { "from": 33007.2, "quota": 4200.18, "ratePct": 18.8 },
+        { "from": 53407.2, "quota": 8035.38, "ratePct": 21.5 },
+        { "from": 90000, "quota": 15902.83, "ratePct": 23.5 },
+        { "from": 120000, "quota": 22952.83, "ratePct": 24.5 },
+        { "from": 175000, "quota": 36427.83, "ratePct": 25.5 }
+      ]
+    },
+    "EX": {
+      "name": "Extremadura",
+      "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-autonoma-extremadura.html",
+      "law": "Art. 1 Texto Refundido de las disposiciones legales de la Comunidad Autónoma de Extremadura en materia de tributos cedidos por el Estado, aprobado por Decreto Legislativo 1/2018, de 10 de abril",
+      "brackets": [
+        { "from": 0, "quota": 0, "ratePct": 8 },
+        { "from": 12450, "quota": 996, "ratePct": 10 },
+        { "from": 20200, "quota": 1771, "ratePct": 16 },
+        { "from": 24200, "quota": 2411, "ratePct": 17.5 },
+        { "from": 35200, "quota": 4336, "ratePct": 21 },
+        { "from": 60000, "quota": 9544, "ratePct": 23.5 },
+        { "from": 80200, "quota": 14291, "ratePct": 24 },
+        { "from": 99200, "quota": 18851, "ratePct": 24.5 },
+        { "from": 120200, "quota": 23996, "ratePct": 25 }
+      ]
+    },
+    "GA": {
+      "name": "Galicia",
+      "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-autonoma-galicia.html",
+      "law": "Art. 4 Texto Refundido de las disposiciones legales de la Comunidad Autónoma de Galicia en materia de tributos cedidos por el Estado, aprobado por Decreto Legislativo 1/2011, de 28 de julio",
+      "brackets": [
+        { "from": 0, "quota": 0, "ratePct": 9 },
+        { "from": 12985.35, "quota": 1168.68, "ratePct": 11.65 },
+        { "from": 21068.6, "quota": 2110.38, "ratePct": 14.9 },
+        { "from": 35200, "quota": 4215.96, "ratePct": 18.4 },
+        { "from": 60000, "quota": 8779.16, "ratePct": 22.5 }
+      ]
+    },
+    "RI": {
+      "name": "La Rioja",
+      "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-autonoma-rioja.html",
+      "law": "Art. 31 Ley 10/2017, de 27 de octubre, por la que se consolidan las disposiciones legales de la Comunidad Autónoma de La Rioja en materia de impuestos propios y tributos cedidos; modificado para 2024 por el artículo 1.Uno de la Ley 13/2023, de 28 de diciembre, de Medidas Fiscales y Administrativas para el año 2024",
+      "brackets": [
+        { "from": 0, "quota": 0, "ratePct": 8 },
+        { "from": 12450, "quota": 996, "ratePct": 10.6 },
+        { "from": 20200, "quota": 1817.5, "ratePct": 13.6 },
+        { "from": 35200, "quota": 3857.5, "ratePct": 17.8 },
+        { "from": 40000, "quota": 4711.9, "ratePct": 18.3 },
+        { "from": 50000, "quota": 6541.9, "ratePct": 19 },
+        { "from": 60000, "quota": 8441.9, "ratePct": 24.5 },
+        { "from": 120000, "quota": 23141.9, "ratePct": 27 }
+      ]
+    },
+    "MD": {
+      "name": "Comunidad de Madrid",
+      "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-madrid.html",
+      "law": "Art. 1 Texto Refundido de las disposiciones legales de la Comunidad de Madrid en materia de tributos cedidos por el Estado, aprobado por Decreto Legislativo 1/2010, de 21 octubre",
+      "brackets": [
+        { "from": 0, "quota": 0, "ratePct": 8.5 },
+        { "from": 13362.22, "quota": 1135.79, "ratePct": 10.7 },
+        { "from": 19004.63, "quota": 1739.53, "ratePct": 12.8 },
+        { "from": 35425.68, "quota": 3841.42, "ratePct": 17.4 },
+        { "from": 57320.4, "quota": 7651.1, "ratePct": 20.5 }
+      ]
+    },
+    "MC": {
+      "name": "Región de Murcia",
+      "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-autonoma-region-murcia.html",
+      "law": "Art. 2 Texto refundido de las Disposiciones Legales vigentes en la Región de Murcia en materia de Tributos Cedidos, aprobado por Decreto Legislativo 1/2010, de 5 de noviembre",
+      "brackets": [
+        { "from": 0, "quota": 0, "ratePct": 9.5 },
+        { "from": 12450, "quota": 1182.75, "ratePct": 11.2 },
+        { "from": 20200, "quota": 2050.75, "ratePct": 13.3 },
+        { "from": 34000, "quota": 3886.15, "ratePct": 17.9 },
+        { "from": 60000, "quota": 8540.15, "ratePct": 22.5 }
+      ]
+    },
+    "VC": {
+      "name": "Comunitat Valenciana",
+      "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunitat-valenciana.html",
+      "law": "Art. 2 Ley 13/1997, de 23 de diciembre, por la que se regula el tramo autonómico del Impuesto sobre la Renta de las Personas Físicas y restantes tributos cedidos",
+      "brackets": [
+        { "from": 0, "quota": 0, "ratePct": 9 },
+        { "from": 12000, "quota": 1080, "ratePct": 12 },
+        { "from": 22000, "quota": 2280, "ratePct": 15 },
+        { "from": 32000, "quota": 3780, "ratePct": 17.5 },
+        { "from": 42000, "quota": 5530, "ratePct": 20 },
+        { "from": 52000, "quota": 7530, "ratePct": 22.5 },
+        { "from": 62000, "quota": 9780, "ratePct": 25 },
+        { "from": 72000, "quota": 12280, "ratePct": 26.5 },
+        { "from": 100000, "quota": 19700, "ratePct": 27.5 },
+        { "from": 150000, "quota": 33450, "ratePct": 28.5 },
+        { "from": 200000, "quota": 47700, "ratePct": 29.5 }
+      ]
+    }
+  },
+  "savings": {
+    "state": {
+      "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-ahorro/gravamen-estatal.html",
+      "law": "Art. 66.1 Ley IRPF",
+      "brackets": [
+        { "from": 0, "quota": 0, "ratePct": 9.5 },
+        { "from": 6000, "quota": 570, "ratePct": 10.5 },
+        { "from": 50000, "quota": 5190, "ratePct": 11.5 },
+        { "from": 200000, "quota": 22440, "ratePct": 13.5 },
+        { "from": 300000, "quota": 35940, "ratePct": 14 }
+      ]
+    },
+    "regional": {
+      "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-ahorro/gravamen-autonomico.html",
+      "law": "Art. 76 Ley IRPF",
+      "brackets": [
+        { "from": 0, "quota": 0, "ratePct": 9.5 },
+        { "from": 6000, "quota": 570, "ratePct": 10.5 },
+        { "from": 50000, "quota": 5190, "ratePct": 11.5 },
+        { "from": 200000, "quota": 22440, "ratePct": 13.5 },
+        { "from": 300000, "quota": 35940, "ratePct": 14 }
+      ]
+    }
+  }
+}

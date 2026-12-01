@@ -59,7 +59,7 @@ grossTax({
 Published to GitHub Packages, which needs a token even to install a
 public package - see [Installing](https://github.com/dlopezcuadrado/irpf-scales#installing).
 
-Covered: 2025, every common-regime region. No runtime dependencies; ESM; Node 18 or later.
+Covered: tax years 2023 to 2025, every common-regime region. No runtime dependencies; ESM; Node 18 or later.
 
 This applies the published scales to a base you already know. It doesn't
 work out the base, the allowance or the deductions, and it isn't tax

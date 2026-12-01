@@ -27,8 +27,12 @@ already know.
 
 ## Covered
 
-Tax year 2025, all 15 common-regime regions (every autonomous community
-but País Vasco and Navarra, which have their own IRPF). More years and regions are tracked in
+Tax years 2023 to 2025, all 15 common-regime regions (every autonomous
+community but País Vasco and Navarra, which have their own IRPF).
+
+For 2023, Extremadura's scale is the one set by Decreto-ley 4/2023, which
+applies to everyone but taxpayers who died before 15 September 2023: they
+keep the earlier scale, which isn't here. More years and regions are tracked in
 [the issues](https://github.com/dlopezcuadrado/irpf-scales/issues).
 
 ## TypeScript
