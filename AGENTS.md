@@ -19,7 +19,9 @@ Settled decisions and why: [`docs/decisions.md`](docs/decisions.md).
   against the schema, each printed quota against the brackets before it
   (so a mistyped figure shows), and each case against the scales. Run it
   before calling anything done.
-- `ts/` - the npm package `irpf-scales`.
+- `ts/` - the npm package `irpf-scales`. `npm test` there generates
+  `src/data.ts` from `scales/*.json`, builds, and runs `cases/` plus its own
+  tests. No runtime dependencies.
 - `dotnet/` - the NuGet package `IrpfScales`, with the JSON embedded.
 
 ## Conventions

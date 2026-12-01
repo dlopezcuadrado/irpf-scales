@@ -12,15 +12,25 @@ liquidable general*), a tax year and a region: the marginal rate (state
 part + regional part) and the tax due on that base, with the bracket it
 falls in.
 
-Every scale is copied from the official text (BOE, or the region's
-bulletin) and links it. Both packages pass the same test cases.
+Every scale is copied from the AEAT's yearly *Manual práctico de Renta*
+and links the page it was read from and the law it comes from. Both packages pass the same test cases.
 
 Not tax advice: it applies the published scales to a base you already know.
 
-## Status
+## Covered
 
-Set up; the first scales and packages are tracked in
+Tax year 2025, Aragón. More years and regions are tracked in
 [the issues](https://github.com/dlopezcuadrado/irpf-scales/issues).
+
+## TypeScript
+
+See [`ts/README.md`](ts/README.md).
+
+```ts
+import { marginalRate } from "irpf-scales";
+
+marginalRate({ base: 45_000, year: 2025, region: "AR" }).ratePct; // 37
+```
 
 ## License
 

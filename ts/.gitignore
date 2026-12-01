@@ -1,0 +1,4 @@
+dist/
+src/data.ts
+node_modules/
+LICENSE

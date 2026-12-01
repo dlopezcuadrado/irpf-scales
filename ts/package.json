@@ -1,0 +1,44 @@
+{
+  "name": "irpf-scales",
+  "version": "0.1.0",
+  "description": "Spanish IRPF general-base scales (state and regional): the marginal rate and the tax due on a taxable base, from the official tables",
+  "keywords": [
+    "irpf",
+    "spain",
+    "income-tax",
+    "tax-brackets",
+    "marginal-rate",
+    "renta"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dlopezcuadrado/irpf-scales.git",
+    "directory": "ts"
+  },
+  "homepage": "https://github.com/dlopezcuadrado/irpf-scales#readme",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "data": "node scripts/data.mjs",
+    "build": "npm run data && tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepack": "cp ../LICENSE LICENSE"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

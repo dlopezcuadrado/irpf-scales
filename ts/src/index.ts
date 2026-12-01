@@ -1,0 +1,83 @@
+import { SCALES } from "./data.js";
+import type { Bracket, MarginalRate, Query, RegionalScale, Scale, TaxDue, YearScales } from "./types.js";
+
+export type { Bracket, MarginalRate, Query, RegionalScale, Scale, TaxDue, YearScales } from "./types.js";
+
+/** A year or region with no scale here. */
+export class ScaleNotFoundError extends Error {
+  override name = "ScaleNotFoundError";
+}
+
+/** The tax years with scales, oldest first. */
+export function years(): number[] {
+  return SCALES.map((scales) => scales.year);
+}
+
+/** The regions with a scale for a year. */
+export function regions(year: number): { code: string; name: string }[] {
+  return Object.entries(yearScales(year).regions).map(([code, { name }]) => ({ code, name }));
+}
+
+/** The state and regional scales for a year and region, as published. */
+export function scales(year: number, region: string): { state: Scale; regional: RegionalScale } {
+  const forYear = yearScales(year);
+  const regional = forYear.regions[region];
+  if (!regional) {
+    const known = Object.keys(forYear.regions).join(", ");
+    throw new ScaleNotFoundError(`No scale for region ${region} in ${year}; there is for ${known}`);
+  }
+  return { state: forYear.state, regional };
+}
+
+/** The combined state + regional rate on the next euro of base. */
+export function marginalRate(query: Query): MarginalRate {
+  const { state, regional } = scales(query.year, query.region);
+  const base = checkedBase(query.base);
+  const s = bracketAt(state.brackets, base);
+  const r = bracketAt(regional.brackets, base);
+  const from = Math.max(s.bracket.from, r.bracket.from);
+  const nextEdges = [s.next?.from, r.next?.from].filter((edge): edge is number => edge !== undefined);
+  return {
+    ratePct: s.bracket.ratePct + r.bracket.ratePct,
+    statePct: s.bracket.ratePct,
+    regionalPct: r.bracket.ratePct,
+    bracket: { from, to: nextEdges.length > 0 ? Math.min(...nextEdges) : null },
+    aboveBracketFloor: (toCents(base) - toCents(from)) / 100,
+  };
+}
+
+/** The tax on a base: each part rounded half up to the cent, the total their sum. */
+export function taxDue(query: Query): TaxDue {
+  const { state, regional } = scales(query.year, query.region);
+  const base = checkedBase(query.base);
+  const stateCents = taxCents(state.brackets, base);
+  const regionalCents = taxCents(regional.brackets, base);
+  return { state: stateCents / 100, regional: regionalCents / 100, total: (stateCents + regionalCents) / 100 };
+}
+
+function yearScales(year: number): YearScales {
+  const found = SCALES.find((scales) => scales.year === year);
+  if (!found) throw new ScaleNotFoundError(`No scales for ${year}; there are for ${years().join(", ")}`);
+  return found;
+}
+
+function checkedBase(base: number): number {
+  if (!Number.isFinite(base) || base < 0) throw new RangeError(`The base must be a number of euros from 0 up, not ${base}`);
+  return base;
+}
+
+function bracketAt(brackets: readonly Bracket[], base: number): { bracket: Bracket; next: Bracket | undefined } {
+  const index = brackets.findLastIndex((bracket) => bracket.from <= base);
+  return { bracket: brackets[index]!, next: brackets[index + 1] };
+}
+
+function taxCents(brackets: readonly Bracket[], base: number): number {
+  const { bracket } = bracketAt(brackets, base);
+  const restCents = toCents(base) - toCents(bracket.from);
+  const basisPoints = Math.round(bracket.ratePct * 100);
+  return toCents(bracket.quota) + Math.floor((restCents * basisPoints + 5_000) / 10_000);
+}
+
+function toCents(euros: number): number {
+  return Math.round(euros * 100);
+}
