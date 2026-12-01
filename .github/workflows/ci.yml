@@ -5,6 +5,9 @@ on:
     branches: [main]
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -53,3 +56,48 @@ jobs:
       # Runs the shared cases and the package's own tests (an xunit.v3 test app; dotnet run exits non-zero on a failure).
       - run: dotnet run --project test/IrpfScales.Tests
       - run: dotnet pack src/IrpfScales -c Release -o out
+
+  # Publishes each package whose version isn't on GitHub Packages yet, once every check has passed on main.
+  publish:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: [check, typescript, dotnet]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    env:
+      DOTNET_CLI_TELEMETRY_OPTOUT: "1"
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          registry-url: https://npm.pkg.github.com
+          scope: "@dlopezcuadrado"
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 10.0.x
+
+      - name: npm
+        working-directory: ts
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          name=$(node -p "require('./package.json').name")
+          version=$(node -p "require('./package.json').version")
+          if npm view "$name@$version" version >/dev/null 2>&1; then
+            echo "$name@$version is already published"
+          else
+            npm ci
+            npm run build
+            npm publish
+          fi
+
+      - name: NuGet
+        working-directory: dotnet
+        run: |
+          dotnet pack src/IrpfScales -c Release -o out
+          dotnet nuget push "out/*.nupkg" \
+            --source https://nuget.pkg.github.com/${{ github.repository_owner }}/index.json \
+            --api-key ${{ secrets.GITHUB_TOKEN }} \
+            --skip-duplicate

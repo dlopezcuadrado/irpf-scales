@@ -4,8 +4,12 @@ The Spanish personal income tax (IRPF) scales for the general base - the
 state's and each region's - one JSON file per tax year, read by two small
 packages:
 
-- **npm** `irpf-scales` (TypeScript)
+- **npm** `@dlopezcuadrado/irpf-scales` (TypeScript)
 - **NuGet** `IrpfScales` (C#)
+
+Both are published to GitHub Packages from this repo. GitHub Packages
+asks for a token even to install a public package, so see
+[Installing](#installing).
 
 Both answer the same two questions for a general taxable base (*base
 liquidable general*), a tax year and a region: the marginal rate (state
@@ -27,7 +31,7 @@ Tax year 2025, Aragón. More years and regions are tracked in
 See [`ts/README.md`](ts/README.md).
 
 ```ts
-import { marginalRate } from "irpf-scales";
+import { marginalRate } from "@dlopezcuadrado/irpf-scales";
 
 marginalRate({ base: 45_000, year: 2025, region: "AR" }).ratePct; // 37
 ```
@@ -41,6 +45,38 @@ using IrpfScales;
 
 Irpf.MarginalRate(45_000m, 2025, "AR").RatePct; // 37
 ```
+
+## Installing
+
+GitHub's npm and NuGet registries need a token to install, public
+packages included: in GitHub Actions the workflow's `GITHUB_TOKEN` (with
+`packages: read`); anywhere else - your machine, a Docker build - a
+personal access token (classic) with `read:packages`. Fine-grained tokens
+don't work with GitHub Packages.
+
+**npm** - an `.npmrc` next to `package.json`:
+
+```
+@dlopezcuadrado:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=${GITHUB_PACKAGES_TOKEN}
+```
+
+then `npm install @dlopezcuadrado/irpf-scales` with `GITHUB_PACKAGES_TOKEN`
+set.
+
+**NuGet**:
+
+```
+dotnet nuget add source https://nuget.pkg.github.com/dlopezcuadrado/index.json \
+  --name github-dlopezcuadrado --username <github user> --password <token> --store-password-in-clear-text
+dotnet add package IrpfScales
+```
+
+## Publishing
+
+Bump the version in `ts/package.json` and `dotnet/src/IrpfScales/IrpfScales.csproj`
+(the same number) and push to `main`. Once every check passes, CI publishes
+each package whose version isn't there yet.
 
 ## License
 

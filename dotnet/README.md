@@ -27,6 +27,9 @@ Irpf.TaxDue(45_000m, 2025, "AR");
 - `Irpf.Scales(year, region)` gives the published tables, with the page and
   the law each comes from.
 
+Published to GitHub Packages, which needs a token even to install a
+public package - see [Installing](https://github.com/dlopezcuadrado/irpf-scales#installing).
+
 Covered: 2025, Aragón. Targets .NET 8 and later; no dependencies.
 
 This applies the published scales to a base you already know. It doesn't

@@ -19,10 +19,20 @@ Weighed and set aside:
   one is a front for a paid remote API, the rest are archived or stuck
   on 2024.
 
-## 2. Public packages
+## 2. Public, on GitHub Packages for now
 
-IRPF scales are public information. Publishing to npm and NuGet means the
-apps install them with no tokens in their CI.
+IRPF scales are public information, so the repo and its packages are
+public. They are published to GitHub Packages (2026-12-02), which this
+repo's workflow can do with its own `GITHUB_TOKEN` - no account or secret
+elsewhere.
+
+The cost, accepted for now: GitHub's npm and NuGet registries need a token
+to install, public packages included - `GITHUB_TOKEN` inside Actions, a
+classic personal access token with `read:packages` anywhere else (a
+developer's machine, a Docker build, and MisFincas' CI, which is another
+organisation's). npmjs.com and NuGet.org, with trusted publishing, would
+install with no token at all; moving there later only changes where the
+publish job pushes and where the apps install from.
 
 ## 3. The general base only, to start
 

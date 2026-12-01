@@ -1,5 +1,5 @@
 {
-  "name": "irpf-scales",
+  "name": "@dlopezcuadrado/irpf-scales",
   "version": "0.1.0",
   "description": "Spanish IRPF general-base scales (state and regional): the marginal rate and the tax due on a taxable base, from the official tables",
   "keywords": [
@@ -40,5 +40,8 @@
   },
   "engines": {
     "node": ">=18"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   }
 }

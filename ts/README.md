@@ -1,11 +1,11 @@
-# irpf-scales
+# @dlopezcuadrado/irpf-scales
 
 The Spanish IRPF scales for the general base, state and regional, copied
 from the AEAT's yearly *Manual práctico de Renta*: the marginal rate and
 the tax due on a general taxable base (*base liquidable general*).
 
 ```ts
-import { marginalRate, taxDue } from "irpf-scales";
+import { marginalRate, taxDue } from "@dlopezcuadrado/irpf-scales";
 
 marginalRate({ base: 45_000, year: 2025, region: "AR" });
 // { ratePct: 37, statePct: 18.5, regionalPct: 18.5,
@@ -26,6 +26,9 @@ taxDue({ base: 45_000, year: 2025, region: "AR" });
   ones there are. A base below 0 or not a number throws `RangeError`.
 - `scales(year, region)` gives the published tables, with the page and
   the law each comes from.
+
+Published to GitHub Packages, which needs a token even to install a
+public package - see [Installing](https://github.com/dlopezcuadrado/irpf-scales#installing).
 
 Covered: 2025, Aragón. No runtime dependencies; ESM; Node 18 or later.
 

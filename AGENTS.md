@@ -19,7 +19,7 @@ Settled decisions and why: [`docs/decisions.md`](docs/decisions.md).
   against the schema, each printed quota against the brackets before it
   (so a mistyped figure shows), and each case against the scales. Run it
   before calling anything done.
-- `ts/` - the npm package `irpf-scales`. `npm test` there generates
+- `ts/` - the npm package `@dlopezcuadrado/irpf-scales`. `npm test` there generates
   `src/data.ts` from `scales/*.json`, builds, and runs `cases/` plus its own
   tests. No runtime dependencies.
 - `dotnet/` - the NuGet package `IrpfScales` (net8.0), with the scale files
@@ -44,6 +44,10 @@ Settled decisions and why: [`docs/decisions.md`](docs/decisions.md).
 - Each bracket edge gets a case on each side of it.
 - Adding a tax year is one change: its scale file, its cases, and a version
   bump in both packages.
+- Both packages share one version number. Pushing a new one to `main`
+  publishes it to GitHub Packages once every check passes; a version
+  already published is skipped (`docs/decisions.md` §2 on why GitHub
+  Packages, and the token it takes to install).
 
 ## Backlog
 
