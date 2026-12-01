@@ -57,3 +57,15 @@ Renta* for that year (state: *gravamen estatal*; each region: its
 cumulative quotas and the provision it comes from. `source` links that
 page and `law` names the provision. The quotas let the check catch a
 mistyped bracket.
+
+## 6. The allowance as an input, not worked out
+
+The *cuota íntegra* needs the personal and family allowance, which
+depends on age, children, ascendants and disability, and which some
+regions change. The packages take the amounts, state and regional, and
+apply them as Ley 35/2006 arts. 56, 63.1 and 74.1 say: the allowance
+comes off the general base first and the rest off the savings base, and
+each scale on its part is taken off that scale on the base. Working the
+amounts out from someone's circumstances needs the state's tables and
+each region's, copied like the scales.
+

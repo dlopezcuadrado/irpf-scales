@@ -39,6 +39,16 @@ function checkCase(where, c, stateScale, regionalScale) {
   }
 }
 
+function grossHalf(generalScale, savingsScale, { generalBase, savingsBase }, allowance) {
+  const onGeneral = Math.min(cents(allowance), cents(generalBase)) / 100;
+  const onSavings = Math.min(cents(allowance) - cents(onGeneral), cents(savingsBase)) / 100;
+  const less = (brackets, base, part) => (cents(apply(brackets, base).tax) - cents(apply(brackets, part).tax)) / 100;
+  return {
+    general: less(generalScale.brackets, generalBase, onGeneral),
+    savings: less(savingsScale.brackets, savingsBase, onSavings),
+  };
+}
+
 const years = readdirSync(new URL("../scales/", import.meta.url))
   .filter((name) => /^\d{4}\.json$/.test(name))
   .map((name) => name.slice(0, 4));
@@ -59,7 +69,7 @@ for (const year of years) {
   checkScale(`${year} savings state`, scale.savings.state);
   checkScale(`${year} savings regional`, scale.savings.regional);
 
-  const { cases, savings } = read(`cases/${year}.json`);
+  const { cases, savings, grossTax } = read(`cases/${year}.json`);
   for (const c of cases) {
     const where = `cases/${year}.json base ${c.base} ${c.region}`;
     const region = scale.regions[c.region];
@@ -70,7 +80,29 @@ for (const year of years) {
     checkCase(where, c, scale.state, region);
   }
   for (const c of savings) checkCase(`cases/${year}.json savings base ${c.base}`, c, scale.savings.state, scale.savings.regional);
-  console.log(`${year}: ${3 + Object.keys(scale.regions).length} scales, ${cases.length + savings.length} cases`);
+  for (const c of grossTax) {
+    const where = `cases/${year}.json gross tax on ${c.generalBase} + ${c.savingsBase} ${c.region}`;
+    const region = scale.regions[c.region];
+    if (!region) {
+      fail(where, "no scale for that region");
+      continue;
+    }
+    const state = grossHalf(scale.state, scale.savings.state, c, c.allowance.state);
+    const regional = grossHalf(region, scale.savings.regional, c, c.allowance.regional);
+    const sum = (a, b) => (cents(a) + cents(b)) / 100;
+    const got = {
+      general: { state: state.general, regional: regional.general, total: sum(state.general, regional.general) },
+      savings: { state: state.savings, regional: regional.savings, total: sum(state.savings, regional.savings) },
+      state: sum(state.general, state.savings),
+      regional: sum(regional.general, regional.savings),
+      total: (cents(state.general) + cents(state.savings) + cents(regional.general) + cents(regional.savings)) / 100,
+    };
+    if (JSON.stringify(got) !== JSON.stringify(c.grossTax)) {
+      fail(where, `expected ${JSON.stringify(c.grossTax)}, the scales give ${JSON.stringify(got)}`);
+    }
+  }
+  const caseCount = cases.length + savings.length + grossTax.length;
+  console.log(`${year}: ${3 + Object.keys(scale.regions).length} scales, ${caseCount} cases`);
 }
 
 if (failures.length) {

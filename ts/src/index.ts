@@ -1,9 +1,32 @@
 import { SCALES } from "./data.js";
 import { Region } from "./types.js";
-import type { Bracket, MarginalRate, Query, RegionalScale, SavingsQuery, Scale, TaxDue, YearScales } from "./types.js";
+import type {
+  Bracket,
+  GrossTax,
+  GrossTaxQuery,
+  MarginalRate,
+  Query,
+  RegionalScale,
+  SavingsQuery,
+  Scale,
+  TaxDue,
+  YearScales,
+} from "./types.js";
 
 export { Region } from "./types.js";
-export type { Bracket, MarginalRate, Query, RegionalScale, SavingsQuery, Scale, TaxDue, YearScales } from "./types.js";
+export type {
+  Allowance,
+  Bracket,
+  GrossTax,
+  GrossTaxQuery,
+  MarginalRate,
+  Query,
+  RegionalScale,
+  SavingsQuery,
+  Scale,
+  TaxDue,
+  YearScales,
+} from "./types.js";
 
 /** A year or region with no scale here. */
 export class ScaleNotFoundError extends Error {
@@ -45,7 +68,7 @@ export function marginalRate(query: Query): MarginalRate {
   return marginalRateOn(scales(query.year, query.region), query.base);
 }
 
-/** The tax on a general base: each part rounded half up to the cent, the total their sum. */
+/** The scales on a general base, before the allowance: each part rounded half up to the cent, the total their sum. */
 export function taxDue(query: Query): TaxDue {
   return taxDueOn(scales(query.year, query.region), query.base);
 }
@@ -55,9 +78,43 @@ export function savingsMarginalRate(query: SavingsQuery): MarginalRate {
   return marginalRateOn(savingsScales(query.year), query.base);
 }
 
-/** The tax on a savings base: each part rounded half up to the cent, the total their sum. */
+/** The scales on a savings base, before the allowance: each part rounded half up to the cent, the total their sum. */
 export function savingsTaxDue(query: SavingsQuery): TaxDue {
   return taxDueOn(savingsScales(query.year), query.base);
+}
+
+/**
+ * The *cuota íntegra*, state and regional: each scale on its base, less the same scale on the part of
+ * that base the allowance covers. The allowance comes off the general base first and the rest off the
+ * savings base, the state's and the region's each on their own.
+ */
+export function grossTax(query: GrossTaxQuery): GrossTax {
+  const { state, regional } = scales(query.year, query.region);
+  const savings = savingsScales(query.year);
+  const bases = { general: checkedBase(query.generalBase), savings: checkedBase(query.savingsBase) };
+  const s = grossCents(state, savings.state, bases, checkedBase(query.allowance.state));
+  const r = grossCents(regional, savings.regional, bases, checkedBase(query.allowance.regional));
+  return {
+    general: { state: s.general / 100, regional: r.general / 100, total: (s.general + r.general) / 100 },
+    savings: { state: s.savings / 100, regional: r.savings / 100, total: (s.savings + r.savings) / 100 },
+    state: (s.general + s.savings) / 100,
+    regional: (r.general + r.savings) / 100,
+    total: (s.general + s.savings + r.general + r.savings) / 100,
+  };
+}
+
+function grossCents(
+  general: Scale,
+  savings: Scale,
+  bases: { general: number; savings: number },
+  allowance: number,
+): { general: number; savings: number } {
+  const onGeneral = Math.min(toCents(allowance), toCents(bases.general)) / 100;
+  const onSavings = Math.min(toCents(allowance) - toCents(onGeneral), toCents(bases.savings)) / 100;
+  return {
+    general: taxCents(general.brackets, bases.general) - taxCents(general.brackets, onGeneral),
+    savings: taxCents(savings.brackets, bases.savings) - taxCents(savings.brackets, onSavings),
+  };
 }
 
 function marginalRateOn({ state, regional }: { state: Scale; regional: Scale }, unchecked: number): MarginalRate {
@@ -89,7 +146,7 @@ function yearScales(year: number): YearScales {
 }
 
 function checkedBase(base: number): number {
-  if (!Number.isFinite(base) || base < 0) throw new RangeError(`The base must be a number of euros from 0 up, not ${base}`);
+  if (!Number.isFinite(base) || base < 0) throw new RangeError(`A base or allowance must be a number of euros from 0 up, not ${base}`);
   return base;
 }
 

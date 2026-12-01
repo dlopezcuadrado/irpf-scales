@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { describe, it } from "node:test";
 import {
+  grossTax,
   marginalRate,
   Region,
   regions,
@@ -19,7 +20,7 @@ const caseFiles = readdirSync(casesDir).filter((name) => /^\d{4}\.json$/.test(na
 
 describe("the shared cases", () => {
   for (const file of caseFiles) {
-    const { year, cases, savings } = JSON.parse(readFileSync(new URL(file, casesDir), "utf8"));
+    const { year, cases, savings, grossTax: grossTaxCases } = JSON.parse(readFileSync(new URL(file, casesDir), "utf8"));
     for (const c of cases) {
       it(`${year} ${c.region} at ${c.base} €`, () => {
         const query = { base: c.base, year, region: c.region };
@@ -34,6 +35,12 @@ describe("the shared cases", () => {
         const { ratePct, statePct, regionalPct } = savingsMarginalRate(query);
         assert.deepEqual({ ratePct, statePct, regionalPct }, c.marginal);
         assert.deepEqual(savingsTaxDue(query), c.tax);
+      });
+    }
+    for (const c of grossTaxCases) {
+      it(`${year} ${c.region} gross tax on ${c.generalBase} + ${c.savingsBase} €`, () => {
+        const { generalBase, savingsBase, region, allowance } = c;
+        assert.deepEqual(grossTax({ generalBase, savingsBase, year, region, allowance }), c.grossTax);
       });
     }
   }
@@ -102,6 +109,21 @@ describe("the savings base", () => {
     assert.match(state.law, /art\. 66/);
     assert.match(regional.law, /art\. 76/);
     assert.match(regional.source, /gravamen-base-liquidable-ahorro/);
+  });
+});
+
+describe("grossTax", () => {
+  const query = { generalBase: 23_900, savingsBase: 2_800, year: 2025, region: Region.Aragon };
+
+  it("refuses an allowance below 0", () => {
+    assert.throws(() => grossTax({ ...query, allowance: { state: -1, regional: 5_550 } }), RangeError);
+  });
+
+  it("refuses a region with no scale that year", () => {
+    assert.throws(
+      () => grossTax({ ...query, region: Region.Madrid, allowance: { state: 5_550, regional: 5_550 } }),
+      ScaleNotFoundError,
+    );
   });
 });
 

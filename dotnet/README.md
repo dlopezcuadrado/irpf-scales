@@ -17,6 +17,11 @@ Irpf.TaxDue(45_000m, 2025, Region.Aragon);
 
 Irpf.SavingsTaxDue(60_000m, 2025);
 // TaxDue { State = 6340, Regional = 6340, Total = 12680 }
+
+Irpf.GrossTax(23_900m, 2_800m, 2025, Region.Aragon, new Allowance(5_550m, 5_550m));
+// GrossTax { General = TaxDue { State = 2140.50, Regional = 2094.64, Total = 4235.14 },
+//   Savings = TaxDue { State = 266, Regional = 266, Total = 532 },
+//   State = 2406.50, Regional = 2360.64, Total = 4767.14 }
 ```
 
 - The year is the tax year: 2025 is the Renta filed in 2026.
@@ -28,8 +33,16 @@ Irpf.SavingsTaxDue(60_000m, 2025);
   much a deduction can take off before the rate drops.
 - Each part of the tax is rounded half up to the cent; the total is their
   sum. All amounts are `decimal`.
+- `Irpf.TaxDue` and `Irpf.SavingsTaxDue` apply the scales to a base and
+  nothing else, so they are more than the tax owed. The tax the law
+  charges, the *cuota íntegra*, takes off the scales on the personal and
+  family allowance (*mínimo personal y familiar*): `Irpf.GrossTax` gives it.
+- `Irpf.GrossTax` takes the allowance as amounts you work out: the
+  state's, and the region's, which is the same unless the region changes
+  the state amounts. It comes off the general base first and the rest off
+  the savings base, as the AEAT's worked example does.
 - A year or region with no scale throws `ScaleNotFoundException`, naming
-  the ones there are. A negative base throws `ArgumentOutOfRangeException`.
+  the ones there are. A negative base or allowance throws `ArgumentOutOfRangeException`.
 - `Irpf.Scales(year, region)` gives the published tables, with the page and
   the law each comes from.
 - The savings base (dividends, interest, gains from selling assets) has
@@ -43,7 +56,7 @@ public package - see [Installing](https://github.com/dlopezcuadrado/irpf-scales#
 Covered: 2025; the general base for Aragón, the savings base for every common-regime region. Targets .NET 8 and later; no dependencies.
 
 This applies the published scales to a base you already know. It doesn't
-work out the base, the deductions or the allowances, and it isn't tax
+work out the base, the allowance or the deductions, and it isn't tax
 advice.
 
 Source, data and the npm package with the same answers:

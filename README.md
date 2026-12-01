@@ -15,13 +15,15 @@ asks for a token even to install a public package, so see
 Both answer the same two questions for a general taxable base (*base
 liquidable general*), a tax year and a region, or for a savings taxable
 base (*base liquidable del ahorro*) and a tax year: the marginal rate (state
-part + regional part) and the tax due on that base, with the bracket it
-falls in.
+part + regional part) and the scales on that base, with the bracket it
+falls in. Given both bases and the personal and family allowance, they
+also give the *cuota íntegra*, state and regional.
 
 Every scale is copied from the AEAT's yearly *Manual práctico de Renta*
 and links the page it was read from and the law it comes from. Both packages pass the same test cases.
 
-Not tax advice: it applies the published scales to a base you already know.
+Not tax advice: it applies the published scales to bases and an allowance you
+already know.
 
 ## Covered
 

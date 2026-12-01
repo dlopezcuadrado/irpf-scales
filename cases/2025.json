@@ -578,5 +578,200 @@
         "total": 281880
       }
     }
+  ],
+  "grossTax": [
+    {
+      "source": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/ejemplo-practico-calculo-cuotas-integras-autonomica.html",
+      "generalBase": 23900,
+      "savingsBase": 2800,
+      "region": "AR",
+      "allowance": {
+        "state": 5550,
+        "regional": 5550
+      },
+      "grossTax": {
+        "general": {
+          "state": 2140.5,
+          "regional": 2094.64,
+          "total": 4235.14
+        },
+        "savings": {
+          "state": 266,
+          "regional": 266,
+          "total": 532
+        },
+        "state": 2406.5,
+        "regional": 2360.64,
+        "total": 4767.14
+      }
+    },
+    {
+      "generalBase": 0,
+      "savingsBase": 0,
+      "region": "AR",
+      "allowance": {
+        "state": 5550,
+        "regional": 5550
+      },
+      "grossTax": {
+        "general": {
+          "state": 0,
+          "regional": 0,
+          "total": 0
+        },
+        "savings": {
+          "state": 0,
+          "regional": 0,
+          "total": 0
+        },
+        "state": 0,
+        "regional": 0,
+        "total": 0
+      }
+    },
+    {
+      "generalBase": 1000,
+      "savingsBase": 1000,
+      "region": "AR",
+      "allowance": {
+        "state": 5550,
+        "regional": 5550
+      },
+      "grossTax": {
+        "general": {
+          "state": 0,
+          "regional": 0,
+          "total": 0
+        },
+        "savings": {
+          "state": 0,
+          "regional": 0,
+          "total": 0
+        },
+        "state": 0,
+        "regional": 0,
+        "total": 0
+      }
+    },
+    {
+      "generalBase": 4000,
+      "savingsBase": 10000,
+      "region": "AR",
+      "allowance": {
+        "state": 5550,
+        "regional": 5550
+      },
+      "grossTax": {
+        "general": {
+          "state": 0,
+          "regional": 0,
+          "total": 0
+        },
+        "savings": {
+          "state": 842.75,
+          "regional": 842.75,
+          "total": 1685.5
+        },
+        "state": 842.75,
+        "regional": 842.75,
+        "total": 1685.5
+      }
+    },
+    {
+      "generalBase": 5550,
+      "savingsBase": 0,
+      "region": "AR",
+      "allowance": {
+        "state": 5550,
+        "regional": 5550
+      },
+      "grossTax": {
+        "general": {
+          "state": 0,
+          "regional": 0,
+          "total": 0
+        },
+        "savings": {
+          "state": 0,
+          "regional": 0,
+          "total": 0
+        },
+        "state": 0,
+        "regional": 0,
+        "total": 0
+      }
+    },
+    {
+      "generalBase": 30000,
+      "savingsBase": 0,
+      "region": "AR",
+      "allowance": {
+        "state": 5550,
+        "regional": 6000
+      },
+      "grossTax": {
+        "general": {
+          "state": 3055.5,
+          "regional": 2966.89,
+          "total": 6022.39
+        },
+        "savings": {
+          "state": 0,
+          "regional": 0,
+          "total": 0
+        },
+        "state": 3055.5,
+        "regional": 2966.89,
+        "total": 6022.39
+      }
+    },
+    {
+      "generalBase": 100000,
+      "savingsBase": 60000,
+      "region": "AR",
+      "allowance": {
+        "state": 15000,
+        "regional": 15000
+      },
+      "grossTax": {
+        "general": {
+          "state": 16462,
+          "regional": 17020.1,
+          "total": 33482.1
+        },
+        "savings": {
+          "state": 6340,
+          "regional": 6340,
+          "total": 12680
+        },
+        "state": 22802,
+        "regional": 23360.1,
+        "total": 46162.1
+      }
+    },
+    {
+      "generalBase": 45000.55,
+      "savingsBase": 1234.56,
+      "region": "AR",
+      "allowance": {
+        "state": 7950,
+        "regional": 7950
+      },
+      "grossTax": {
+        "general": {
+          "state": 5420.6,
+          "regional": 5313.14,
+          "total": 10733.74
+        },
+        "savings": {
+          "state": 117.28,
+          "regional": 117.28,
+          "total": 234.56
+        },
+        "state": 5537.88,
+        "regional": 5430.42,
+        "total": 10968.3
+      }
+    }
   ]
 }

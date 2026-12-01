@@ -106,6 +106,13 @@ public sealed class IrpfTests
     }
 
     [Fact]
+    public void RefusesAnAllowanceBelowZero()
+    {
+        Assert.Throws<ArgumentOutOfRangeException>(
+            () => Irpf.GrossTax(23_900m, 2_800m, 2025, Region.Aragon, new Allowance(-1m, 5_550m)));
+    }
+
+    [Fact]
     public void GivesThePublishedScalesWithTheirSources()
     {
         var (state, regional) = Irpf.Scales(2025, Region.Aragon);

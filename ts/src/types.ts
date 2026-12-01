@@ -54,6 +54,34 @@ export interface Query {
   readonly region: Region;
 }
 
+/** The personal and family allowance (*mínimo personal y familiar*), in euros: the state's, and the region's after its own changes. */
+export interface Allowance {
+  readonly state: number;
+  readonly regional: number;
+}
+
+export interface GrossTaxQuery {
+  /** General taxable base (*base liquidable general*), in euros. */
+  readonly generalBase: number;
+  /** Savings taxable base (*base liquidable del ahorro*), in euros. */
+  readonly savingsBase: number;
+  /** Tax year, e.g. 2025 for the Renta filed in 2026. */
+  readonly year: number;
+  readonly region: Region;
+  readonly allowance: Allowance;
+}
+
+/** The *cuota íntegra*: the scales on each base less the scales on the part of it the allowance covers. */
+export interface GrossTax {
+  readonly general: TaxDue;
+  readonly savings: TaxDue;
+  /** The *cuota íntegra estatal*. */
+  readonly state: number;
+  /** The *cuota íntegra autonómica*. */
+  readonly regional: number;
+  readonly total: number;
+}
+
 export interface SavingsQuery {
   /** Savings taxable base (*base liquidable del ahorro*), in euros. */
   readonly base: number;

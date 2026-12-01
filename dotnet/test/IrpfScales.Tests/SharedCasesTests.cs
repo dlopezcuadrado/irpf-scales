@@ -23,6 +23,16 @@ public sealed class SharedCasesTests
         return files.Select(file => JsonSerializer.Deserialize<CaseFile>(File.ReadAllText(file), options)!);
     }
 
+    public static TheoryData<int, GrossTaxCase> GrossTaxCases()
+    {
+        var data = new TheoryData<int, GrossTaxCase>();
+        foreach (var set in CaseFiles())
+        {
+            foreach (var c in set.GrossTax) data.Add(set.Year, c);
+        }
+        return data;
+    }
+
     public static TheoryData<int, SavingsCase> SavingsCases()
     {
         var data = new TheoryData<int, SavingsCase>();
@@ -54,7 +64,22 @@ public sealed class SharedCasesTests
         Assert.Equal(c.Tax, new ExpectedTax(tax.State, tax.Regional, tax.Total));
     }
 
-    public sealed record CaseFile(int Year, IReadOnlyList<Case> Cases, IReadOnlyList<SavingsCase> Savings);
+    [Theory]
+    [MemberData(nameof(GrossTaxCases))]
+    public void GivesTheGrossTaxCasesAnswers(int year, GrossTaxCase c)
+    {
+        Assert.True(RegionCodes.TryParse(c.Region, out var region), $"{c.Region} isn't a region code");
+        Assert.Equal(c.GrossTax, Irpf.GrossTax(c.GeneralBase, c.SavingsBase, year, region, c.Allowance));
+    }
+
+    public sealed record CaseFile(
+        int Year, IReadOnlyList<Case> Cases, IReadOnlyList<SavingsCase> Savings, IReadOnlyList<GrossTaxCase> GrossTax);
+
+    public sealed record GrossTaxCase(
+        decimal GeneralBase, decimal SavingsBase, string Region, Allowance Allowance, GrossTax GrossTax)
+    {
+        public override string ToString() => $"{Region} gross tax on {GeneralBase} + {SavingsBase} €";
+    }
 
     public sealed record SavingsCase(decimal Base, ExpectedMarginal Marginal, ExpectedTax Tax)
     {
