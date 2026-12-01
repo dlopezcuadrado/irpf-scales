@@ -1,6 +1,8 @@
 import { SCALES } from "./data.js";
+import { Region } from "./types.js";
 import type { Bracket, MarginalRate, Query, RegionalScale, Scale, TaxDue, YearScales } from "./types.js";
 
+export { Region } from "./types.js";
 export type { Bracket, MarginalRate, Query, RegionalScale, Scale, TaxDue, YearScales } from "./types.js";
 
 /** A year or region with no scale here. */
@@ -14,12 +16,16 @@ export function years(): number[] {
 }
 
 /** The regions with a scale for a year. */
-export function regions(year: number): { code: string; name: string }[] {
-  return Object.entries(yearScales(year).regions).map(([code, { name }]) => ({ code, name }));
+export function regions(year: number): { region: Region; name: string }[] {
+  const forYear = yearScales(year).regions;
+  return Object.values(Region).flatMap((region) => {
+    const scale = forYear[region];
+    return scale ? [{ region, name: scale.name }] : [];
+  });
 }
 
 /** The state and regional scales for a year and region, as published. */
-export function scales(year: number, region: string): { state: Scale; regional: RegionalScale } {
+export function scales(year: number, region: Region): { state: Scale; regional: RegionalScale } {
   const forYear = yearScales(year);
   const regional = forYear.regions[region];
   if (!regional) {

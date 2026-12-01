@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { describe, it } from "node:test";
-import { marginalRate, regions, ScaleNotFoundError, scales, taxDue, years } from "../dist/index.js";
+import { marginalRate, Region, regions, ScaleNotFoundError, scales, taxDue, years } from "../dist/index.js";
 
 const casesDir = new URL("../../cases/", import.meta.url);
 const caseFiles = readdirSync(casesDir).filter((name) => /^\d{4}\.json$/.test(name));
@@ -22,7 +22,7 @@ describe("the shared cases", () => {
 
 describe("marginalRate", () => {
   it("gives the stretch of base the combined rate holds over, and how far into it the base is", () => {
-    assert.deepEqual(marginalRate({ base: 45_000, year: 2025, region: "AR" }), {
+    assert.deepEqual(marginalRate({ base: 45_000, year: 2025, region: Region.Aragon }), {
       ratePct: 37,
       statePct: 18.5,
       regionalPct: 18.5,
@@ -32,35 +32,35 @@ describe("marginalRate", () => {
   });
 
   it("starts the combined bracket at whichever scale stepped up last", () => {
-    assert.deepEqual(marginalRate({ base: 20_500, year: 2025, region: "AR" }).bracket, { from: 20_200, to: 21_210 });
-    assert.deepEqual(marginalRate({ base: 13_000, year: 2025, region: "AR" }).bracket, { from: 12_450, to: 13_072.5 });
+    assert.deepEqual(marginalRate({ base: 20_500, year: 2025, region: Region.Aragon }).bracket, { from: 20_200, to: 21_210 });
+    assert.deepEqual(marginalRate({ base: 13_000, year: 2025, region: Region.Aragon }).bracket, { from: 12_450, to: 13_072.5 });
   });
 
   it("puts a base exactly on an edge in the bracket that starts there", () => {
-    const atEdge = marginalRate({ base: 60_000, year: 2025, region: "AR" });
+    const atEdge = marginalRate({ base: 60_000, year: 2025, region: Region.Aragon });
     assert.equal(atEdge.ratePct, 45.5);
     assert.equal(atEdge.aboveBracketFloor, 0);
   });
 
   it("leaves the top bracket open", () => {
-    assert.deepEqual(marginalRate({ base: 2_000_000, year: 2025, region: "AR" }).bracket, { from: 300_000, to: null });
+    assert.deepEqual(marginalRate({ base: 2_000_000, year: 2025, region: Region.Aragon }).bracket, { from: 300_000, to: null });
   });
 });
 
 describe("taxDue", () => {
   it("rounds each part half up to the cent", () => {
-    assert.deepEqual(taxDue({ base: 1, year: 2025, region: "AR" }), { state: 0.1, regional: 0.1, total: 0.2 });
+    assert.deepEqual(taxDue({ base: 1, year: 2025, region: Region.Aragon }), { state: 0.1, regional: 0.1, total: 0.2 });
   });
 
   it("takes cents of base", () => {
-    assert.deepEqual(taxDue({ base: 0.05, year: 2025, region: "AR" }), { state: 0, regional: 0, total: 0 });
-    assert.deepEqual(taxDue({ base: 0.06, year: 2025, region: "AR" }), { state: 0.01, regional: 0.01, total: 0.02 });
+    assert.deepEqual(taxDue({ base: 0.05, year: 2025, region: Region.Aragon }), { state: 0, regional: 0, total: 0 });
+    assert.deepEqual(taxDue({ base: 0.06, year: 2025, region: Region.Aragon }), { state: 0.01, regional: 0.01, total: 0.02 });
   });
 });
 
 describe("what isn't covered", () => {
   it("refuses a year with no scales, naming the years there are", () => {
-    assert.throws(() => marginalRate({ base: 30_000, year: 2019, region: "AR" }), (error) => {
+    assert.throws(() => marginalRate({ base: 30_000, year: 2019, region: Region.Aragon }), (error) => {
       assert.ok(error instanceof ScaleNotFoundError);
       assert.match(error.message, /2019.*2025/);
       return true;
@@ -68,7 +68,7 @@ describe("what isn't covered", () => {
   });
 
   it("refuses a region with no scale that year, naming the ones there are", () => {
-    assert.throws(() => taxDue({ base: 30_000, year: 2025, region: "MD" }), (error) => {
+    assert.throws(() => taxDue({ base: 30_000, year: 2025, region: Region.Madrid }), (error) => {
       assert.ok(error instanceof ScaleNotFoundError);
       assert.match(error.message, /MD.*AR/);
       return true;
@@ -77,7 +77,7 @@ describe("what isn't covered", () => {
 
   it("refuses a base that isn't a number of euros from 0 up", () => {
     for (const base of [-1, Number.NaN, Number.POSITIVE_INFINITY]) {
-      assert.throws(() => marginalRate({ base, year: 2025, region: "AR" }), RangeError);
+      assert.throws(() => marginalRate({ base, year: 2025, region: Region.Aragon }), RangeError);
     }
   });
 });
@@ -85,11 +85,16 @@ describe("what isn't covered", () => {
 describe("what is covered", () => {
   it("lists the years and each year's regions", () => {
     assert.deepEqual(years(), [2025]);
-    assert.deepEqual(regions(2025), [{ code: "AR", name: "Aragón" }]);
+    assert.deepEqual(regions(2025), [{ region: Region.Aragon, name: "Aragón" }]);
+  });
+
+  it("has a region for each code the scale files may use", () => {
+    const schema = JSON.parse(readFileSync(new URL("../../scales/schema.json", import.meta.url), "utf8"));
+    assert.deepEqual(Object.values(Region), schema.properties.regions.propertyNames.enum);
   });
 
   it("gives the published scales with their sources", () => {
-    const { state, regional } = scales(2025, "AR");
+    const { state, regional } = scales(2025, Region.Aragon);
     assert.match(state.law, /Ley 35\/2006/);
     assert.match(regional.source, /^https:\/\/sede\.agenciatributaria\.gob\.es\//);
   });

@@ -31,9 +31,9 @@ Tax year 2025, Aragón. More years and regions are tracked in
 See [`ts/README.md`](ts/README.md).
 
 ```ts
-import { marginalRate } from "@dlopezcuadrado/irpf-scales";
+import { marginalRate, Region } from "@dlopezcuadrado/irpf-scales";
 
-marginalRate({ base: 45_000, year: 2025, region: "AR" }).ratePct; // 37
+marginalRate({ base: 45_000, year: 2025, region: Region.Aragon }).ratePct; // 37
 ```
 
 ## C#
@@ -43,7 +43,7 @@ See [`dotnet/README.md`](dotnet/README.md).
 ```csharp
 using IrpfScales;
 
-Irpf.MarginalRate(45_000m, 2025, "AR").RatePct; // 37
+Irpf.MarginalRate(45_000m, 2025, Region.Aragon).RatePct; // 37
 ```
 
 ## Installing

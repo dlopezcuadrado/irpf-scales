@@ -9,7 +9,7 @@ public sealed class IrpfTests
     {
         Assert.Equal(
             new MarginalRate(37m, 18.5m, 18.5m, new BracketRange(36_960m, 52_500m), 8_040m),
-            Irpf.MarginalRate(45_000m, 2025, "AR"));
+            Irpf.MarginalRate(45_000m, 2025, Region.Aragon));
     }
 
     [Theory]
@@ -17,13 +17,13 @@ public sealed class IrpfTests
     [InlineData(13_000, 12_450, 13_072.5)]
     public void StartsTheCombinedBracketAtWhicheverScaleSteppedUpLast(decimal generalBase, decimal from, decimal to)
     {
-        Assert.Equal(new BracketRange(from, to), Irpf.MarginalRate(generalBase, 2025, "AR").Bracket);
+        Assert.Equal(new BracketRange(from, to), Irpf.MarginalRate(generalBase, 2025, Region.Aragon).Bracket);
     }
 
     [Fact]
     public void PutsABaseExactlyOnAnEdgeInTheBracketThatStartsThere()
     {
-        var atEdge = Irpf.MarginalRate(60_000m, 2025, "AR");
+        var atEdge = Irpf.MarginalRate(60_000m, 2025, Region.Aragon);
         Assert.Equal(45.5m, atEdge.RatePct);
         Assert.Equal(0m, atEdge.AboveBracketFloor);
     }
@@ -31,7 +31,7 @@ public sealed class IrpfTests
     [Fact]
     public void LeavesTheTopBracketOpen()
     {
-        Assert.Equal(new BracketRange(300_000m, null), Irpf.MarginalRate(2_000_000m, 2025, "AR").Bracket);
+        Assert.Equal(new BracketRange(300_000m, null), Irpf.MarginalRate(2_000_000m, 2025, Region.Aragon).Bracket);
     }
 
     [Theory]
@@ -40,40 +40,50 @@ public sealed class IrpfTests
     [InlineData(0.06, 0.01, 0.01, 0.02)]
     public void RoundsEachPartHalfUpToTheCent(decimal generalBase, decimal state, decimal regional, decimal total)
     {
-        Assert.Equal(new TaxDue(state, regional, total), Irpf.TaxDue(generalBase, 2025, "AR"));
+        Assert.Equal(new TaxDue(state, regional, total), Irpf.TaxDue(generalBase, 2025, Region.Aragon));
     }
 
     [Fact]
     public void RefusesAYearWithNoScalesNamingTheYearsThereAre()
     {
-        var error = Assert.Throws<ScaleNotFoundException>(() => Irpf.MarginalRate(30_000m, 2019, "AR"));
+        var error = Assert.Throws<ScaleNotFoundException>(() => Irpf.MarginalRate(30_000m, 2019, Region.Aragon));
         Assert.Matches("2019.*2025", error.Message);
     }
 
     [Fact]
     public void RefusesARegionWithNoScaleThatYearNamingTheOnesThereAre()
     {
-        var error = Assert.Throws<ScaleNotFoundException>(() => Irpf.TaxDue(30_000m, 2025, "MD"));
+        var error = Assert.Throws<ScaleNotFoundException>(() => Irpf.TaxDue(30_000m, 2025, Region.Madrid));
         Assert.Matches("MD.*AR", error.Message);
     }
 
     [Fact]
     public void RefusesANegativeBase()
     {
-        Assert.Throws<ArgumentOutOfRangeException>(() => Irpf.MarginalRate(-1m, 2025, "AR"));
+        Assert.Throws<ArgumentOutOfRangeException>(() => Irpf.MarginalRate(-1m, 2025, Region.Aragon));
     }
 
     [Fact]
     public void ListsTheYearsAndEachYearsRegions()
     {
         Assert.Equal([2025], Irpf.Years());
-        Assert.Equal([new Region("AR", "Aragón")], Irpf.Regions(2025));
+        Assert.Equal([new CoveredRegion(Region.Aragon, "Aragón")], Irpf.Regions(2025));
+    }
+
+    [Fact]
+    public void KeysEachRegionByItsIsoCode()
+    {
+        Assert.Equal("AR", Region.Aragon.Code());
+        Assert.True(RegionCodes.TryParse("MD", out var madrid));
+        Assert.Equal(Region.Madrid, madrid);
+        Assert.False(RegionCodes.TryParse("XX", out _));
+        Assert.All(Enum.GetValues<Region>(), region => Assert.Matches("^[A-Z]{2}$", region.Code()));
     }
 
     [Fact]
     public void GivesThePublishedScalesWithTheirSources()
     {
-        var (state, regional) = Irpf.Scales(2025, "AR");
+        var (state, regional) = Irpf.Scales(2025, Region.Aragon);
         Assert.Contains("Ley 35/2006", state.Law);
         Assert.StartsWith("https://sede.agenciatributaria.gob.es/", regional.Source);
         Assert.Equal(new Bracket(13_072.5m, 1_241.89m, 12m), regional.Brackets[1]);

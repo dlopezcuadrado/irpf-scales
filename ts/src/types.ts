@@ -1,3 +1,22 @@
+/** A common-regime autonomous community; each value is its ISO 3166-2:ES code. */
+export enum Region {
+  Andalucia = "AN",
+  Aragon = "AR",
+  Asturias = "AS",
+  IllesBalears = "IB",
+  Canarias = "CN",
+  Cantabria = "CB",
+  CastillaYLeon = "CL",
+  CastillaLaMancha = "CM",
+  Cataluna = "CT",
+  Extremadura = "EX",
+  Galicia = "GA",
+  LaRioja = "RI",
+  Madrid = "MD",
+  Murcia = "MC",
+  ComunitatValenciana = "VC",
+}
+
 export interface Bracket {
   /** Lower bound, in euros of general taxable base. */
   readonly from: number;
@@ -22,7 +41,7 @@ export interface RegionalScale extends Scale {
 export interface YearScales {
   readonly year: number;
   readonly state: Scale;
-  readonly regions: Readonly<Record<string, RegionalScale>>;
+  readonly regions: Readonly<Partial<Record<Region, RegionalScale>>>;
 }
 
 export interface Query {
@@ -30,8 +49,7 @@ export interface Query {
   readonly base: number;
   /** Tax year, e.g. 2025 for the Renta filed in 2026. */
   readonly year: number;
-  /** Region code, e.g. "AR" for Aragón. */
-  readonly region: string;
+  readonly region: Region;
 }
 
 export interface MarginalRate {

@@ -7,16 +7,18 @@ the tax due on a general taxable base (*base liquidable general*).
 ```csharp
 using IrpfScales;
 
-Irpf.MarginalRate(45_000m, 2025, "AR");
+Irpf.MarginalRate(45_000m, 2025, Region.Aragon);
 // MarginalRate { RatePct = 37, StatePct = 18.5, RegionalPct = 18.5,
 //   Bracket = BracketRange { From = 36960, To = 52500 }, AboveBracketFloor = 8040 }
 
-Irpf.TaxDue(45_000m, 2025, "AR");
+Irpf.TaxDue(45_000m, 2025, Region.Aragon);
 // TaxDue { State = 6175.75, Regional = 6068.29, Total = 12244.04 }
 ```
 
 - The year is the tax year: 2025 is the Renta filed in 2026.
-- The region is a two-letter code; `Irpf.Regions(year)` lists the ones there are.
+- The region is a `Region`, one per common-regime autonomous community.
+  `region.Code()` gives its ISO 3166-2:ES code and `RegionCodes.TryParse`
+  reads one back. `Irpf.Regions(year)` lists the ones with a scale that year.
 - The marginal rate is the one on the next euro, so a base exactly on an
   edge is in the bracket that starts there. `AboveBracketFloor` is how
   much a deduction can take off before the rate drops.

@@ -5,18 +5,20 @@ from the AEAT's yearly *Manual práctico de Renta*: the marginal rate and
 the tax due on a general taxable base (*base liquidable general*).
 
 ```ts
-import { marginalRate, taxDue } from "@dlopezcuadrado/irpf-scales";
+import { marginalRate, Region, taxDue } from "@dlopezcuadrado/irpf-scales";
 
-marginalRate({ base: 45_000, year: 2025, region: "AR" });
+marginalRate({ base: 45_000, year: 2025, region: Region.Aragon });
 // { ratePct: 37, statePct: 18.5, regionalPct: 18.5,
 //   bracket: { from: 36960, to: 52500 }, aboveBracketFloor: 8040 }
 
-taxDue({ base: 45_000, year: 2025, region: "AR" });
+taxDue({ base: 45_000, year: 2025, region: Region.Aragon });
 // { state: 6175.75, regional: 6068.29, total: 12244.04 }
 ```
 
 - `year` is the tax year: 2025 is the Renta filed in 2026.
-- `region` is a two-letter code; `regions(year)` lists the ones there are.
+- `region` is a `Region`, one per common-regime autonomous community; its
+  value is the ISO 3166-2:ES code (`Region.Aragon` is `"AR"`).
+  `regions(year)` lists the ones with a scale that year.
 - The marginal rate is the one on the next euro, so a base exactly on an
   edge is in the bracket that starts there. `aboveBracketFloor` is how
   much a deduction can take off before the rate drops.

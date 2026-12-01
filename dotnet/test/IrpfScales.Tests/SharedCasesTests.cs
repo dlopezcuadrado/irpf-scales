@@ -23,9 +23,10 @@ public sealed class SharedCasesTests
     [MemberData(nameof(Cases))]
     public void GivesTheCasesAnswers(int year, Case c)
     {
-        var marginal = Irpf.MarginalRate(c.Base, year, c.Region);
+        Assert.True(RegionCodes.TryParse(c.Region, out var region), $"{c.Region} isn't a region code");
+        var marginal = Irpf.MarginalRate(c.Base, year, region);
         Assert.Equal(c.Marginal, new ExpectedMarginal(marginal.RatePct, marginal.StatePct, marginal.RegionalPct));
-        var tax = Irpf.TaxDue(c.Base, year, c.Region);
+        var tax = Irpf.TaxDue(c.Base, year, region);
         Assert.Equal(c.Tax, new ExpectedTax(tax.State, tax.Regional, tax.Total));
     }
 

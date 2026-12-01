@@ -11,7 +11,10 @@
     "state": { "$ref": "#/$defs/scale" },
     "regions": {
       "type": "object",
-      "propertyNames": { "pattern": "^[A-Z]{2}$" },
+      "propertyNames": {
+        "description": "ISO 3166-2:ES code of a common-regime autonomous community",
+        "enum": ["AN", "AR", "AS", "IB", "CN", "CB", "CL", "CM", "CT", "EX", "GA", "RI", "MD", "MC", "VC"]
+      },
       "additionalProperties": {
         "type": "object",
         "allOf": [{ "$ref": "#/$defs/scale" }],

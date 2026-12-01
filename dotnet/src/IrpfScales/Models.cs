@@ -17,7 +17,7 @@ public sealed record RegionalScale(string Name, string Source, string Law, IRead
 public sealed record ScalePair(Scale State, RegionalScale Regional);
 
 /// <summary>A region with a scale for a year.</summary>
-public sealed record Region(string Code, string Name);
+public sealed record CoveredRegion(Region Region, string Name);
 
 /// <summary>The stretch of base over which a combined rate holds; <see cref="To"/> is null for the top one.</summary>
 public sealed record BracketRange(decimal From, decimal? To);
