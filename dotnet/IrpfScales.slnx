@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/IrpfScales/IrpfScales.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/IrpfScales.Tests/IrpfScales.Tests.csproj" />
+  </Folder>
+</Solution>

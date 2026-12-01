@@ -34,3 +34,22 @@ jobs:
       # Builds from scales/*.json, then runs the shared cases and the package's own tests.
       - run: npm test
       - run: npm pack --dry-run
+
+  dotnet:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: dotnet
+    env:
+      DOTNET_CLI_TELEMETRY_OPTOUT: "1"
+      TESTINGPLATFORM_TELEMETRY_OPTOUT: "1"
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+      # Runs the shared cases and the package's own tests (an xunit.v3 test app; dotnet run exits non-zero on a failure).
+      - run: dotnet run --project test/IrpfScales.Tests
+      - run: dotnet pack src/IrpfScales -c Release -o out

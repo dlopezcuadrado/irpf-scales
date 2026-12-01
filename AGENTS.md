@@ -22,7 +22,11 @@ Settled decisions and why: [`docs/decisions.md`](docs/decisions.md).
 - `ts/` - the npm package `irpf-scales`. `npm test` there generates
   `src/data.ts` from `scales/*.json`, builds, and runs `cases/` plus its own
   tests. No runtime dependencies.
-- `dotnet/` - the NuGet package `IrpfScales`, with the JSON embedded.
+- `dotnet/` - the NuGet package `IrpfScales` (net8.0), with the scale files
+  embedded. Run its tests with `dotnet run --project test/IrpfScales.Tests`
+  from `dotnet/`: the shared cases plus its own. `dotnet test` from the
+  .NET 10.0.201 SDK finds no tests in an xunit.v3 project, so CI uses
+  `dotnet run` too.
 
 ## Conventions
 

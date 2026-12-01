@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IsPackable>true</IsPackable>
+    <PackageId>IrpfScales</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>David López Cuadrado</Authors>
+    <Description>Spanish IRPF general-base scales (state and regional): the marginal rate and the tax due on a taxable base, from the official tables.</Description>
+    <PackageTags>irpf;spain;income-tax;tax-brackets;marginal-rate;renta</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageProjectUrl>https://github.com/dlopezcuadrado/irpf-scales</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/dlopezcuadrado/irpf-scales.git</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="../../../scales/2*.json" LogicalName="IrpfScales.Scales.%(Filename).json" />
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+
+</Project>

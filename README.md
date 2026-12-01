@@ -32,6 +32,16 @@ import { marginalRate } from "irpf-scales";
 marginalRate({ base: 45_000, year: 2025, region: "AR" }).ratePct; // 37
 ```
 
+## C#
+
+See [`dotnet/README.md`](dotnet/README.md).
+
+```csharp
+using IrpfScales;
+
+Irpf.MarginalRate(45_000m, 2025, "AR").RatePct; // 37
+```
+
 ## License
 
 MIT
